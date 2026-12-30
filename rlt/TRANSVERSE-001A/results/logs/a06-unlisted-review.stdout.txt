@@ -1,0 +1,6 @@
+/home/rltrun/run1/venv/bin/python -B scripts/manifest.py
+Checked 273 SHA-256 entries.
+/home/rltrun/run1/venv/bin/python -B scripts/review.py
+1124 local Markdown links resolved. Both PDFs and the citation targets passed.
+/home/rltrun/run1/venv/bin/python -B scripts/index.py
+27 citations to [4] checked against the manuscript, 24 items, 380 facsimile pages.

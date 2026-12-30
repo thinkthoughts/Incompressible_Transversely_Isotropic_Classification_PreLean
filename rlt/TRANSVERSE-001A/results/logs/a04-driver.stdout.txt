@@ -1,0 +1,160 @@
+/home/rltrun/run1/venv/bin/python -B verification/verify.py
+1. All four first variations agree with the elastic stress.
+2. Polynomial counts, linear independence, centered tests and the paired square pass.
+3. Cartesian differentiation verifies the two centered curl formulas.
+4. Cartesian divergence and curl of a general radial polar tensor pass.
+5. Exact Cartesian checks of widening under s and Xs, and of turning under arbitrary law coefficients.
+6. Rotating-block determinant, inverse, radial shear, component moments and elimination pass.
+7. Both radial shears vanish for the radial and cylinder-tangent drawings.
+These are identity checks. Smooth existence, density, localization and classification are mathematical arguments.
+Six signed volume factors
+Tangent and polar pushforwards
+Disk symbol with arbitrary tangent chart
+Both signs in the plane and meridian systems
+Cartesian polar force and potential
+Two tangential components and the carried length derivative
+Spherical pressure quadrature in Cartesian axes
+F1 normal : 0 of 34 nonzero curls at the mark
+F1 shell : 0 of 34 nonzero curls at the mark
+F2 normal : 0 of 34 nonzero curls at the mark
+F2 shell : 0 of 34 nonzero curls at the mark
+F3 negative A normal : 0 of 34 nonzero curls at the mark
+F3 negative A shell : 0 of 34 nonzero curls at the mark
+F3 stationary X normal : 0 of 34 nonzero curls at the mark
+F3 stationary X shell : 0 of 34 nonzero curls at the mark
+F3 twisted axis : 0 of 34 nonzero curls at the mark
+F4 sign -1 : 0 of 34 nonzero curls at the mark
+F4 sign 1 : 0 of 34 nonzero curls at the mark
+F5 meridian rays : 0 of 34 nonzero curls at the mark
+F5 shell : 0 of 34 nonzero curls at the mark
+F5 oblique horizontal : 0 of 34 nonzero curls at the mark
+F5 oblique forbidden tilt : 25 of 34 nonzero curls at the mark
+F0 circular projection : 0 of 34 nonzero curls at the mark
+F0 planar spiral : 0 of 34 nonzero curls at the mark
+F2 tangent but turning : 25 of 34 nonzero curls at the mark
+F1 zero tangent force with shear : 24 of 34 nonzero curls at the mark
+Half-stress curls, exact second derivatives at sample points only.
+order 2 leading determinant 615 unused 0
+order 3 leading determinant 119 unused 0
+order 4 leading determinant 903 unused 1
+order 5 leading determinant 805 unused 2
+order 6 leading determinant 910 unused 3
+order 7 leading determinant 936 unused 4
+145 rows, 125 columns, rank 125 modulo 1009
+Determinant in pivot row order 385
+Row indices from one in pivot order
+1 2 3 4 5 6 35 36 37 38 7 8 9 10 11 39 40 41 42 12 13 14 15 43 44 45 57 16 17 18 46 47 58 59 19 20 48 60 61 62 21 63 64 65 66 67 68 69 70 79 80 81 82 83 84 22 23 24 25 49 71 72 73 26 27 28 74 75 50 51 29 76 77 52 53 54 30 85 86 87 88 89 90 91 92 93 94 95 96 97 98 78 56 31 32 99 100 55 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127
+Layer shear and product-law obstruction
+Both pressure commutators and singular compatibility
+singular branch -1 undivided numerator -2*(3*R**2*U*a2 + R**2*a1 - R**2*d - U**3*a2 - 3*U**2*a1 - U**2*d)
+singular branch 1 undivided numerator -2*R**2*U*(R**2*U**3*a1 + R**2*U**3*d - 3*R**2*U**2*a2 - 3*U*a1 + U*d + a2)
+Zero axial derivative, both outer coefficients
+Cone compatibility polynomial
+Degree-(2,3) determinant and six evaluations
+Mixed meridian bracket and positive coefficient
+Affine horizontal commutator
+Reference slopes, radial images, pressures and rigid inclinations
+Turning stack, zero force, twist sign and normal circuit.
+Six first derivatives, weighted curl and divergence, flux and Mach square.
+Normal entry, angular solution, exact path and loss of zero spreading.
+Ruled bundle derivative and obstruction at the marked particle.
+All helical profiles, the two transverse rates and both special choices.
+Gold spiral, pressure shifts for three generators and the fixed-point determinant.
+Horizontal cancellation, remaining vertical force and traction derivative.
+Area ratio, logarithmic derivative, row Jacobian, trace and nilpotence.
+Plane equations, coordinate determinant, rotation and tangency coefficients, endpoint generator counts.
+Stationary row: six label derivatives after one transverse derivative give 720/h.
+The helical torsion cancels the angle component and the radial pressure force for W=s.
+Tangent derivatives: J, DG and the necessary rational identity.
+All nine angular and twelve scalar commutator entries, both constraints and minors.
+Rigid motion invariants, saddle and maximum slopes, norm transport and signed curl residual.
+a = 1 t0 = 0 slope = -4 : unit, tangent, divergence, acceleration and twist through degree six.
+a = 2 t0 = 2 slope = 7 : unit, tangent, divergence, acceleration and twist through degree six.
+a = -2 t0 = 1 slope = 26 : unit, tangent, divergence, acceleration and twist through degree six.
+a = 3 t0 = 5/2 slope = 8 : unit, tangent, divergence, acceleration and twist through degree six.
+a = -1 t0 = 0 slope = 4 : unit, tangent, divergence, acceleration and twist through degree six.
+Helicoid: closed gradient, flux, pressure force and zero spreading.
+Cylindrical pressure tests: a two-dimensional motion kernel through degree j+1.
+Normal evolution: both Jacobians, reciprocal vectors and volume factor.
+Planar controls: mixed derivatives, both closed forms and Cartesian force in a rotated basis.
+Cubic potential: scalar equation through linear terms, bending, spreading and determinant -3/2.
+Determinant -8
+Determinant -1/4
+All twelve equations and nine printed rates verified.
+Frame compatibility: (3a+2r)(t-c)=0. The t=c branch forces a=0.
+Second branch: resultant -6 times 4096 c^4 - 848 c^2 + 9, incompatible with the derivative of c.
+Normalized screw: unit tangent, signed twist, zero shear, divergence and pressure force.
+Moving spheres: normal transport gives the quadratic coefficient 3.
+Normal map: arbitrary density, skew chart, symmetric derivatives and characteristic speeds.
+Independent, incompatible tangent fields: defect flux has the predicted signs.
+Stationary profiles: both mixed derivatives and both scalar forms through degree eight.
+Same angles, Cartesian force test: a constant extension fails vertically in the two-sine example.
+Unscaled Hessians, frame curvature and scalar commutators give two full-rank solves.
+Second branch would require both 112 c^2 > 3 and 132 c^2 < 3.
+All four Cartesian force and shear tests and the screw crossing identities passed.
+Generator signs and center identity passed. The translation-free closure leaves three skew parameters.
+Axis family passed in Cartesian coordinates, including the obstruction, potentials and all three generators.
+Stack force, turning generator, both logarithmic sides and the tilted-stack test passed.
+A transverse offset of the axis would supply a second translation.
+An arbitrary pair of nonzero transverse linear parts detects every transverse offset.
+Translation recovery for general basis and three mixed bases passed, including dependent first pairs.
+Both roots give identical full traction on every x cut.
+Plane, cylinder, spiral and cone equations and profile determinant passed
+Axial and focus sequences agree, first polar exponent and normalization passed
+Rotated products, acoustic exceptions and pure-dilation quadratic turn passed.
+All three cylindrical force rows and the fiber integral passed for symbolic j.
+Both spherical undivided compatibility projections passed.
+Acoustic projection and fixed-cone action derivatives through the exceptional orders passed.
+Fifth-order obstruction in the original spherical products passed for symbolic initial cotangent.
+Spherical flux and radial projection identities hold.
+Both exceptional rates and the cubic, quartic and quintic forcing terms passed.
+Obstructed branch, z = -c*t**2/2 + t**5*(c**4/2 - 21*c**2/40 + 13/30) + t**4*(-c**3/2 + 13*c/24) + t**3*(c**2/2 - 2/3) + t
+With L=-c/2 the fifth row of d*d'-F is 9*(2*c**2 + 1)/10
+The arbitrary fourth coefficient cancels identically.
+Normalized resultant gcd after stripping endpoint powers: (9*x + 4)*(715*x**2 + 410*x + 396)
+Cubic example, d3 = -12*sqrt(10)/25 , both one-sided coefficients 5/8.
+Cubic example also passed the direct third-order spherical equation.
+Cubic free sides: d4,d5 {U4: 592/75, U5: -9607*sqrt(10)/750} singular Laurent part 11629/(5184*t) + 175*sqrt(10)/(144*t**2) + 5/(8*t**3)
+Principal Laurent terms of the amplitude normalization passed.
+Figure 4. The initially normal line inclines while the cut normal stays fixed.
+Figure 11. Resolving and recombining the two forces preserves the traction.
+Figure 15 experiment. Both pressure differences differentiate correctly. Material angles [53.3, 48.5]
+Comparison fields. Divergence, curl and ordered brackets agree, including the cylindrical frame.
+Figure 41. Both fields copy the layout. Only the screw coincides with the mass flux.
+Section 38. The traction discriminant is the square of the normal Mach number squared minus one.
+Two-wave disk. Force vanishes at entry. Eight-row determinant -4*a**9
+Screw surface. Radial polynomial verified independently of pressure rate.
+Moving frame. Three force components and signed twist verified.
+Oblique inclination. Polynomial factor, four limits and all three resultants verified.
+Flat contact. The three leading ratios give infinity, two and zero.
+Flat bend data: five at the constant jet, one on each disk (translation in y).
+Section pullback: all eight columns through order ten and characteristic recurrence agree.
+Exclusion tensor: trace zero, injection minor -36 even at the acoustic angle.
+Rim derivative: normalized flux Jacobian -Id, third harmonic, inclination Hessian determinant -25/4.
+Transport, divergence and curl rates cancel identically.
+The two slopes agree at the inner circle. Only the widened sector has decreasing slope.
+The two squared transverse dot products sum to I5 minus I4 squared.
+Both signed Hencky relations hold in the stated quarter-turn convention.
+Continuity and longitudinal balance select Mach sqrt(2) when spreading is nonzero.
+The logotropic enthalpy cancels kinetic energy per mass.
+The proposed cosmological energy density satisfies the isentropic differential identity.
+The scaled reciprocal-gradient flux derivative reflects in the plane normal to the gradient.
+Layered block. All five stress terms balance separately at any diagonal stretch.
+Vertical entries. Correct bend, quarter-turn invariance and rank eight at the center for every positive amplitude.
+Straight bundle. The two area coefficients are the trace and determinant of the slope derivative.
+Inverse tensor identity. Two principal directions, including coincident eigenvalues.
+Helical bundle. Both Euler balances, signed twist, transport, transverse sonic cylinder and unit electrical power.
+K. Pressure closure, frame compatibility, and the differentiated transverse reading.
+47. Cancellation in the oblique pressure trace, translation twist, and normal-arc quadratic.
+47. Cylinder products, unit-length branch, and g0 prime = 1/2.
+48. Both characteristic rows in all four orientations and determinant at the edge.
+K. Moving graph derivative, signed flux, and all three weighted coefficients.
+146. Flux reduction, m(0,u)=1+4u^2 and A(0,u)=4u+16u^3 through degree three.
+146-148. Primitive cancellation, integral kernel, radial Laplacian, and moment samples.
+F0 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F1 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F2 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F3 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F4 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F5 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+Reproduced twenty-four groups of algebraic checks and the six paired-view checks.

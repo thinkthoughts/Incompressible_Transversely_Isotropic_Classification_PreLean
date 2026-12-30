@@ -1,0 +1,6 @@
+Turning stack, zero force, twist sign and normal circuit.
+Six first derivatives, weighted curl and divergence, flux and Mach square.
+Normal entry, angular solution, exact path and loss of zero spreading.
+Ruled bundle derivative and obstruction at the marked particle.
+All helical profiles, the two transverse rates and both special choices.
+Gold spiral, pressure shifts for three generators and the fixed-point determinant.

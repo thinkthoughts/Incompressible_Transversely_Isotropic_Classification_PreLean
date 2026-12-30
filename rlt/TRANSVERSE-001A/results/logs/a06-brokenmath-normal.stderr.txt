@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/rltrun/run1/controls/brokenmath/verification/code/axis_audit.py", line 13, in <module>
+    check(-A.inv()*(-A*C)+C)
+  File "/home/rltrun/run1/controls/brokenmath/verification/code/axis_audit.py", line 9, in check
+    assert not any(s.cancel(x) for x in V),V
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Matrix([[-a*(-a*p + b*q)/(a**2 + b**2) - b*(-a*q - b*p)/(a**2 + b**2) + p], [-a*(-a*q - b*p)/(a**2 + b**2) + b*(-a*p + b*q)/(a**2 + b**2) + q]])

@@ -1,0 +1,10 @@
+Layer shear and product-law obstruction
+Both pressure commutators and singular compatibility
+singular branch -1 undivided numerator -2*(3*R**2*U*a2 + R**2*a1 - R**2*d - U**3*a2 - 3*U**2*a1 - U**2*d)
+singular branch 1 undivided numerator -2*R**2*U*(R**2*U**3*a1 + R**2*U**3*d - 3*R**2*U**2*a2 - 3*U*a1 + U*d + a2)
+Zero axial derivative, both outer coefficients
+Cone compatibility polynomial
+Degree-(2,3) determinant and six evaluations
+Mixed meridian bracket and positive coefficient
+Affine horizontal commutator
+Reference slopes, radial images, pressures and rigid inclinations

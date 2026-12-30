@@ -1,0 +1,4 @@
+/home/rltrun/run1/venv/bin/python -B scripts/manifest.py
+/home/rltrun/run1/venv/bin/python -B scripts/review.py
+/home/rltrun/run1/venv/bin/python -B scripts/index.py
+/home/rltrun/run1/venv/bin/python -B verification/verify.py

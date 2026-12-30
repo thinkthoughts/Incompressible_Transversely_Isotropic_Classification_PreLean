@@ -1,0 +1,5 @@
+Layered block. All five stress terms balance separately at any diagonal stretch.
+Vertical entries. Correct bend, quarter-turn invariance and rank eight at the center for every positive amplitude.
+Straight bundle. The two area coefficients are the trace and determinant of the slope derivative.
+Inverse tensor identity. Two principal directions, including coincident eigenvalues.
+Helical bundle. Both Euler balances, signed twist, transport, transverse sonic cylinder and unit electrical power.

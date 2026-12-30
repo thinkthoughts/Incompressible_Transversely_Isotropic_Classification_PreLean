@@ -1,0 +1,3 @@
+Unscaled Hessians, frame curvature and scalar commutators give two full-rank solves.
+Second branch would require both 112 c^2 > 3 and 132 c^2 < 3.
+All four Cartesian force and shear tests and the screw crossing identities passed.

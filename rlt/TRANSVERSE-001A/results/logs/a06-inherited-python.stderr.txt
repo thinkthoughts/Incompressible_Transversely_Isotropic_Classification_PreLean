@@ -1,0 +1,2 @@
+make: /nonexistent/inherited-python: No such file or directory
+make: *** [Makefile:15: manifest] Error 127

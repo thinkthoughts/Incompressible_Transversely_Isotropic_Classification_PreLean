@@ -1,0 +1,7 @@
+The two slopes agree at the inner circle. Only the widened sector has decreasing slope.
+The two squared transverse dot products sum to I5 minus I4 squared.
+Both signed Hencky relations hold in the stated quarter-turn convention.
+Continuity and longitudinal balance select Mach sqrt(2) when spreading is nonzero.
+The logotropic enthalpy cancels kinetic energy per mass.
+The proposed cosmological energy density satisfies the isentropic differential identity.
+The scaled reciprocal-gradient flux derivative reflects in the plane normal to the gradient.

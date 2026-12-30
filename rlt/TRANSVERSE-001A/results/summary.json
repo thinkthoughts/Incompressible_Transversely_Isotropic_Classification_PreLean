@@ -1,0 +1,586 @@
+{
+ "registration": "RLT-TRANSVERSE-001A",
+ "pin": "6e3f80b2442050d3077cdab017c21ac150a6e907",
+ "problems": 0,
+ "strip_equal": 25,
+ "raw_equal": 25,
+ "obligations": {
+  "T-A01": {
+   "required": 7,
+   "as_expected": 7
+  },
+  "T-A02": {
+   "required": 7,
+   "as_expected": 7
+  },
+  "T-A03": {
+   "required": 4,
+   "as_expected": 4
+  },
+  "T-A04": {
+   "required": 26,
+   "as_expected": 26
+  },
+  "T-A05": {
+   "required": 1,
+   "as_expected": 1
+  },
+  "T-A06": {
+   "required": 54,
+   "as_expected": 54
+  },
+  "T-A07": {
+   "required": 4,
+   "as_expected": 4
+  }
+ },
+ "records": [
+  {
+   "record": "identities",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "134dceba594a7fafaf9523d5272ba4f4915b9108f225aa64abb0d7995409f3d4",
+   "transcript_sha256": "134dceba594a7fafaf9523d5272ba4f4915b9108f225aa64abb0d7995409f3d4",
+   "stderr_bytes": 0,
+   "cpu_s": 5.38,
+   "wall_s": 5.39,
+   "max_rss_mb": 62.2
+  },
+  {
+   "record": "atlas_checks",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "a3344d35982083a322070705ae98c5b51ef68057ed5c0f6e71346ce9a7943228",
+   "transcript_sha256": "a3344d35982083a322070705ae98c5b51ef68057ed5c0f6e71346ce9a7943228",
+   "stderr_bytes": 0,
+   "cpu_s": 2.14,
+   "wall_s": 2.15,
+   "max_rss_mb": 59.2
+  },
+  {
+   "record": "cartesian",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "8bffd8a04d215f5a3d52a8ac7a7bdb28f2abe2dd7a8089759731b4761d088152",
+   "transcript_sha256": "8bffd8a04d215f5a3d52a8ac7a7bdb28f2abe2dd7a8089759731b4761d088152",
+   "stderr_bytes": 0,
+   "cpu_s": 0.25,
+   "wall_s": 0.27,
+   "max_rss_mb": 11.9
+  },
+  {
+   "record": "sheet",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "a21e21f205ca3cae8deaeae49a7ee9a3d55951686c35917e721ebeb47184f0cb",
+   "transcript_sha256": "a21e21f205ca3cae8deaeae49a7ee9a3d55951686c35917e721ebeb47184f0cb",
+   "stderr_bytes": 0,
+   "cpu_s": 0.59,
+   "wall_s": 0.61,
+   "max_rss_mb": 11.8
+  },
+  {
+   "record": "branches",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "56232fa31d1268bd7666106e4cd73467773678186b5d1a5ee7e821419698d43b",
+   "transcript_sha256": "56232fa31d1268bd7666106e4cd73467773678186b5d1a5ee7e821419698d43b",
+   "stderr_bytes": 0,
+   "cpu_s": 4.31,
+   "wall_s": 4.34,
+   "max_rss_mb": 61.8
+  },
+  {
+   "record": "geometry",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "3fc780b1811eb90a5cb23ff61c32e4e373816b59d26c2bbcc5f1766c4161dbb9",
+   "transcript_sha256": "3fc780b1811eb90a5cb23ff61c32e4e373816b59d26c2bbcc5f1766c4161dbb9",
+   "stderr_bytes": 0,
+   "cpu_s": 2.95,
+   "wall_s": 3.0,
+   "max_rss_mb": 61.2
+  },
+  {
+   "record": "rows",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "77cb14f3f571d517c2463ef6d0dd2c788963c21aef1760eb68ab3c05ca127a89",
+   "transcript_sha256": "77cb14f3f571d517c2463ef6d0dd2c788963c21aef1760eb68ab3c05ca127a89",
+   "stderr_bytes": 0,
+   "cpu_s": 2.62,
+   "wall_s": 2.64,
+   "max_rss_mb": 60.3
+  },
+  {
+   "record": "euler",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "2a4a1d744c2119822eb226f3bbb6ecdd89556ea309cf8c973e55686f221ea148",
+   "transcript_sha256": "2a4a1d744c2119822eb226f3bbb6ecdd89556ea309cf8c973e55686f221ea148",
+   "stderr_bytes": 0,
+   "cpu_s": 3.19,
+   "wall_s": 3.2,
+   "max_rss_mb": 60.1
+  },
+  {
+   "record": "saddle",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "5615512ac5d8fa9524871247dc15543f8eea99f268b9f215b927bd8fd2c26ddb",
+   "transcript_sha256": "5615512ac5d8fa9524871247dc15543f8eea99f268b9f215b927bd8fd2c26ddb",
+   "stderr_bytes": 0,
+   "cpu_s": 8.96,
+   "wall_s": 8.98,
+   "max_rss_mb": 68.1
+  },
+  {
+   "record": "twist",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "bba3b28a37d9f8f4c349d5c4be08f09eb9867f5adfd52792717ec16bc2211025",
+   "transcript_sha256": "bba3b28a37d9f8f4c349d5c4be08f09eb9867f5adfd52792717ec16bc2211025",
+   "stderr_bytes": 0,
+   "cpu_s": 2.48,
+   "wall_s": 2.49,
+   "max_rss_mb": 60.4
+  },
+  {
+   "record": "shear",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "f1b20f58bf09602caa84a49fab89a699e540f16540162204fbe3e61a1c2ef69e",
+   "transcript_sha256": "f1b20f58bf09602caa84a49fab89a699e540f16540162204fbe3e61a1c2ef69e",
+   "stderr_bytes": 0,
+   "cpu_s": 2.87,
+   "wall_s": 2.88,
+   "max_rss_mb": 60.3
+  },
+  {
+   "record": "compatibility",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "f28aac3d09ad467f9d534f2f66131fee21c92cbd1cca8c7a1e939262e5b48cfe",
+   "transcript_sha256": "f28aac3d09ad467f9d534f2f66131fee21c92cbd1cca8c7a1e939262e5b48cfe",
+   "stderr_bytes": 0,
+   "cpu_s": 3.03,
+   "wall_s": 3.04,
+   "max_rss_mb": 63.7
+  },
+  {
+   "record": "round_audit",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "474832443d966fbda1211bf330476f1f9611fd7ec536d1a7d51c557b3b880fec",
+   "transcript_sha256": "474832443d966fbda1211bf330476f1f9611fd7ec536d1a7d51c557b3b880fec",
+   "stderr_bytes": 0,
+   "cpu_s": 4.2,
+   "wall_s": 4.21,
+   "max_rss_mb": 62.8
+  },
+  {
+   "record": "three",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "8d0706dc720fc7128e6383c9ae8fd22e51e1f4768ccce5eca9801d211e121b06",
+   "transcript_sha256": "8d0706dc720fc7128e6383c9ae8fd22e51e1f4768ccce5eca9801d211e121b06",
+   "stderr_bytes": 0,
+   "cpu_s": 2.8,
+   "wall_s": 2.81,
+   "max_rss_mb": 60.4
+  },
+  {
+   "record": "axis_audit",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "8bfd91699349b8979d38ad72abbb9a9f6e61cfc8c0fff234158571205f0569ca",
+   "transcript_sha256": "8bfd91699349b8979d38ad72abbb9a9f6e61cfc8c0fff234158571205f0569ca",
+   "stderr_bytes": 0,
+   "cpu_s": 1.94,
+   "wall_s": 1.94,
+   "max_rss_mb": 58.9
+  },
+  {
+   "record": "orbits",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "ff032ba05593f8a198e5bcc1abb9a16bdb5b82f4070f85a2bc83dcd9483923bd",
+   "transcript_sha256": "ff032ba05593f8a198e5bcc1abb9a16bdb5b82f4070f85a2bc83dcd9483923bd",
+   "stderr_bytes": 0,
+   "cpu_s": 1.93,
+   "wall_s": 1.94,
+   "max_rss_mb": 59.2
+  },
+  {
+   "record": "exceptional",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "566dbbd7472495d88df573143ee890e2cfc6a89132dcd1bfb2b31974d73bfda7",
+   "transcript_sha256": "566dbbd7472495d88df573143ee890e2cfc6a89132dcd1bfb2b31974d73bfda7",
+   "stderr_bytes": 0,
+   "cpu_s": 3.0,
+   "wall_s": 3.02,
+   "max_rss_mb": 61.3
+  },
+  {
+   "record": "cone_checks",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "1006a707e2c6777a45f1d9f76714edb0fda56bc500e8b44f974b3012aece710a",
+   "transcript_sha256": "1006a707e2c6777a45f1d9f76714edb0fda56bc500e8b44f974b3012aece710a",
+   "stderr_bytes": 0,
+   "cpu_s": 4.0,
+   "wall_s": 4.01,
+   "max_rss_mb": 63.9
+  },
+  {
+   "record": "links",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "91f58fbfce1f4a00d7633bd37859c5daf3456b98b9cf9e3d9d51da0ee90d61ac",
+   "transcript_sha256": "91f58fbfce1f4a00d7633bd37859c5daf3456b98b9cf9e3d9d51da0ee90d61ac",
+   "stderr_bytes": 0,
+   "cpu_s": 2.16,
+   "wall_s": 2.17,
+   "max_rss_mb": 59.4
+  },
+  {
+   "record": "one",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "2d1698b112313a2448d83bb6db9599ef39c19cf0f7968964c6ac9f580630dc0a",
+   "transcript_sha256": "2d1698b112313a2448d83bb6db9599ef39c19cf0f7968964c6ac9f580630dc0a",
+   "stderr_bytes": 0,
+   "cpu_s": 2.52,
+   "wall_s": 2.53,
+   "max_rss_mb": 61.1
+  },
+  {
+   "record": "disk_audit",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "8594625e6d3005ee772ea2850befcf3a626f4bf4cf615d7214ef99ca13fb5c95",
+   "transcript_sha256": "8594625e6d3005ee772ea2850befcf3a626f4bf4cf615d7214ef99ca13fb5c95",
+   "stderr_bytes": 0,
+   "cpu_s": 3.5,
+   "wall_s": 3.52,
+   "max_rss_mb": 60.7
+  },
+  {
+   "record": "review_links",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "a8ac22fb56da31a4f9cddb97226c1039d227a109f6740abe82c7c1e9d1548cfa",
+   "transcript_sha256": "a8ac22fb56da31a4f9cddb97226c1039d227a109f6740abe82c7c1e9d1548cfa",
+   "stderr_bytes": 0,
+   "cpu_s": 2.73,
+   "wall_s": 2.75,
+   "max_rss_mb": 60.3
+  },
+  {
+   "record": "comparisons",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "1132c5e39e13e5c54282115297bb498ccbe60f0054930cb8d09e9978f2d9f02f",
+   "transcript_sha256": "1132c5e39e13e5c54282115297bb498ccbe60f0054930cb8d09e9978f2d9f02f",
+   "stderr_bytes": 0,
+   "cpu_s": 2.32,
+   "wall_s": 2.33,
+   "max_rss_mb": 59.6
+  },
+  {
+   "record": "continuation",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "52824f51981a03b70c0ac7f18bec3440249701bdab7dacff447f0e0074b614e6",
+   "transcript_sha256": "52824f51981a03b70c0ac7f18bec3440249701bdab7dacff447f0e0074b614e6",
+   "stderr_bytes": 0,
+   "cpu_s": 3.03,
+   "wall_s": 3.04,
+   "max_rss_mb": 60.7
+  },
+  {
+   "record": "paired",
+   "exit_code": 0,
+   "strip_equal": true,
+   "raw_equal": true,
+   "stdout_sha256": "2cd8ee8af472e929b44ed2710fe17e758f12bf4530803e2756efdadd28b1bec0",
+   "transcript_sha256": "2cd8ee8af472e929b44ed2710fe17e758f12bf4530803e2756efdadd28b1bec0",
+   "stderr_bytes": 0,
+   "cpu_s": 1.39,
+   "wall_s": 1.4,
+   "max_rss_mb": 71.3
+  }
+ ],
+ "controls": [
+  {
+   "id": "a06-pristine-manifest",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "positive control"
+  },
+  {
+   "id": "a06-pristine-harness",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "positive control"
+  },
+  {
+   "id": "a06-mutate-manifest",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream detects"
+  },
+  {
+   "id": "a06-mutate-harness",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-delete-manifest",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream detects"
+  },
+  {
+   "id": "a06-delete-harness",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-unlisted-manifest",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "UPSTREAM GAP: an unlisted file is accepted"
+  },
+  {
+   "id": "a06-unlisted-review",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "UPSTREAM GAP: an unlisted file is accepted"
+  },
+  {
+   "id": "a06-unlisted-harness",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-shadow-manifest",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "UPSTREAM GAP: an unlisted sympy.py is accepted"
+  },
+  {
+   "id": "a06-shadow-replay",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "UPSTREAM GAP: replay passes while the SymPy groups compute nothing"
+  },
+  {
+   "id": "a06-shadow-harness",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-transcript-replay",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream detects"
+  },
+  {
+   "id": "a06-transcript-harness",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-tolerated-replay",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "UPSTREAM TOLERANCE: outer whitespace in a transcript and stderr output are not compared"
+  },
+  {
+   "id": "a06-tolerated-harness",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-cmdfail-replay",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream detects, although the printed text is correct"
+  },
+  {
+   "id": "a06-stub-replay",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream detects a program that exits 0 without output"
+  },
+  {
+   "id": "a06-optimize-driver-flag",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "upstream detects"
+  },
+  {
+   "id": "a06-optimize-replay-env",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream detects"
+  },
+  {
+   "id": "a06-optimize-review-env",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream detects"
+  },
+  {
+   "id": "a06-optimize-manifest-env",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "expected: manifest.py raises and uses no assertion"
+  },
+  {
+   "id": "a06-brokenmath-normal",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "upstream detects a false identity"
+  },
+  {
+   "id": "a06-brokenmath-optimized",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "UPSTREAM GAP: a program run directly has no assertion guard, so a false identity prints the expected transcript"
+  },
+  {
+   "id": "a06-inherited-python",
+   "expected": "nonzero",
+   "exit_code": 2,
+   "as_expected": true,
+   "meaning": "upstream honours an inherited PYTHON, so the explicit override is needed"
+  },
+  {
+   "id": "a06-timeout",
+   "expected": "timeout",
+   "exit_code": -9,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-pristine",
+   "expected": "zero",
+   "exit_code": 0,
+   "as_expected": true,
+   "meaning": "positive control"
+  },
+  {
+   "id": "a06-evidence-missing-receipt",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-missing-log",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-altered-log",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-altered-log-resealed",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-false-exit",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-false-success",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-wrong-command",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  },
+  {
+   "id": "a06-evidence-unsealed-edit",
+   "expected": "nonzero",
+   "exit_code": 1,
+   "as_expected": true,
+   "meaning": "harness detects"
+  }
+ ]
+}

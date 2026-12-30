@@ -1,0 +1,7 @@
+Determinant -8
+Determinant -1/4
+All twelve equations and nine printed rates verified.
+Frame compatibility: (3a+2r)(t-c)=0. The t=c branch forces a=0.
+Second branch: resultant -6 times 4096 c^4 - 848 c^2 + 9, incompatible with the derivative of c.
+Normalized screw: unit tangent, signed twist, zero shear, divergence and pressure force.
+Moving spheres: normal transport gives the quadratic coefficient 3.

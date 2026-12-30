@@ -1,0 +1,3 @@
+An arbitrary pair of nonzero transverse linear parts detects every transverse offset.
+Translation recovery for general basis and three mixed bases passed, including dependent first pairs.
+Both roots give identical full traction on every x cut.

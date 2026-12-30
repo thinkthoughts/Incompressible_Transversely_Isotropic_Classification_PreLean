@@ -1,0 +1,5 @@
+Two-wave disk. Force vanishes at entry. Eight-row determinant -4*a**9
+Screw surface. Radial polynomial verified independently of pressure rate.
+Moving frame. Three force components and signed twist verified.
+Oblique inclination. Polynomial factor, four limits and all three resultants verified.
+Flat contact. The three leading ratios give infinity, two and zero.

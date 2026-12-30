@@ -1,0 +1,1 @@
+1124 local Markdown links resolved. Both PDFs and the citation targets passed.

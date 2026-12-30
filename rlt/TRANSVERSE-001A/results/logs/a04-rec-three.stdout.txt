@@ -1,0 +1,4 @@
+Generator signs and center identity passed. The translation-free closure leaves three skew parameters.
+Axis family passed in Cartesian coordinates, including the obstruction, potentials and all three generators.
+Stack force, turning generator, both logarithmic sides and the tilted-stack test passed.
+A transverse offset of the axis would supply a second translation.

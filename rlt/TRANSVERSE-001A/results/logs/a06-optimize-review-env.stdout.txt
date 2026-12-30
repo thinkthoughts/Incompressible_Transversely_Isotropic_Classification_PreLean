@@ -1,0 +1,3 @@
+/home/rltrun/run1/venv/bin/python -B scripts/manifest.py
+Checked 273 SHA-256 entries.
+/home/rltrun/run1/venv/bin/python -B scripts/review.py

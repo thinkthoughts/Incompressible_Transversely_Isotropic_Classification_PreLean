@@ -1,0 +1,2 @@
+Check failed for verification/checks/euler.txt
+make: *** [Makefile:15: manifest] Error 1

@@ -1,0 +1,1 @@
+HEAD is now at 6e3f80b Initial pre-Lean release of the classification of universal placement/material layout pairs for incompressible transversely isotropic solids.

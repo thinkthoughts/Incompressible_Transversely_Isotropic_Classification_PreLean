@@ -1,0 +1,10 @@
+PROBLEM MISSING_RECEIPT a04-rec-euler
+PROBLEM DRIVER_CONCATENATION
+PROBLEM RECORD_COUNT 24
+T-A01: 7 of 7 as registered
+T-A02: 7 of 7 as registered
+T-A03: 4 of 4 as registered
+T-A04: 25 of 26 as registered
+T-A05: 1 of 1 as registered
+records strip-equal 24/25, byte-equal 24/25
+EVIDENCE REJECTED, 3 problems

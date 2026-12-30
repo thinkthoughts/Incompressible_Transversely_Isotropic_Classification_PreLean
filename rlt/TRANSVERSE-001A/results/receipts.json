@@ -1,0 +1,3481 @@
+[
+ {
+  "id": "a01-clone",
+  "obligation": "T-A01",
+  "argv": [
+   "git",
+   "clone",
+   "--no-checkout",
+   "https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean",
+   "$RUN/checkout"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:32.034+00:00",
+  "ended_utc": "2026-12-30T20:31:33.193+00:00",
+  "wall_s": 1.16,
+  "cpu_s": 0.55,
+  "max_rss_mb": 15.1,
+  "stdout": {
+   "log": "logs/a01-clone.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a01-clone.stderr.txt",
+   "bytes": 45,
+   "sha256": "577fbc9f7386388da03d709e50b1978ae6a763dbb91eb08519c3cb2c15ee2ed0"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a01-checkout",
+  "obligation": "T-A01",
+  "argv": [
+   "git",
+   "-c",
+   "advice.detachedHead=false",
+   "checkout",
+   "--detach",
+   "6e3f80b2442050d3077cdab017c21ac150a6e907"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:33.194+00:00",
+  "ended_utc": "2026-12-30T20:31:33.338+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.14,
+  "max_rss_mb": 35.1,
+  "stdout": {
+   "log": "logs/a01-checkout.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a01-checkout.stderr.txt",
+   "bytes": 165,
+   "sha256": "4027016743cca11baf044059973317871605be6a976ad285795bc41e2d9c0b66"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a01-pin",
+  "obligation": "T-A01",
+  "argv": [
+   "git",
+   "rev-parse",
+   "HEAD",
+   "HEAD^{tree}"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:33.339+00:00",
+  "ended_utc": "2026-12-30T20:31:33.362+00:00",
+  "wall_s": 0.02,
+  "cpu_s": 0.0,
+  "max_rss_mb": 11.1,
+  "stdout": {
+   "log": "logs/a01-pin.stdout.txt",
+   "bytes": 82,
+   "sha256": "b0e9f47f75c0faf5cdb258d71d836a3645df499e842b3afd5ed5ac5701f66b48"
+  },
+  "stderr": {
+   "log": "logs/a01-pin.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a01-fsck",
+  "obligation": "T-A01",
+  "argv": [
+   "git",
+   "fsck",
+   "--full",
+   "--no-dangling"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:33.363+00:00",
+  "ended_utc": "2026-12-30T20:31:33.689+00:00",
+  "wall_s": 0.33,
+  "cpu_s": 0.31,
+  "max_rss_mb": 42.8,
+  "stdout": {
+   "log": "logs/a01-fsck.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a01-fsck.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a01-sha256sum",
+  "obligation": "T-A01",
+  "argv": [
+   "sha256sum",
+   "--check",
+   "--strict",
+   "SHA256SUMS"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:33.691+00:00",
+  "ended_utc": "2026-12-30T20:31:33.734+00:00",
+  "wall_s": 0.04,
+  "cpu_s": 0.03,
+  "max_rss_mb": 11.2,
+  "stdout": {
+   "log": "logs/a01-sha256sum.stdout.txt",
+   "bytes": 8885,
+   "sha256": "a959861baab5aed8c2d7f1a2d8cdea387cac6be4870e7fa5c51508c2da659800"
+  },
+  "stderr": {
+   "log": "logs/a01-sha256sum.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a01-inventory",
+  "obligation": "T-A01",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/checkout",
+   "--git",
+   "--out",
+   "$RUN/results/inventory.tsv"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:33.736+00:00",
+  "ended_utc": "2026-12-30T20:31:33.899+00:00",
+  "wall_s": 0.16,
+  "cpu_s": 0.14,
+  "max_rss_mb": 36.2,
+  "stdout": {
+   "log": "logs/a01-inventory.stdout.txt",
+   "bytes": 218,
+   "sha256": "a694850af3595e63f1e9be08f955f3021ca94bc3797d34b5e082cb0443731ab6"
+  },
+  "stderr": {
+   "log": "logs/a01-inventory.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a01-custody",
+  "obligation": "T-A01",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/custody.py",
+   "$FORK",
+   "6e3f80b2442050d3077cdab017c21ac150a6e907",
+   "ea1afca464e04f8e2f3b3da722c085c025bb0aca"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:33.901+00:00",
+  "ended_utc": "2026-12-30T20:31:34.045+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.14,
+  "max_rss_mb": 14.0,
+  "stdout": {
+   "log": "logs/a01-custody.stdout.txt",
+   "bytes": 134,
+   "sha256": "7842cf8b4cd0a2211c352165e742c2c4420a60241a23fa6a15c87ab989b7296e"
+  },
+  "stderr": {
+   "log": "logs/a01-custody.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a02-venv",
+  "obligation": "T-A02",
+  "argv": [
+   "$SYS",
+   "-m",
+   "venv",
+   "$RUN/venv"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:34.047+00:00",
+  "ended_utc": "2026-12-30T20:31:37.023+00:00",
+  "wall_s": 2.98,
+  "cpu_s": 2.83,
+  "max_rss_mb": 76.4,
+  "stdout": {
+   "log": "logs/a02-venv.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a02-venv.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a03-manifest",
+  "obligation": "T-A03",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:37.026+00:00",
+  "ended_utc": "2026-12-30T20:31:37.130+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.09,
+  "max_rss_mb": 15.0,
+  "stdout": {
+   "log": "logs/a03-manifest.stdout.txt",
+   "bytes": 86,
+   "sha256": "ed5270faad4df349c50c9953f1bb17d899e1edd4fbd76844e41ab8dc616b3697"
+  },
+  "stderr": {
+   "log": "logs/a03-manifest.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a02-install",
+  "obligation": "T-A02",
+  "argv": [
+   "$PY",
+   "-m",
+   "pip",
+   "install",
+   "--no-input",
+   "--disable-pip-version-check",
+   "--no-cache-dir",
+   "--only-binary",
+   ":all:",
+   "--report",
+   "$RUN/tmp/pip-report.json",
+   "-r",
+   "requirements.txt"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 1800,
+  "started_utc": "2026-12-30T20:31:37.133+00:00",
+  "ended_utc": "2026-12-30T20:31:43.861+00:00",
+  "wall_s": 6.73,
+  "cpu_s": 4.91,
+  "max_rss_mb": 104.2,
+  "stdout": {
+   "log": "logs/a02-install.stdout.txt",
+   "bytes": 6836,
+   "sha256": "73b9c456c9591fb9794bc310b453f135e17a7340d38ec4dc9d07c37ea5cd2427"
+  },
+  "stderr": {
+   "log": "logs/a02-install.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a02-pip-check",
+  "obligation": "T-A02",
+  "argv": [
+   "$PY",
+   "-m",
+   "pip",
+   "check",
+   "--disable-pip-version-check"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:43.864+00:00",
+  "ended_utc": "2026-12-30T20:31:44.372+00:00",
+  "wall_s": 0.51,
+  "cpu_s": 0.49,
+  "max_rss_mb": 48.3,
+  "stdout": {
+   "log": "logs/a02-pip-check.stdout.txt",
+   "bytes": 30,
+   "sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09"
+  },
+  "stderr": {
+   "log": "logs/a02-pip-check.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a02-freeze",
+  "obligation": "T-A02",
+  "argv": [
+   "$PY",
+   "-m",
+   "pip",
+   "freeze",
+   "--disable-pip-version-check"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:44.375+00:00",
+  "ended_utc": "2026-12-30T20:31:44.803+00:00",
+  "wall_s": 0.43,
+  "cpu_s": 0.42,
+  "max_rss_mb": 47.8,
+  "stdout": {
+   "log": "logs/a02-freeze.stdout.txt",
+   "bytes": 244,
+   "sha256": "9e426a91c2d9a13cf4fa6cebbe7b574a16b97d7a527794a541822e86fd9219cd"
+  },
+  "stderr": {
+   "log": "logs/a02-freeze.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a02-environment",
+  "obligation": "T-A02",
+  "argv": [
+   "$PY",
+   "-B",
+   "$PKG/environment.py",
+   "requirements.txt",
+   "$RUN/tmp/pip-report.json",
+   "$RUN/results/environment.json"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:44.805+00:00",
+  "ended_utc": "2026-12-30T20:31:48.215+00:00",
+  "wall_s": 3.41,
+  "cpu_s": 3.36,
+  "max_rss_mb": 208.8,
+  "stdout": {
+   "log": "logs/a02-environment.stdout.txt",
+   "bytes": 4125,
+   "sha256": "2a9f354fec753f71e531d4203b4d746b2f2a90f42dce39fa4bbb5ca4dca3894e"
+  },
+  "stderr": {
+   "log": "logs/a02-environment.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a02-make-dry-run",
+  "obligation": "T-A02",
+  "argv": [
+   "make",
+   "-n",
+   "PYTHON=$PY",
+   "manifest",
+   "review",
+   "replay"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:48.217+00:00",
+  "ended_utc": "2026-12-30T20:31:48.240+00:00",
+  "wall_s": 0.02,
+  "cpu_s": 0.0,
+  "max_rss_mb": 11.3,
+  "stdout": {
+   "log": "logs/a02-make-dry-run.stdout.txt",
+   "bytes": 226,
+   "sha256": "461a575c8910461478a2860cb209000e50379d1d6d560cacf7d82a33a3d2b507"
+  },
+  "stderr": {
+   "log": "logs/a02-make-dry-run.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a02-make-interpreter",
+  "obligation": "T-A02",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "--eval",
+   "rlt-probe:; @$(PY) -c \"import sys; print(sys.executable, sys.version_info[:2], __debug__)\"",
+   "rlt-probe"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:31:48.245+00:00",
+  "ended_utc": "2026-12-30T20:31:48.288+00:00",
+  "wall_s": 0.04,
+  "cpu_s": 0.02,
+  "max_rss_mb": 11.3,
+  "stdout": {
+   "log": "logs/a02-make-interpreter.stdout.txt",
+   "bytes": 47,
+   "sha256": "963ba03db189913fb884c078b3b0dc05609a95f6296693db153720ddc38e437b"
+  },
+  "stderr": {
+   "log": "logs/a02-make-interpreter.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a03-review",
+  "obligation": "T-A03",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "review"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 1800,
+  "started_utc": "2026-12-30T20:31:48.290+00:00",
+  "ended_utc": "2026-12-30T20:31:51.961+00:00",
+  "wall_s": 3.67,
+  "cpu_s": 3.64,
+  "max_rss_mb": 146.2,
+  "stdout": {
+   "log": "logs/a03-review.stdout.txt",
+   "bytes": 357,
+   "sha256": "ea84bab26ca3b6dfd6b00d83ce9f400e0d4380d3f4ee1485a3c3b3686625cd0b"
+  },
+  "stderr": {
+   "log": "logs/a03-review.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a03-review-links",
+  "obligation": "T-A03",
+  "argv": [
+   "$PY",
+   "-B",
+   "scripts/review.py"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 1800,
+  "started_utc": "2026-12-30T20:31:51.965+00:00",
+  "ended_utc": "2026-12-30T20:31:52.858+00:00",
+  "wall_s": 0.89,
+  "cpu_s": 0.87,
+  "max_rss_mb": 145.7,
+  "stdout": {
+   "log": "logs/a03-review-links.stdout.txt",
+   "bytes": 79,
+   "sha256": "f1d01e063363088a2c6b5a1beca1e25ab50c512ac0968ad381f59a4b7112c6c0"
+  },
+  "stderr": {
+   "log": "logs/a03-review-links.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a03-review-index",
+  "obligation": "T-A03",
+  "argv": [
+   "$PY",
+   "-B",
+   "scripts/index.py"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 1800,
+  "started_utc": "2026-12-30T20:31:52.861+00:00",
+  "ended_utc": "2026-12-30T20:31:55.418+00:00",
+  "wall_s": 2.56,
+  "cpu_s": 2.54,
+  "max_rss_mb": 146.0,
+  "stdout": {
+   "log": "logs/a03-review-index.stdout.txt",
+   "bytes": 83,
+   "sha256": "5f4763f8372959e1601e36a1dfd346cf899bd11123e295ce107b525251dc445a"
+  },
+  "stderr": {
+   "log": "logs/a03-review-index.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-driver",
+  "obligation": "T-A04",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "replay"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 10800,
+  "started_utc": "2026-12-30T20:31:55.420+00:00",
+  "ended_utc": "2026-12-30T20:33:24.103+00:00",
+  "wall_s": 88.68,
+  "cpu_s": 83.22,
+  "max_rss_mb": 70.9,
+  "stdout": {
+   "log": "logs/a04-driver.stdout.txt",
+   "bytes": 11913,
+   "sha256": "01d9291b16ffcc56f62516d5236e8cf8870bd3c7f3d46e299b3396a86cecdec3"
+  },
+  "stderr": {
+   "log": "logs/a04-driver.stderr.txt",
+   "bytes": 63,
+   "sha256": "cace1071573ef725e762e8856427937617c8c67e5d0784c45c0e854e56a803a8"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-identities",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/identities.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:24.105+00:00",
+  "ended_utc": "2026-12-30T20:33:29.497+00:00",
+  "wall_s": 5.39,
+  "cpu_s": 5.38,
+  "max_rss_mb": 62.2,
+  "stdout": {
+   "log": "logs/a04-rec-identities.stdout.txt",
+   "bytes": 674,
+   "sha256": "134dceba594a7fafaf9523d5272ba4f4915b9108f225aa64abb0d7995409f3d4"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-identities.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-atlas_checks",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/atlas_checks.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:29.499+00:00",
+  "ended_utc": "2026-12-30T20:33:31.649+00:00",
+  "wall_s": 2.15,
+  "cpu_s": 2.14,
+  "max_rss_mb": 59.2,
+  "stdout": {
+   "log": "logs/a04-rec-atlas_checks.stdout.txt",
+   "bytes": 287,
+   "sha256": "a3344d35982083a322070705ae98c5b51ef68057ed5c0f6e71346ce9a7943228"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-atlas_checks.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-cartesian",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/cartesian.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:31.652+00:00",
+  "ended_utc": "2026-12-30T20:33:31.917+00:00",
+  "wall_s": 0.27,
+  "cpu_s": 0.25,
+  "max_rss_mb": 11.9,
+  "stdout": {
+   "log": "logs/a04-rec-cartesian.stdout.txt",
+   "bytes": 1085,
+   "sha256": "8bffd8a04d215f5a3d52a8ac7a7bdb28f2abe2dd7a8089759731b4761d088152"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-cartesian.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-sheet",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/sheet.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:31.920+00:00",
+  "ended_utc": "2026-12-30T20:33:32.530+00:00",
+  "wall_s": 0.61,
+  "cpu_s": 0.59,
+  "max_rss_mb": 11.8,
+  "stdout": {
+   "log": "logs/a04-rec-sheet.stdout.txt",
+   "bytes": 755,
+   "sha256": "a21e21f205ca3cae8deaeae49a7ee9a3d55951686c35917e721ebeb47184f0cb"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-sheet.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-branches",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/branches.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:32.532+00:00",
+  "ended_utc": "2026-12-30T20:33:36.869+00:00",
+  "wall_s": 4.34,
+  "cpu_s": 4.31,
+  "max_rss_mb": 61.8,
+  "stdout": {
+   "log": "logs/a04-rec-branches.stdout.txt",
+   "bytes": 578,
+   "sha256": "56232fa31d1268bd7666106e4cd73467773678186b5d1a5ee7e821419698d43b"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-branches.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-geometry",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/geometry.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:36.872+00:00",
+  "ended_utc": "2026-12-30T20:33:39.869+00:00",
+  "wall_s": 3.0,
+  "cpu_s": 2.95,
+  "max_rss_mb": 61.2,
+  "stdout": {
+   "log": "logs/a04-rec-geometry.stdout.txt",
+   "bytes": 424,
+   "sha256": "3fc780b1811eb90a5cb23ff61c32e4e373816b59d26c2bbcc5f1766c4161dbb9"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-geometry.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-rows",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/rows.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:39.872+00:00",
+  "ended_utc": "2026-12-30T20:33:42.508+00:00",
+  "wall_s": 2.64,
+  "cpu_s": 2.62,
+  "max_rss_mb": 60.3,
+  "stdout": {
+   "log": "logs/a04-rec-rows.stdout.txt",
+   "bytes": 251,
+   "sha256": "77cb14f3f571d517c2463ef6d0dd2c788963c21aef1760eb68ab3c05ca127a89"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-rows.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-euler",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/euler.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:42.510+00:00",
+  "ended_utc": "2026-12-30T20:33:45.713+00:00",
+  "wall_s": 3.2,
+  "cpu_s": 3.19,
+  "max_rss_mb": 60.1,
+  "stdout": {
+   "log": "logs/a04-rec-euler.stdout.txt",
+   "bytes": 410,
+   "sha256": "2a4a1d744c2119822eb226f3bbb6ecdd89556ea309cf8c973e55686f221ea148"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-euler.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-saddle",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/saddle.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:45.716+00:00",
+  "ended_utc": "2026-12-30T20:33:54.691+00:00",
+  "wall_s": 8.98,
+  "cpu_s": 8.96,
+  "max_rss_mb": 68.1,
+  "stdout": {
+   "log": "logs/a04-rec-saddle.stdout.txt",
+   "bytes": 481,
+   "sha256": "5615512ac5d8fa9524871247dc15543f8eea99f268b9f215b927bd8fd2c26ddb"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-saddle.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-twist",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/twist.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:54.693+00:00",
+  "ended_utc": "2026-12-30T20:33:57.183+00:00",
+  "wall_s": 2.49,
+  "cpu_s": 2.48,
+  "max_rss_mb": 60.4,
+  "stdout": {
+   "log": "logs/a04-rec-twist.stdout.txt",
+   "bytes": 410,
+   "sha256": "bba3b28a37d9f8f4c349d5c4be08f09eb9867f5adfd52792717ec16bc2211025"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-twist.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-shear",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/shear.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:33:57.185+00:00",
+  "ended_utc": "2026-12-30T20:34:00.064+00:00",
+  "wall_s": 2.88,
+  "cpu_s": 2.87,
+  "max_rss_mb": 60.3,
+  "stdout": {
+   "log": "logs/a04-rec-shear.stdout.txt",
+   "bytes": 404,
+   "sha256": "f1b20f58bf09602caa84a49fab89a699e540f16540162204fbe3e61a1c2ef69e"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-shear.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-compatibility",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/compatibility.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:00.066+00:00",
+  "ended_utc": "2026-12-30T20:34:03.106+00:00",
+  "wall_s": 3.04,
+  "cpu_s": 3.03,
+  "max_rss_mb": 63.7,
+  "stdout": {
+   "log": "logs/a04-rec-compatibility.stdout.txt",
+   "bytes": 357,
+   "sha256": "f28aac3d09ad467f9d534f2f66131fee21c92cbd1cca8c7a1e939262e5b48cfe"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-compatibility.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-round_audit",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/round_audit.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:03.109+00:00",
+  "ended_utc": "2026-12-30T20:34:07.323+00:00",
+  "wall_s": 4.21,
+  "cpu_s": 4.2,
+  "max_rss_mb": 62.8,
+  "stdout": {
+   "log": "logs/a04-rec-round_audit.stdout.txt",
+   "bytes": 230,
+   "sha256": "474832443d966fbda1211bf330476f1f9611fd7ec536d1a7d51c557b3b880fec"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-round_audit.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-three",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/three.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:07.326+00:00",
+  "ended_utc": "2026-12-30T20:34:10.140+00:00",
+  "wall_s": 2.81,
+  "cpu_s": 2.8,
+  "max_rss_mb": 60.4,
+  "stdout": {
+   "log": "logs/a04-rec-three.stdout.txt",
+   "bytes": 368,
+   "sha256": "8d0706dc720fc7128e6383c9ae8fd22e51e1f4768ccce5eca9801d211e121b06"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-three.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-axis_audit",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/axis_audit.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:10.143+00:00",
+  "ended_utc": "2026-12-30T20:34:12.087+00:00",
+  "wall_s": 1.94,
+  "cpu_s": 1.94,
+  "max_rss_mb": 58.9,
+  "stdout": {
+   "log": "logs/a04-rec-axis_audit.stdout.txt",
+   "bytes": 244,
+   "sha256": "8bfd91699349b8979d38ad72abbb9a9f6e61cfc8c0fff234158571205f0569ca"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-axis_audit.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-orbits",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/orbits.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:12.089+00:00",
+  "ended_utc": "2026-12-30T20:34:14.032+00:00",
+  "wall_s": 1.94,
+  "cpu_s": 1.93,
+  "max_rss_mb": 59.2,
+  "stdout": {
+   "log": "logs/a04-rec-orbits.stdout.txt",
+   "bytes": 153,
+   "sha256": "ff032ba05593f8a198e5bcc1abb9a16bdb5b82f4070f85a2bc83dcd9483923bd"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-orbits.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-exceptional",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/exceptional.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:14.034+00:00",
+  "ended_utc": "2026-12-30T20:34:17.051+00:00",
+  "wall_s": 3.02,
+  "cpu_s": 3.0,
+  "max_rss_mb": 61.3,
+  "stdout": {
+   "log": "logs/a04-rec-exceptional.stdout.txt",
+   "bytes": 408,
+   "sha256": "566dbbd7472495d88df573143ee890e2cfc6a89132dcd1bfb2b31974d73bfda7"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-exceptional.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-cone_checks",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/cone_checks.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:17.053+00:00",
+  "ended_utc": "2026-12-30T20:34:21.061+00:00",
+  "wall_s": 4.01,
+  "cpu_s": 4.0,
+  "max_rss_mb": 63.9,
+  "stdout": {
+   "log": "logs/a04-rec-cone_checks.stdout.txt",
+   "bytes": 801,
+   "sha256": "1006a707e2c6777a45f1d9f76714edb0fda56bc500e8b44f974b3012aece710a"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-cone_checks.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-links",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/links.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:21.063+00:00",
+  "ended_utc": "2026-12-30T20:34:23.229+00:00",
+  "wall_s": 2.17,
+  "cpu_s": 2.16,
+  "max_rss_mb": 59.4,
+  "stdout": {
+   "log": "logs/a04-rec-links.stdout.txt",
+   "bytes": 536,
+   "sha256": "91f58fbfce1f4a00d7633bd37859c5daf3456b98b9cf9e3d9d51da0ee90d61ac"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-links.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-one",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/one.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:23.231+00:00",
+  "ended_utc": "2026-12-30T20:34:25.762+00:00",
+  "wall_s": 2.53,
+  "cpu_s": 2.52,
+  "max_rss_mb": 61.1,
+  "stdout": {
+   "log": "logs/a04-rec-one.stdout.txt",
+   "bytes": 363,
+   "sha256": "2d1698b112313a2448d83bb6db9599ef39c19cf0f7968964c6ac9f580630dc0a"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-one.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-disk_audit",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/disk_audit.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:25.765+00:00",
+  "ended_utc": "2026-12-30T20:34:29.287+00:00",
+  "wall_s": 3.52,
+  "cpu_s": 3.5,
+  "max_rss_mb": 60.7,
+  "stdout": {
+   "log": "logs/a04-rec-disk_audit.stdout.txt",
+   "bytes": 406,
+   "sha256": "8594625e6d3005ee772ea2850befcf3a626f4bf4cf615d7214ef99ca13fb5c95"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-disk_audit.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-review_links",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/review_links.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:29.289+00:00",
+  "ended_utc": "2026-12-30T20:34:32.042+00:00",
+  "wall_s": 2.75,
+  "cpu_s": 2.73,
+  "max_rss_mb": 60.3,
+  "stdout": {
+   "log": "logs/a04-rec-review_links.stdout.txt",
+   "bytes": 551,
+   "sha256": "a8ac22fb56da31a4f9cddb97226c1039d227a109f6740abe82c7c1e9d1548cfa"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-review_links.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-comparisons",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/comparisons.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:32.045+00:00",
+  "ended_utc": "2026-12-30T20:34:34.375+00:00",
+  "wall_s": 2.33,
+  "cpu_s": 2.32,
+  "max_rss_mb": 59.6,
+  "stdout": {
+   "log": "logs/a04-rec-comparisons.stdout.txt",
+   "bytes": 494,
+   "sha256": "1132c5e39e13e5c54282115297bb498ccbe60f0054930cb8d09e9978f2d9f02f"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-comparisons.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-continuation",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/continuation.py"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:34.378+00:00",
+  "ended_utc": "2026-12-30T20:34:37.416+00:00",
+  "wall_s": 3.04,
+  "cpu_s": 3.03,
+  "max_rss_mb": 60.7,
+  "stdout": {
+   "log": "logs/a04-rec-continuation.stdout.txt",
+   "bytes": 567,
+   "sha256": "52824f51981a03b70c0ac7f18bec3440249701bdab7dacff447f0e0074b614e6"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-continuation.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a04-rec-paired",
+  "obligation": "T-A04",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/layouts.py",
+   "--check"
+  ],
+  "cwd": "$RUN/checkout/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:37.419+00:00",
+  "ended_utc": "2026-12-30T20:34:38.816+00:00",
+  "wall_s": 1.4,
+  "cpu_s": 1.39,
+  "max_rss_mb": 71.3,
+  "stdout": {
+   "log": "logs/a04-rec-paired.stdout.txt",
+   "bytes": 534,
+   "sha256": "2cd8ee8af472e929b44ed2710fe17e758f12bf4530803e2756efdadd28b1bec0"
+  },
+  "stderr": {
+   "log": "logs/a04-rec-paired.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a05-scope-map",
+  "obligation": "T-A05",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/scope_check.py",
+   "$PKG/scope_map.json",
+   "$RUN/checkout"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:38.819+00:00",
+  "ended_utc": "2026-12-30T20:34:38.881+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.04,
+  "max_rss_mb": 15.5,
+  "stdout": {
+   "log": "logs/a05-scope-map.stdout.txt",
+   "bytes": 61,
+   "sha256": "5912698c79e765b496156f8941f4d049c61b1fba1cefd0352d1b115439be42f8"
+  },
+  "stderr": {
+   "log": "logs/a05-scope-map.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-pristine-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "pristine",
+   "$RUN/checkout",
+   "$RUN/controls/pristine"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:38.883+00:00",
+  "ended_utc": "2026-12-30T20:34:38.986+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.06,
+  "max_rss_mb": 12.0,
+  "stdout": {
+   "log": "logs/a06-pristine-prep.stdout.txt",
+   "bytes": 18,
+   "sha256": "d80a9f3261edd4b10fd429a1120dbdff950765d7c5ed741f07b07d1bfd838b98"
+  },
+  "stderr": {
+   "log": "logs/a06-pristine-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-pristine-manifest",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/controls/pristine",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:38.988+00:00",
+  "ended_utc": "2026-12-30T20:34:39.071+00:00",
+  "wall_s": 0.08,
+  "cpu_s": 0.07,
+  "max_rss_mb": 15.1,
+  "stdout": {
+   "log": "logs/a06-pristine-manifest.stdout.txt",
+   "bytes": 86,
+   "sha256": "ed5270faad4df349c50c9953f1bb17d899e1edd4fbd76844e41ab8dc616b3697"
+  },
+  "stderr": {
+   "log": "logs/a06-pristine-manifest.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-pristine-harness",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/controls/pristine"
+  ],
+  "cwd": "$RUN/controls/pristine",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.074+00:00",
+  "ended_utc": "2026-12-30T20:34:39.217+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.12,
+  "max_rss_mb": 36.1,
+  "stdout": {
+   "log": "logs/a06-pristine-harness.stdout.txt",
+   "bytes": 146,
+   "sha256": "96601bc68ff7157254ea2cbec94f079e3e523eec247aacd2b6ff452394caec13"
+  },
+  "stderr": {
+   "log": "logs/a06-pristine-harness.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-mutate-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "mutate",
+   "$RUN/checkout",
+   "$RUN/controls/mutate"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.219+00:00",
+  "ended_utc": "2026-12-30T20:34:39.281+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 11.9,
+  "stdout": {
+   "log": "logs/a06-mutate-prep.stdout.txt",
+   "bytes": 16,
+   "sha256": "c2283de02258f0e3e65c4921311e172bfec701f8550ffb35d2a4ad35b94d2198"
+  },
+  "stderr": {
+   "log": "logs/a06-mutate-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-mutate-manifest",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/controls/mutate",
+  "env": {},
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.284+00:00",
+  "ended_utc": "2026-12-30T20:34:39.367+00:00",
+  "wall_s": 0.08,
+  "cpu_s": 0.07,
+  "max_rss_mb": 15.0,
+  "stdout": {
+   "log": "logs/a06-mutate-manifest.stdout.txt",
+   "bytes": 57,
+   "sha256": "13fc3c40e8fcd277b9e16def112f5b03cec7300b19dbf3c5f9cdd96a4b335bd3"
+  },
+  "stderr": {
+   "log": "logs/a06-mutate-manifest.stderr.txt",
+   "bytes": 86,
+   "sha256": "15ec29a8513922565be93b5e760146c6e512413a6c4d3cbfe98ccedc93f75884"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-mutate-harness",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/controls/mutate"
+  ],
+  "cwd": "$RUN/controls/mutate",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.369+00:00",
+  "ended_utc": "2026-12-30T20:34:39.512+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.13,
+  "max_rss_mb": 36.1,
+  "stdout": {
+   "log": "logs/a06-mutate-harness.stdout.txt",
+   "bytes": 188,
+   "sha256": "d017ed3b8a7c6f9deb8286035170a9d26144383b1a66d59592f67acce87f146f"
+  },
+  "stderr": {
+   "log": "logs/a06-mutate-harness.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-delete-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "delete",
+   "$RUN/checkout",
+   "$RUN/controls/delete"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.515+00:00",
+  "ended_utc": "2026-12-30T20:34:39.578+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.06,
+  "max_rss_mb": 12.0,
+  "stdout": {
+   "log": "logs/a06-delete-prep.stdout.txt",
+   "bytes": 16,
+   "sha256": "223d4940256ecebd2eb54ba540d42a6438651d13cd0681fa7f3548ccdd5e4da6"
+  },
+  "stderr": {
+   "log": "logs/a06-delete-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-delete-manifest",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/controls/delete",
+  "env": {},
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.580+00:00",
+  "ended_utc": "2026-12-30T20:34:39.663+00:00",
+  "wall_s": 0.08,
+  "cpu_s": 0.07,
+  "max_rss_mb": 15.1,
+  "stdout": {
+   "log": "logs/a06-delete-manifest.stdout.txt",
+   "bytes": 57,
+   "sha256": "13fc3c40e8fcd277b9e16def112f5b03cec7300b19dbf3c5f9cdd96a4b335bd3"
+  },
+  "stderr": {
+   "log": "logs/a06-delete-manifest.stderr.txt",
+   "bytes": 89,
+   "sha256": "4d7776916f206fc84eb8c237ad9e56dcb1d853f26ae7dc18baf83bd02f078e01"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-delete-harness",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/controls/delete"
+  ],
+  "cwd": "$RUN/controls/delete",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.665+00:00",
+  "ended_utc": "2026-12-30T20:34:39.809+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.12,
+  "max_rss_mb": 36.1,
+  "stdout": {
+   "log": "logs/a06-delete-harness.stdout.txt",
+   "bytes": 192,
+   "sha256": "dee035e4ad448dbfcf80f479e2d25e05b8671f229bdedb4a6a1f30235d3de56e"
+  },
+  "stderr": {
+   "log": "logs/a06-delete-harness.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-unlisted-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "unlisted",
+   "$RUN/checkout",
+   "$RUN/controls/unlisted"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.812+00:00",
+  "ended_utc": "2026-12-30T20:34:39.875+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 12.1,
+  "stdout": {
+   "log": "logs/a06-unlisted-prep.stdout.txt",
+   "bytes": 18,
+   "sha256": "8596957f991ea981d948ba0e9b14d9c3b5753991610074875fffb3e545b30370"
+  },
+  "stderr": {
+   "log": "logs/a06-unlisted-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-unlisted-manifest",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/controls/unlisted",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:39.877+00:00",
+  "ended_utc": "2026-12-30T20:34:39.960+00:00",
+  "wall_s": 0.08,
+  "cpu_s": 0.07,
+  "max_rss_mb": 15.1,
+  "stdout": {
+   "log": "logs/a06-unlisted-manifest.stdout.txt",
+   "bytes": 86,
+   "sha256": "ed5270faad4df349c50c9953f1bb17d899e1edd4fbd76844e41ab8dc616b3697"
+  },
+  "stderr": {
+   "log": "logs/a06-unlisted-manifest.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-unlisted-review",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "review"
+  ],
+  "cwd": "$RUN/controls/unlisted",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 1800,
+  "started_utc": "2026-12-30T20:34:39.962+00:00",
+  "ended_utc": "2026-12-30T20:34:43.367+00:00",
+  "wall_s": 3.4,
+  "cpu_s": 3.36,
+  "max_rss_mb": 145.7,
+  "stdout": {
+   "log": "logs/a06-unlisted-review.stdout.txt",
+   "bytes": 357,
+   "sha256": "ea84bab26ca3b6dfd6b00d83ce9f400e0d4380d3f4ee1485a3c3b3686625cd0b"
+  },
+  "stderr": {
+   "log": "logs/a06-unlisted-review.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-unlisted-harness",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/controls/unlisted"
+  ],
+  "cwd": "$RUN/controls/unlisted",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:43.372+00:00",
+  "ended_utc": "2026-12-30T20:34:43.516+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.13,
+  "max_rss_mb": 36.0,
+  "stdout": {
+   "log": "logs/a06-unlisted-harness.stdout.txt",
+   "bytes": 199,
+   "sha256": "9df0ed3971e73f3f1d0541e0305774ab4216b8c230d14d038c0bfcd0785fa810"
+  },
+  "stderr": {
+   "log": "logs/a06-unlisted-harness.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-shadow-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "shadow",
+   "$RUN/checkout",
+   "$RUN/controls/shadow"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:43.519+00:00",
+  "ended_utc": "2026-12-30T20:34:43.581+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 12.1,
+  "stdout": {
+   "log": "logs/a06-shadow-prep.stdout.txt",
+   "bytes": 16,
+   "sha256": "bd75719802fbf2b7998cb0f005499139e3eb1081887aaae1d5cb00d1ed422b05"
+  },
+  "stderr": {
+   "log": "logs/a06-shadow-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-shadow-manifest",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/controls/shadow",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:43.584+00:00",
+  "ended_utc": "2026-12-30T20:34:43.666+00:00",
+  "wall_s": 0.08,
+  "cpu_s": 0.07,
+  "max_rss_mb": 15.0,
+  "stdout": {
+   "log": "logs/a06-shadow-manifest.stdout.txt",
+   "bytes": 86,
+   "sha256": "ed5270faad4df349c50c9953f1bb17d899e1edd4fbd76844e41ab8dc616b3697"
+  },
+  "stderr": {
+   "log": "logs/a06-shadow-manifest.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-shadow-replay",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "replay"
+  ],
+  "cwd": "$RUN/controls/shadow",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 10800,
+  "started_utc": "2026-12-30T20:34:43.670+00:00",
+  "ended_utc": "2026-12-30T20:34:46.505+00:00",
+  "wall_s": 2.84,
+  "cpu_s": 2.83,
+  "max_rss_mb": 71.0,
+  "stdout": {
+   "log": "logs/a06-shadow-replay.stdout.txt",
+   "bytes": 11913,
+   "sha256": "01d9291b16ffcc56f62516d5236e8cf8870bd3c7f3d46e299b3396a86cecdec3"
+  },
+  "stderr": {
+   "log": "logs/a06-shadow-replay.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-shadow-harness",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/controls/shadow"
+  ],
+  "cwd": "$RUN/controls/shadow",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:46.508+00:00",
+  "ended_utc": "2026-12-30T20:34:46.651+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.12,
+  "max_rss_mb": 36.1,
+  "stdout": {
+   "log": "logs/a06-shadow-harness.stdout.txt",
+   "bytes": 190,
+   "sha256": "3fb9950c43c6120ba5c885faf9dd46c30e2ceecbe61a12bedfbc52eee9cc0954"
+  },
+  "stderr": {
+   "log": "logs/a06-shadow-harness.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-transcript-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "transcript",
+   "$RUN/checkout",
+   "$RUN/controls/transcript"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:46.654+00:00",
+  "ended_utc": "2026-12-30T20:34:46.716+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 12.0,
+  "stdout": {
+   "log": "logs/a06-transcript-prep.stdout.txt",
+   "bytes": 20,
+   "sha256": "6ffb21808f23f2c95152924319b6d7ad59a78bc108d241ba6d467aa865a7b130"
+  },
+  "stderr": {
+   "log": "logs/a06-transcript-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-transcript-replay",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "replay"
+  ],
+  "cwd": "$RUN/controls/transcript",
+  "env": {},
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:34:46.719+00:00",
+  "ended_utc": "2026-12-30T20:34:52.064+00:00",
+  "wall_s": 5.35,
+  "cpu_s": 5.32,
+  "max_rss_mb": 62.2,
+  "stdout": {
+   "log": "logs/a06-transcript-replay.stdout.txt",
+   "bytes": 734,
+   "sha256": "f1f2d8660412499da0a2f438d57817a78ba5aa8583262bcabc0e9dbbbef9a589"
+  },
+  "stderr": {
+   "log": "logs/a06-transcript-replay.stderr.txt",
+   "bytes": 276,
+   "sha256": "0d85ec335273523d858a781ffc2fc6e68f15a08e126ccd1e8082f12af54d11e4"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-transcript-harness",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/controls/transcript"
+  ],
+  "cwd": "$RUN/controls/transcript",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:52.067+00:00",
+  "ended_utc": "2026-12-30T20:34:52.190+00:00",
+  "wall_s": 0.12,
+  "cpu_s": 0.12,
+  "max_rss_mb": 36.1,
+  "stdout": {
+   "log": "logs/a06-transcript-harness.stdout.txt",
+   "bytes": 196,
+   "sha256": "4f0f6c111f149846789bdcb49b69da7f865d955a8a0a1fd74ce4a53b6b85e933"
+  },
+  "stderr": {
+   "log": "logs/a06-transcript-harness.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-tolerated-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "tolerated",
+   "$RUN/checkout",
+   "$RUN/controls/tolerated"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:34:52.193+00:00",
+  "ended_utc": "2026-12-30T20:34:52.255+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 12.0,
+  "stdout": {
+   "log": "logs/a06-tolerated-prep.stdout.txt",
+   "bytes": 19,
+   "sha256": "d7859c034b60b4e77ee3c76d3c9433c55617a7efa82ad1e5d952c696084fb4a9"
+  },
+  "stderr": {
+   "log": "logs/a06-tolerated-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-tolerated-replay",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "replay"
+  ],
+  "cwd": "$RUN/controls/tolerated",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 10800,
+  "started_utc": "2026-12-30T20:34:52.259+00:00",
+  "ended_utc": "2026-12-30T20:36:06.222+00:00",
+  "wall_s": 73.96,
+  "cpu_s": 73.89,
+  "max_rss_mb": 71.3,
+  "stdout": {
+   "log": "logs/a06-tolerated-replay.stdout.txt",
+   "bytes": 11913,
+   "sha256": "01d9291b16ffcc56f62516d5236e8cf8870bd3c7f3d46e299b3396a86cecdec3"
+  },
+  "stderr": {
+   "log": "logs/a06-tolerated-replay.stderr.txt",
+   "bytes": 17,
+   "sha256": "6f46e9479ded90e08a74f40b53f0e15b3d0ad5a9f1f9a23a416b6c997a63157d"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-tolerated-harness",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/controls/tolerated"
+  ],
+  "cwd": "$RUN/controls/tolerated",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:06.225+00:00",
+  "ended_utc": "2026-12-30T20:36:06.368+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.12,
+  "max_rss_mb": 36.1,
+  "stdout": {
+   "log": "logs/a06-tolerated-harness.stdout.txt",
+   "bytes": 243,
+   "sha256": "4acd422e76f93060ccf25ed74f77443c48a91ac515c82f0ceab5e33ac2f7534c"
+  },
+  "stderr": {
+   "log": "logs/a06-tolerated-harness.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-cmdfail-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "cmdfail",
+   "$RUN/checkout",
+   "$RUN/controls/cmdfail"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:06.371+00:00",
+  "ended_utc": "2026-12-30T20:36:06.433+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 12.0,
+  "stdout": {
+   "log": "logs/a06-cmdfail-prep.stdout.txt",
+   "bytes": 17,
+   "sha256": "5382bc3a955a2770bdf260ba4faff0f190f5c56aab1dee26453aa383b3f42a4c"
+  },
+  "stderr": {
+   "log": "logs/a06-cmdfail-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-cmdfail-replay",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "replay"
+  ],
+  "cwd": "$RUN/controls/cmdfail",
+  "env": {},
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:36:06.437+00:00",
+  "ended_utc": "2026-12-30T20:36:11.807+00:00",
+  "wall_s": 5.37,
+  "cpu_s": 5.35,
+  "max_rss_mb": 62.1,
+  "stdout": {
+   "log": "logs/a06-cmdfail-replay.stdout.txt",
+   "bytes": 60,
+   "sha256": "1100ad89accae048b31841ab11450f62f548b55873517c42a7fe3161b8d79d4f"
+  },
+  "stderr": {
+   "log": "logs/a06-cmdfail-replay.stderr.txt",
+   "bytes": 566,
+   "sha256": "ed15bcdb0232affaa8618380d101c161e6e7ac23b11997cfa3845962054d7e20"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-stub-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "stub",
+   "$RUN/checkout",
+   "$RUN/controls/stub"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:11.810+00:00",
+  "ended_utc": "2026-12-30T20:36:11.872+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 12.1,
+  "stdout": {
+   "log": "logs/a06-stub-prep.stdout.txt",
+   "bytes": 14,
+   "sha256": "6e81cf1024c785aa830dbdfca0cb42fdfab16e246eea921e328294dd7f9acef6"
+  },
+  "stderr": {
+   "log": "logs/a06-stub-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-stub-replay",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "replay"
+  ],
+  "cwd": "$RUN/controls/stub",
+  "env": {},
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 3600,
+  "started_utc": "2026-12-30T20:36:11.875+00:00",
+  "ended_utc": "2026-12-30T20:36:11.937+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.04,
+  "max_rss_mb": 12.0,
+  "stdout": {
+   "log": "logs/a06-stub-replay.stdout.txt",
+   "bytes": 60,
+   "sha256": "1100ad89accae048b31841ab11450f62f548b55873517c42a7fe3161b8d79d4f"
+  },
+  "stderr": {
+   "log": "logs/a06-stub-replay.stderr.txt",
+   "bytes": 270,
+   "sha256": "2046d786277253eff8a44c4a820dc63ef25e958963e66d9d475dd4f2c94f44cb"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-optimize-driver-flag",
+  "obligation": "T-A06",
+  "argv": [
+   "$PY",
+   "-O",
+   "-B",
+   "verification/verify.py"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:11.940+00:00",
+  "ended_utc": "2026-12-30T20:36:12.083+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.13,
+  "max_rss_mb": 16.1,
+  "stdout": {
+   "log": "logs/a06-optimize-driver-flag.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a06-optimize-driver-flag.stderr.txt",
+   "bytes": 47,
+   "sha256": "7c8a01888ddcdc386922a749428086f8b6926bc3c154ffca70ba5ff03a53e51f"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-optimize-replay-env",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "replay"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {
+   "PYTHONOPTIMIZE": "1"
+  },
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:12.087+00:00",
+  "ended_utc": "2026-12-30T20:36:12.230+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.12,
+  "max_rss_mb": 15.8,
+  "stdout": {
+   "log": "logs/a06-optimize-replay-env.stdout.txt",
+   "bytes": 60,
+   "sha256": "1100ad89accae048b31841ab11450f62f548b55873517c42a7fe3161b8d79d4f"
+  },
+  "stderr": {
+   "log": "logs/a06-optimize-replay-env.stderr.txt",
+   "bytes": 87,
+   "sha256": "aab64767fe26292e172602ecf32607b2d0a648d9e1c33a984950f92cba42c826"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-optimize-review-env",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "review"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {
+   "PYTHONOPTIMIZE": "1"
+  },
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:12.233+00:00",
+  "ended_utc": "2026-12-30T20:36:13.184+00:00",
+  "wall_s": 0.95,
+  "cpu_s": 0.94,
+  "max_rss_mb": 145.3,
+  "stdout": {
+   "log": "logs/a06-optimize-review-env.stdout.txt",
+   "bytes": 141,
+   "sha256": "24d20ba38ff97ab860c4f6828a1ed957da59e156dd95d3b33a34cffc9d1cea97"
+  },
+  "stderr": {
+   "log": "logs/a06-optimize-review-env.stderr.txt",
+   "bytes": 87,
+   "sha256": "4ba71b6d373c248405ab03616b0e0d855e47dcc72c558d73900cff608b800127"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-optimize-manifest-env",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {
+   "PYTHONOPTIMIZE": "1"
+  },
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:13.187+00:00",
+  "ended_utc": "2026-12-30T20:36:13.331+00:00",
+  "wall_s": 0.14,
+  "cpu_s": 0.14,
+  "max_rss_mb": 18.4,
+  "stdout": {
+   "log": "logs/a06-optimize-manifest-env.stdout.txt",
+   "bytes": 86,
+   "sha256": "ed5270faad4df349c50c9953f1bb17d899e1edd4fbd76844e41ab8dc616b3697"
+  },
+  "stderr": {
+   "log": "logs/a06-optimize-manifest-env.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-brokenmath-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_control.py",
+   "brokenmath",
+   "$RUN/checkout",
+   "$RUN/controls/brokenmath"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:13.334+00:00",
+  "ended_utc": "2026-12-30T20:36:13.396+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 12.1,
+  "stdout": {
+   "log": "logs/a06-brokenmath-prep.stdout.txt",
+   "bytes": 20,
+   "sha256": "4dc5b3c037dc88e2ec69e74e6dfba7960cae3a8dc990f17d63ccc4cad8189137"
+  },
+  "stderr": {
+   "log": "logs/a06-brokenmath-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-brokenmath-normal",
+  "obligation": "T-A06",
+  "argv": [
+   "$PY",
+   "-B",
+   "code/axis_audit.py"
+  ],
+  "cwd": "$RUN/controls/brokenmath/verification",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:13.399+00:00",
+  "ended_utc": "2026-12-30T20:36:15.244+00:00",
+  "wall_s": 1.85,
+  "cpu_s": 1.84,
+  "max_rss_mb": 58.9,
+  "stdout": {
+   "log": "logs/a06-brokenmath-normal.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a06-brokenmath-normal.stderr.txt",
+   "bytes": 511,
+   "sha256": "6706b9043539c70e27af196abefd648e98621a94efdf1df33dbbe194370c949a"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-brokenmath-optimized",
+  "obligation": "T-A06",
+  "argv": [
+   "$PY",
+   "-O",
+   "-B",
+   "code/axis_audit.py"
+  ],
+  "cwd": "$RUN/controls/brokenmath/verification",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:15.248+00:00",
+  "ended_utc": "2026-12-30T20:36:17.332+00:00",
+  "wall_s": 2.08,
+  "cpu_s": 2.07,
+  "max_rss_mb": 58.9,
+  "stdout": {
+   "log": "logs/a06-brokenmath-optimized.stdout.txt",
+   "bytes": 244,
+   "sha256": "8bfd91699349b8979d38ad72abbb9a9f6e61cfc8c0fff234158571205f0569ca"
+  },
+  "stderr": {
+   "log": "logs/a06-brokenmath-optimized.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-inherited-python",
+  "obligation": "T-A06",
+  "argv": [
+   "make",
+   "manifest"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:17.336+00:00",
+  "ended_utc": "2026-12-30T20:36:17.358+00:00",
+  "wall_s": 0.02,
+  "cpu_s": 0.0,
+  "max_rss_mb": 11.7,
+  "stdout": {
+   "log": "logs/a06-inherited-python.stdout.txt",
+   "bytes": 53,
+   "sha256": "50968550c1b5ae90de7392c33611e45109e82e0d4b1e5f6ff2d75065babe5638"
+  },
+  "stderr": {
+   "log": "logs/a06-inherited-python.stderr.txt",
+   "bytes": 107,
+   "sha256": "e7958e8041d1ce7553c6e966099a40eeb8a7d6685d4bc45fb642dfd38c9b1088"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-timeout",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "-c",
+   "import time; time.sleep(60)"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": -9,
+  "timed_out": true,
+  "timeout_s": 2,
+  "started_utc": "2026-12-30T20:36:17.363+00:00",
+  "ended_utc": "2026-12-30T20:36:19.371+00:00",
+  "wall_s": 2.01,
+  "cpu_s": 0.01,
+  "max_rss_mb": 11.7,
+  "stdout": {
+   "log": "logs/a06-timeout.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a06-timeout.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "timeout",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-pristine-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "pristine",
+   "$RUN/results",
+   "$RUN/controls/evidence-pristine",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.375+00:00",
+  "ended_utc": "2026-12-30T20:36:19.479+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.09,
+  "max_rss_mb": 16.7,
+  "stdout": {
+   "log": "logs/a06-evidence-pristine-prep.stdout.txt",
+   "bytes": 35,
+   "sha256": "689b24ae3cc0c3f0131811772e844c3c7b00a642f28fdd6360549029cdbd2343"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-pristine-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-pristine",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-pristine",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.481+00:00",
+  "ended_utc": "2026-12-30T20:36:19.544+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.0,
+  "stdout": {
+   "log": "logs/a06-evidence-pristine.stdout.txt",
+   "bytes": 198,
+   "sha256": "e99854a8c16aafd1d89495973851d32921d7569616481aec74c3e15a11733592"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-pristine.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-missing-receipt-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "missing-receipt",
+   "$RUN/results",
+   "$RUN/controls/evidence-missing-receipt",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.547+00:00",
+  "ended_utc": "2026-12-30T20:36:19.650+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.9,
+  "stdout": {
+   "log": "logs/a06-evidence-missing-receipt-prep.stdout.txt",
+   "bytes": 42,
+   "sha256": "4f31b8e0eb47a7e1ee22029d4da45c90c85f0a1955430d0daac1a9f3024e4d02"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-missing-receipt-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-missing-receipt",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-missing-receipt",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.653+00:00",
+  "ended_utc": "2026-12-30T20:36:19.716+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.1,
+  "stdout": {
+   "log": "logs/a06-evidence-missing-receipt.stdout.txt",
+   "bytes": 307,
+   "sha256": "1349bcb914a68d13931553b3fb061de4bb96b8d622a262155e3e3436301ebd0e"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-missing-receipt.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-missing-log-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "missing-log",
+   "$RUN/results",
+   "$RUN/controls/evidence-missing-log",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.719+00:00",
+  "ended_utc": "2026-12-30T20:36:19.802+00:00",
+  "wall_s": 0.08,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.6,
+  "stdout": {
+   "log": "logs/a06-evidence-missing-log-prep.stdout.txt",
+   "bytes": 38,
+   "sha256": "590b635a5d12d546fea2a4529b1f49fc4398306495bcd4b1454ab068d021c317"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-missing-log-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-missing-log",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-missing-log",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.806+00:00",
+  "ended_utc": "2026-12-30T20:36:19.868+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.0,
+  "stdout": {
+   "log": "logs/a06-evidence-missing-log.stdout.txt",
+   "bytes": 354,
+   "sha256": "653621c4698f980cfe89d0c19829d199dc979ad44ff0d2f73eb74eb1e15bb917"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-missing-log.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-altered-log-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "altered-log",
+   "$RUN/results",
+   "$RUN/controls/evidence-altered-log",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.871+00:00",
+  "ended_utc": "2026-12-30T20:36:19.974+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.7,
+  "stdout": {
+   "log": "logs/a06-evidence-altered-log-prep.stdout.txt",
+   "bytes": 38,
+   "sha256": "2c5fb4ab1bb94cdfd551d65f11b4a5e4c3df04959eaec775cecb8c5015cf53be"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-altered-log-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-altered-log",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-altered-log",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:19.977+00:00",
+  "ended_utc": "2026-12-30T20:36:20.040+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.0,
+  "stdout": {
+   "log": "logs/a06-evidence-altered-log.stdout.txt",
+   "bytes": 403,
+   "sha256": "78c0d30ee4264d437f6285ee780faac1e7cf9a7513a5dad703251e468b2479c2"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-altered-log.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-altered-log-resealed-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "altered-log-resealed",
+   "$RUN/results",
+   "$RUN/controls/evidence-altered-log-resealed",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.043+00:00",
+  "ended_utc": "2026-12-30T20:36:20.147+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.9,
+  "stdout": {
+   "log": "logs/a06-evidence-altered-log-resealed-prep.stdout.txt",
+   "bytes": 47,
+   "sha256": "ce352735c151117eb2981fde6b5ba52dd79c8123554e1c5e2c76f29466e5ebcd"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-altered-log-resealed-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-altered-log-resealed",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-altered-log-resealed",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.150+00:00",
+  "ended_utc": "2026-12-30T20:36:20.212+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.1,
+  "stdout": {
+   "log": "logs/a06-evidence-altered-log-resealed.stdout.txt",
+   "bytes": 313,
+   "sha256": "80233144bb3f4fca73ac0553b673e5c1f4b3f7335591f68edca114e7370fc226"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-altered-log-resealed.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-false-exit-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "false-exit",
+   "$RUN/results",
+   "$RUN/controls/evidence-false-exit",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.215+00:00",
+  "ended_utc": "2026-12-30T20:36:20.318+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.9,
+  "stdout": {
+   "log": "logs/a06-evidence-false-exit-prep.stdout.txt",
+   "bytes": 37,
+   "sha256": "4100994f7f058dca0d9c9a8e1fcf5ef2222a169b3fd521ad554121985fa9ef74"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-false-exit-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-false-exit",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-false-exit",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.321+00:00",
+  "ended_utc": "2026-12-30T20:36:20.384+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.0,
+  "stdout": {
+   "log": "logs/a06-evidence-false-exit.stdout.txt",
+   "bytes": 320,
+   "sha256": "3d7e63500310c42a6f63350c16a0d246431602d04bb8178b95895c0b2d73152e"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-false-exit.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-false-success-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "false-success",
+   "$RUN/results",
+   "$RUN/controls/evidence-false-success",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.387+00:00",
+  "ended_utc": "2026-12-30T20:36:20.490+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.9,
+  "stdout": {
+   "log": "logs/a06-evidence-false-success-prep.stdout.txt",
+   "bytes": 40,
+   "sha256": "7790128142ab44fc721eee2bdf541fd4e58a92aeb1afdf8fac4e2c420fa44597"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-false-success-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-false-success",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-false-success",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.493+00:00",
+  "ended_utc": "2026-12-30T20:36:20.556+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.1,
+  "stdout": {
+   "log": "logs/a06-evidence-false-success.stdout.txt",
+   "bytes": 313,
+   "sha256": "80233144bb3f4fca73ac0553b673e5c1f4b3f7335591f68edca114e7370fc226"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-false-success.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-wrong-command-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "wrong-command",
+   "$RUN/results",
+   "$RUN/controls/evidence-wrong-command",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.559+00:00",
+  "ended_utc": "2026-12-30T20:36:20.662+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.9,
+  "stdout": {
+   "log": "logs/a06-evidence-wrong-command-prep.stdout.txt",
+   "bytes": 40,
+   "sha256": "7c5180153b14e8e636e874ea7ad6062aacf38cf6160c2b979188308f983d6449"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-wrong-command-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-wrong-command",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-wrong-command",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.665+00:00",
+  "ended_utc": "2026-12-30T20:36:20.727+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.0,
+  "stdout": {
+   "log": "logs/a06-evidence-wrong-command.stdout.txt",
+   "bytes": 286,
+   "sha256": "bcf22669e79162cee9ca275a51aeb89fc4aa28bb08a585e2bfbca3fe2d46b2a0"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-wrong-command.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-unsealed-edit-prep",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/prep_evidence.py",
+   "unsealed-edit",
+   "$RUN/results",
+   "$RUN/controls/evidence-unsealed-edit",
+   "$PKG"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.730+00:00",
+  "ended_utc": "2026-12-30T20:36:20.833+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.08,
+  "max_rss_mb": 16.7,
+  "stdout": {
+   "log": "logs/a06-evidence-unsealed-edit-prep.stdout.txt",
+   "bytes": 40,
+   "sha256": "355cbf386cf12bfe6543c3fc7e360518470808d8a5f28cc4c09de07e4bcaaa66"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-unsealed-edit-prep.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a06-evidence-unsealed-edit",
+  "obligation": "T-A06",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/verify_evidence.py",
+   "--results",
+   "$RUN/controls/evidence-unsealed-edit",
+   "--source",
+   "$RUN/checkout",
+   "--stage",
+   "baseline"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.837+00:00",
+  "ended_utc": "2026-12-30T20:36:20.899+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.05,
+  "max_rss_mb": 17.0,
+  "stdout": {
+   "log": "logs/a06-evidence-unsealed-edit.stdout.txt",
+   "bytes": 253,
+   "sha256": "4c895a53a68edcf31ef7877c37c9485dc0e514ab0302bb8e0428b8fbdadd2fd8"
+  },
+  "stderr": {
+   "log": "logs/a06-evidence-unsealed-edit.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "nonzero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a07-inventory",
+  "obligation": "T-A07",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/inventory.py",
+   "$RUN/checkout",
+   "--git"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:20.902+00:00",
+  "ended_utc": "2026-12-30T20:36:21.066+00:00",
+  "wall_s": 0.16,
+  "cpu_s": 0.15,
+  "max_rss_mb": 36.1,
+  "stdout": {
+   "log": "logs/a07-inventory.stdout.txt",
+   "bytes": 218,
+   "sha256": "a694850af3595e63f1e9be08f955f3021ca94bc3797d34b5e082cb0443731ab6"
+  },
+  "stderr": {
+   "log": "logs/a07-inventory.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a07-git-status",
+  "obligation": "T-A07",
+  "argv": [
+   "git",
+   "status",
+   "--porcelain",
+   "--ignored",
+   "--untracked-files=all"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:21.070+00:00",
+  "ended_utc": "2026-12-30T20:36:21.173+00:00",
+  "wall_s": 0.1,
+  "cpu_s": 0.09,
+  "max_rss_mb": 13.7,
+  "stdout": {
+   "log": "logs/a07-git-status.stdout.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+   "log": "logs/a07-git-status.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a07-manifest",
+  "obligation": "T-A07",
+  "argv": [
+   "make",
+   "PYTHON=$PY",
+   "manifest"
+  ],
+  "cwd": "$RUN/checkout",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:21.176+00:00",
+  "ended_utc": "2026-12-30T20:36:21.259+00:00",
+  "wall_s": 0.08,
+  "cpu_s": 0.07,
+  "max_rss_mb": 15.0,
+  "stdout": {
+   "log": "logs/a07-manifest.stdout.txt",
+   "bytes": 86,
+   "sha256": "ed5270faad4df349c50c9953f1bb17d899e1edd4fbd76844e41ab8dc616b3697"
+  },
+  "stderr": {
+   "log": "logs/a07-manifest.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ },
+ {
+  "id": "a07-custody",
+  "obligation": "T-A07",
+  "argv": [
+   "$SYS",
+   "-I",
+   "$PKG/custody.py",
+   "$FORK",
+   "6e3f80b2442050d3077cdab017c21ac150a6e907",
+   "ea1afca464e04f8e2f3b3da722c085c025bb0aca"
+  ],
+  "cwd": "$RUN",
+  "env": {},
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600,
+  "started_utc": "2026-12-30T20:36:21.262+00:00",
+  "ended_utc": "2026-12-30T20:36:21.324+00:00",
+  "wall_s": 0.06,
+  "cpu_s": 0.04,
+  "max_rss_mb": 11.8,
+  "stdout": {
+   "log": "logs/a07-custody.stdout.txt",
+   "bytes": 134,
+   "sha256": "7842cf8b4cd0a2211c352165e742c2c4420a60241a23fa6a15c87ab989b7296e"
+  },
+  "stderr": {
+   "log": "logs/a07-custody.stderr.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "expected": "zero",
+  "status": "AS_EXPECTED",
+  "reasons": []
+ }
+]

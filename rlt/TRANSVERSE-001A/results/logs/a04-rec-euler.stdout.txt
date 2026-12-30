@@ -1,0 +1,5 @@
+Stationary row: six label derivatives after one transverse derivative give 720/h.
+The helical torsion cancels the angle component and the radial pressure force for W=s.
+Tangent derivatives: J, DG and the necessary rational identity.
+All nine angular and twelve scalar commutator entries, both constraints and minors.
+Rigid motion invariants, saddle and maximum slopes, norm transport and signed curl residual.

@@ -1,0 +1,2 @@
+Run the checks with Python assertions enabled.
+make: *** [Makefile:11: review] Error 1

@@ -1,0 +1,12 @@
+PROBLEM SEAL_DIGEST logs/a04-rec-euler.stdout.txt
+PROBLEM LOG_DIGEST a04-rec-euler stdout
+PROBLEM TRANSCRIPT a04-rec-euler
+PROBLEM STATUS_FIELD a04-rec-euler
+PROBLEM DRIVER_CONCATENATION
+T-A01: 7 of 7 as registered
+T-A02: 7 of 7 as registered
+T-A03: 4 of 4 as registered
+T-A04: 25 of 26 as registered
+T-A05: 1 of 1 as registered
+records strip-equal 24/25, byte-equal 24/25
+EVIDENCE REJECTED, 5 problems

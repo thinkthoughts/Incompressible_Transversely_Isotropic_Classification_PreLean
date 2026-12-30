@@ -1,0 +1,5 @@
+Helicoid: closed gradient, flux, pressure force and zero spreading.
+Cylindrical pressure tests: a two-dimensional motion kernel through degree j+1.
+Normal evolution: both Jacobians, reciprocal vectors and volume factor.
+Planar controls: mixed derivatives, both closed forms and Cartesian force in a rotated basis.
+Cubic potential: scalar equation through linear terms, bending, spreading and determinant -3/2.

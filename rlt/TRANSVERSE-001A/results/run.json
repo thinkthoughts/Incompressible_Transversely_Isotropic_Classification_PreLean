@@ -1,0 +1,16 @@
+{
+ "registration": "RLT-TRANSVERSE-001A",
+ "pin": "6e3f80b2442050d3077cdab017c21ac150a6e907",
+ "started_utc": "2026-12-30T20:31:32.034+00:00",
+ "ended_utc": "2026-12-30T20:36:21.327+00:00",
+ "paths": {
+  "$RUN": "/home/rltrun/run1",
+  "$PKG": "/home/rltrun/fork/rlt/TRANSVERSE-001A",
+  "$FORK": "/home/rltrun/fork",
+  "$PY": "/home/rltrun/run1/venv/bin/python",
+  "$SYS": "/usr/bin/python3.12"
+ },
+ "required_json_sha256": "c00d213aa690c4d5ba2ce7886dd35c58b3ba803ecf76b525f087fda10d252760",
+ "invocations": 103,
+ "unexpected": []
+}

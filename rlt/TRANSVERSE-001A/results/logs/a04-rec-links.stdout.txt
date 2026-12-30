@@ -1,0 +1,6 @@
+Figure 4. The initially normal line inclines while the cut normal stays fixed.
+Figure 11. Resolving and recombining the two forces preserves the traction.
+Figure 15 experiment. Both pressure differences differentiate correctly. Material angles [53.3, 48.5]
+Comparison fields. Divergence, curl and ordered brackets agree, including the cylindrical frame.
+Figure 41. Both fields copy the layout. Only the screw coincides with the mass flux.
+Section 38. The traction discriminant is the square of the normal Mach number squared minus one.

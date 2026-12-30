@@ -1,0 +1,10 @@
+Spherical flux and radial projection identities hold.
+Both exceptional rates and the cubic, quartic and quintic forcing terms passed.
+Obstructed branch, z = -c*t**2/2 + t**5*(c**4/2 - 21*c**2/40 + 13/30) + t**4*(-c**3/2 + 13*c/24) + t**3*(c**2/2 - 2/3) + t
+With L=-c/2 the fifth row of d*d'-F is 9*(2*c**2 + 1)/10
+The arbitrary fourth coefficient cancels identically.
+Normalized resultant gcd after stripping endpoint powers: (9*x + 4)*(715*x**2 + 410*x + 396)
+Cubic example, d3 = -12*sqrt(10)/25 , both one-sided coefficients 5/8.
+Cubic example also passed the direct third-order spherical equation.
+Cubic free sides: d4,d5 {U4: 592/75, U5: -9607*sqrt(10)/750} singular Laurent part 11629/(5184*t) + 175*sqrt(10)/(144*t**2) + 5/(8*t**3)
+Principal Laurent terms of the amplitude normalization passed.

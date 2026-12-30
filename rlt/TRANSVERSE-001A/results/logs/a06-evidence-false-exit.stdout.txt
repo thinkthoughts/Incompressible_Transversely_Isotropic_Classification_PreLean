@@ -1,0 +1,9 @@
+PROBLEM OUTCOME a04-rec-euler exit 1, timed_out False, expected zero
+PROBLEM STATUS_FIELD a04-rec-euler
+T-A01: 7 of 7 as registered
+T-A02: 7 of 7 as registered
+T-A03: 4 of 4 as registered
+T-A04: 25 of 26 as registered
+T-A05: 1 of 1 as registered
+records strip-equal 25/25, byte-equal 25/25
+EVIDENCE REJECTED, 2 problems
