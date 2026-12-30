@@ -1,0 +1,630 @@
+{
+ "registration": "RLT-TRANSVERSE-001A",
+ "obligation": "T-A05",
+ "reading": "Written by a reader of the pinned programs and text. scope_check.py validates pointers and digests, not the judgments.",
+ "kinds": {
+  "symbolic": "exact identities in free symbols, reduced by SymPy, in the stated chart",
+  "instances": "exact arithmetic at finitely many chosen parameters, points or Taylor orders",
+  "symbolic+instances": "both of the above in one program",
+  "finite field": "exact arithmetic modulo a prime at one chosen parameter point",
+  "floating point": "double precision against fixed tolerances on chosen specimens"
+ },
+ "groups": [
+  {
+   "record": "identities",
+   "command": "python -B code/identities.py",
+   "cwd": "verification",
+   "program": "code/identities.py",
+   "program_sha256": "5f6090369dae575587d06aaedb45a0b6c92faf62f38a65b551a59de16b7fb454",
+   "transcript": "checks/identities.txt",
+   "transcript_sha256": "134dceba594a7fafaf9523d5272ba4f4915b9108f225aa64abb0d7995409f3d4",
+   "kind": "symbolic",
+   "labels": [
+    "prop:34",
+    "thm:20",
+    "lem:pencil",
+    "thm:16",
+    "sec:last",
+    "tab:16"
+   ],
+   "computed": "Stress variations, linear independence and span of the 34, 20 and 16 polynomial laws, both centered curl formulas, polar divergence, and the determinant and squared-component algebra of Section 11.15.",
+   "limit": "Its last line says that existence, density, localization and classification are arguments in the text. Generic tensors are constant with linear readings in the curl step."
+  },
+  {
+   "record": "atlas_checks",
+   "command": "python -B code/atlas_checks.py",
+   "cwd": "verification",
+   "program": "code/atlas_checks.py",
+   "program_sha256": "f165a5a6d2cd52d9ef2e8161a7b7372024bb2eed81f19daba99704dbcf357597",
+   "transcript": "checks/atlas_checks.txt",
+   "transcript_sha256": "a3344d35982083a322070705ae98c5b51ef68057ed5c0f6e71346ce9a7943228",
+   "kind": "symbolic",
+   "labels": [
+    "tab:families",
+    "nonrigid",
+    "thm:disk",
+    "sec:pressure"
+   ],
+   "computed": "Volume factors of the map families, carried tangent and polar directions, symmetry and determinant of the disk symbol in an arbitrary tangent chart, polar and spherical forces.",
+   "limit": "The symbol determinant is computed. Its positivity interpretation, existence and uniqueness use the text and a cited theorem."
+  },
+  {
+   "record": "cartesian",
+   "command": "python -B code/cartesian.py",
+   "cwd": "verification",
+   "program": "code/cartesian.py",
+   "program_sha256": "fbe6cb4262670a21c923b9e379a8fc7b06815e12072260344073500adeb6d848",
+   "transcript": "checks/cartesian.txt",
+   "transcript_sha256": "8bffd8a04d215f5a3d52a8ac7a7bdb28f2abe2dd7a8089759731b4761d088152",
+   "kind": "instances",
+   "labels": [
+    "nonrigid",
+    "prop:34",
+    "tab:fixed"
+   ],
+   "computed": "Rational second-order jets at marked points for selected rows of the nonrigid table: 34 force curls each. Three layouts are required to fail, one of them with zero tangential force under its half stress.",
+   "limit": "One mark and one set of constants per example. The program prints that it covers second derivatives at sample points only."
+  },
+  {
+   "record": "sheet",
+   "command": "python -B code/sheet.py",
+   "cwd": "verification",
+   "program": "code/sheet.py",
+   "program_sha256": "1d0dd0ed6f1a061fca4cb9be007fac7b7d8f703bd5b71d952803e58fa3b18351",
+   "transcript": "checks/sheet.txt",
+   "transcript_sha256": "a21e21f205ca3cae8deaeae49a7ee9a3d55951686c35917e721ebeb47184f0cb",
+   "kind": "finite field",
+   "labels": [
+    "app:A",
+    "lem:sheet",
+    "tab:minor"
+   ],
+   "computed": "Taylor recursion through order 7 and a 145 by 125 linear system modulo 1009 at h=3/5, g=4/5, T=2. Selected minor 385, so nonzero over the rationals at that point.",
+   "limit": "One nonvanishing certificate. The passage to an open set, the inverse function step and the lemma are in Appendix A."
+  },
+  {
+   "record": "branches",
+   "command": "python -B code/branches.py",
+   "cwd": "verification",
+   "program": "code/branches.py",
+   "program_sha256": "4bada2da4bf3eae96f25b55dcd993faedde1301c71c16f23186516785fafcaf9",
+   "transcript": "checks/branches.txt",
+   "transcript_sha256": "56232fa31d1268bd7666106e4cd73467773678186b5d1a5ee7e821419698d43b",
+   "kind": "symbolic+instances",
+   "labels": [
+    "app:B",
+    "lem:rotating",
+    "sec:fam5"
+   ],
+   "computed": "Layer and product-law obstruction, commutators of Appendix B, the degree (2,3) determinant with factors, its outer coefficients and six evaluations, meridian bracket.",
+   "limit": "Interval, analyticity and branch-coverage steps are in the text."
+  },
+  {
+   "record": "geometry",
+   "command": "python -B code/geometry.py",
+   "cwd": "verification",
+   "program": "code/geometry.py",
+   "program_sha256": "5cae837c9f9f526dfb3fd8f0014c7ca353ba288e677b4ea24b93d214bbc75551",
+   "transcript": "checks/geometry.txt",
+   "transcript_sha256": "3fc780b1811eb90a5cb23ff61c32e4e373816b59d26c2bbcc5f1766c4161dbb9",
+   "kind": "symbolic+instances",
+   "labels": [
+    "sec:field",
+    "sec:measurements",
+    "sec:euler",
+    "sec:carry"
+   ],
+   "computed": "General first jet with force balance, weighted curl and divergence, Mach square 2, exact example fields, all coaxial helical profiles, three generators of the gold spiral.",
+   "limit": "The general statement is pointwise and algebraic. Global fields are examples."
+  },
+  {
+   "record": "rows",
+   "command": "python -B code/rows.py",
+   "cwd": "verification",
+   "program": "code/rows.py",
+   "program_sha256": "9b15c8e5c2bf50b874ef9cac2d81999f9e4ba67e3223c8b85d5c4013e8d735dd",
+   "transcript": "checks/rows.txt",
+   "transcript_sha256": "77cb14f3f571d517c2463ef6d0dd2c788963c21aef1760eb68ab3c05ca127a89",
+   "kind": "symbolic+instances",
+   "labels": [
+    "sec:field",
+    "thm:straight",
+    "prop:regularrows",
+    "sec:notwist",
+    "sec:noshear"
+   ],
+   "computed": "Horizontal and vertical force of a two-wave field, area ratio of straight bundles, row Jacobian and coordinate algebra.",
+   "limit": "Its docstring says that no existence or smooth-join proof is automated."
+  },
+  {
+   "record": "euler",
+   "command": "python -B code/euler.py",
+   "cwd": "verification",
+   "program": "code/euler.py",
+   "program_sha256": "e30278f1ffb23ab209ecca447a7260b2a776e66e04912aca463892ce88b46cbd",
+   "transcript": "checks/euler.txt",
+   "transcript_sha256": "2a4a1d744c2119822eb226f3bbb6ecdd89556ea309cf8c973e55686f221ea148",
+   "kind": "symbolic",
+   "labels": [
+    "app:D",
+    "app:E",
+    "thm:nospread"
+   ],
+   "computed": "Tangent derivatives and identities of Appendix D, nine angular and twelve scalar commutator entries of Appendix E, pressure-flow invariants and the saddle norm identity.",
+   "limit": "Formal derivatives at arbitrary jets. The program states that no existence is inferred from a jet."
+  },
+  {
+   "record": "saddle",
+   "command": "python -B code/saddle.py",
+   "cwd": "verification",
+   "program": "code/saddle.py",
+   "program_sha256": "adf5d84d6558e47279d0bc93415cbe5020081251eeb4f1db471182f31fcd125b",
+   "transcript": "checks/saddle.txt",
+   "transcript_sha256": "5615512ac5d8fa9524871247dc15543f8eea99f268b9f215b927bd8fd2c26ddb",
+   "kind": "instances",
+   "labels": [
+    "sec:saddle",
+    "thm:nospread",
+    "app:E"
+   ],
+   "computed": "Power series of the saddle solution inserted in the Cartesian Euler equations through degree six, with one built-in sign control.",
+   "limit": "Five rational pairs (a,t0). Convergence and general parameters are in Appendix E."
+  },
+  {
+   "record": "twist",
+   "command": "python -B code/twist.py",
+   "cwd": "verification",
+   "program": "code/twist.py",
+   "program_sha256": "33ed93a35ace9919d87e5923515e1d9e7da642325b6cea8f2eb318bfb3bf6834",
+   "transcript": "checks/twist.txt",
+   "transcript_sha256": "bba3b28a37d9f8f4c349d5c4be08f09eb9867f5adfd52792717ec16bc2211025",
+   "kind": "symbolic+instances",
+   "labels": [
+    "thm:twistfree",
+    "sec:normalmap",
+    "sec:bisectors",
+    "sec:intersection"
+   ],
+   "computed": "Helicoid field, motion-kernel ranks, Jacobians of normal evolution, planar controls and a cubic jet obstruction.",
+   "limit": "Ranks for l=1,2,4 and Jacobians at two pairs. The docstring excludes Cauchy existence."
+  },
+  {
+   "record": "shear",
+   "command": "python -B code/shear.py",
+   "cwd": "verification",
+   "program": "code/shear.py",
+   "program_sha256": "8fb98a1d42415ceab2867f7b851a16eb86ef71f007d5b40eadac2eb5f54875cb",
+   "transcript": "checks/shear.txt",
+   "transcript_sha256": "f1b20f58bf09602caa84a49fab89a699e540f16540162204fbe3e61a1c2ef69e",
+   "kind": "symbolic",
+   "labels": [
+    "thm:round",
+    "lem:strictshear",
+    "app:F"
+   ],
+   "computed": "Frame compatibility solved for all rates, both branches and their resultant, normalized screw and moving-sphere coefficient.",
+   "limit": "Branch analysis on open sets and reconstruction are in Appendix F."
+  },
+  {
+   "record": "compatibility",
+   "command": "python -B code/compatibility.py",
+   "cwd": "verification",
+   "program": "code/compatibility.py",
+   "program_sha256": "690c42ddb06f2683261c76dfa764aae072a3055d178e99c843639d8c0882f818",
+   "transcript": "checks/compatibility.txt",
+   "transcript_sha256": "f28aac3d09ad467f9d534f2f66131fee21c92cbd1cca8c7a1e939262e5b48cfe",
+   "kind": "symbolic+instances",
+   "labels": [
+    "thm:front",
+    "thm:profiles",
+    "sec:gallerytest"
+   ],
+   "computed": "Reciprocal normal map, flux of the curl defect, stationary profiles by series and a failed constant extension.",
+   "limit": "Profiles for four polynomial data pairs through degree eight. Defect flux at two points of one example."
+  },
+  {
+   "record": "round_audit",
+   "command": "python -B code/round_audit.py",
+   "cwd": "verification",
+   "program": "code/round_audit.py",
+   "program_sha256": "787312c974340b7bdf7d345b8082099a8d07a75e30c7b26239a3d523be196218",
+   "transcript": "checks/round_audit.txt",
+   "transcript_sha256": "474832443d966fbda1211bf330476f1f9611fd7ec536d1a7d51c557b3b880fec",
+   "kind": "symbolic+instances",
+   "labels": [
+    "thm:round",
+    "app:F"
+   ],
+   "computed": "A second derivation of the shear-free frame system without the scaled tables, and Cartesian checks of four fields.",
+   "limit": "Shares SymPy and the frame ansatz with shear."
+  },
+  {
+   "record": "three",
+   "command": "python -B code/three.py",
+   "cwd": "verification",
+   "program": "code/three.py",
+   "program_sha256": "959900396e2c3c0bff74609bf698c6f6c8b4ce29789bfb6b93969591a7a7f6e9",
+   "transcript": "checks/three.txt",
+   "transcript_sha256": "8d0706dc720fc7128e6383c9ae8fd22e51e1f4768ccce5eca9801d211e121b06",
+   "kind": "symbolic",
+   "labels": [
+    "thm:three",
+    "fig:turnstacks",
+    "fig:threeaxis"
+   ],
+   "computed": "Bracket signs, the center identity, axis-family and turning-stack forces and generators in Cartesian coordinates.",
+   "limit": "Exhaustion of the three-generator case is in the text."
+  },
+  {
+   "record": "axis_audit",
+   "command": "python -B code/axis_audit.py",
+   "cwd": "verification",
+   "program": "code/axis_audit.py",
+   "program_sha256": "5e32e5a4915b7f912401a536f92c4e833911525d41d2c9c9c58f2c710831fd5c",
+   "transcript": "checks/axis_audit.txt",
+   "transcript_sha256": "8bfd91699349b8979d38ad72abbb9a9f6e61cfc8c0fff234158571205f0569ca",
+   "kind": "symbolic+instances",
+   "labels": [
+    "thm:three",
+    "sec:translationcount",
+    "sec:twotraction"
+   ],
+   "computed": "Detection of a transverse axis offset for general nonzero linear parts, basis change, equal tractions for two roots.",
+   "limit": "Three chosen mixed bases in addition to the symbolic identities."
+  },
+  {
+   "record": "orbits",
+   "command": "python -B code/orbits.py",
+   "cwd": "verification",
+   "program": "code/orbits.py",
+   "program_sha256": "4b09cfa0113c7f4ba213cfa8bdf1b9d476dab8fd80c4037ec7a2cf2d29222c31",
+   "transcript": "checks/orbits.txt",
+   "transcript_sha256": "ff032ba05593f8a198e5bcc1abb9a16bdb5b82f4070f85a2bc83dcd9483923bd",
+   "kind": "symbolic",
+   "labels": [
+    "sec:twolayers",
+    "sec:twosheets",
+    "sec:twocones"
+   ],
+   "computed": "Reduced force equations for planes, cylinders, spirals and cones, and exponent identities of the profiles.",
+   "limit": "Reduced equations only. Solutions and exhaustion are in Sections 38 to 41."
+  },
+  {
+   "record": "exceptional",
+   "command": "python -B code/exceptional.py",
+   "cwd": "verification",
+   "program": "code/exceptional.py",
+   "program_sha256": "3f434e24071216242e47f222b36807b5904767c3cde24c98db308be53ee4f602",
+   "transcript": "checks/exceptional.txt",
+   "transcript_sha256": "566dbbd7472495d88df573143ee890e2cfc6a89132dcd1bfb2b31974d73bfda7",
+   "kind": "symbolic+instances",
+   "labels": [
+    "app:G",
+    "app:H",
+    "app:I",
+    "sec:twocones"
+   ],
+   "computed": "Rotated products, acoustic exceptions, cylindrical force rows, spherical compatibility and the fifth-order obstruction for a symbolic initial cotangent.",
+   "limit": "Taylor orders are finite and exceptional rates are the listed ones."
+  },
+  {
+   "record": "cone_checks",
+   "command": "python -B code/cone_checks.py",
+   "cwd": "verification",
+   "program": "code/cone_checks.py",
+   "program_sha256": "b1cbce99ed22a55d4b62fc4bc42be38795e3ce4661f11bac418dea5a10a8aaf2",
+   "transcript": "checks/cone_checks.txt",
+   "transcript_sha256": "1006a707e2c6777a45f1d9f76714edb0fda56bc500e8b44f974b3012aece710a",
+   "kind": "symbolic+instances",
+   "labels": [
+    "app:H",
+    "app:I",
+    "prop:freecone"
+   ],
+   "computed": "Spherical flux identities, forcing terms, obstructed branch, resultant gcd and one cubic example with Laurent terms.",
+   "limit": "The free-side amplitude statement is a formal expansion for one example."
+  },
+  {
+   "record": "links",
+   "command": "python -B code/links.py",
+   "cwd": "verification",
+   "program": "code/links.py",
+   "program_sha256": "aa784b824d9034a2c092beaf60857c1cae4e8929c0d335432757049a2daafb3a",
+   "transcript": "checks/links.txt",
+   "transcript_sha256": "91f58fbfce1f4a00d7633bd37859c5daf3456b98b9cf9e3d9d51da0ee90d61ac",
+   "kind": "symbolic+instances",
+   "labels": [
+    "fig:step",
+    "fig:traction",
+    "fig:redraw",
+    "fig:motions",
+    "sec:twotraction"
+   ],
+   "computed": "Numbers and identities behind the worked comparisons, including a helical field with generators and the sonic traction discriminant.",
+   "limit": "Named example fields. Two material angles are rounded floating-point values."
+  },
+  {
+   "record": "one",
+   "command": "python -B code/one.py",
+   "cwd": "verification",
+   "program": "code/one.py",
+   "program_sha256": "bbbe95dd61ddb43b9c99cc91f47a725ae289dfa7ec094bb118c7f745a23e6852",
+   "transcript": "checks/one.txt",
+   "transcript_sha256": "2d1698b112313a2448d83bb6db9599ef39c19cf0f7968964c6ac9f580630dc0a",
+   "kind": "symbolic",
+   "labels": [
+    "sec:gallerytest",
+    "thm:oneparticle",
+    "thm:obliqueconstant",
+    "app:K",
+    "sec:neighborone"
+   ],
+   "computed": "Two-wave generator determinant, screw polynomial, moving-frame force and twist, the four limits and three resultants of Appendix K.3, and the flat-contact ratio.",
+   "limit": "The docstring keeps assumptions and existence proofs in the text. The flat-contact step checks three exponents."
+  },
+  {
+   "record": "disk_audit",
+   "command": "python -B code/disk_audit.py",
+   "cwd": "verification",
+   "program": "code/disk_audit.py",
+   "program_sha256": "d6ddfb4eed5ccd8067982b776c9b492720307f5f06011ae2776b185788be8907",
+   "transcript": "checks/disk_audit.txt",
+   "transcript_sha256": "8594625e6d3005ee772ea2850befcf3a626f4bf4cf615d7214ef99ca13fb5c95",
+   "kind": "symbolic+instances",
+   "labels": [
+    "sec:put",
+    "sec:prescribed",
+    "prop:rimsaddle",
+    "app:J",
+    "app:L"
+   ],
+   "computed": "Generator counts for a flat pressure profile, section pullback through order ten, exclusion minor, rim Jacobian and Hessian, rate cancellation.",
+   "limit": "One affine generator and one ellipse."
+  },
+  {
+   "record": "review_links",
+   "command": "python -B code/review_links.py",
+   "cwd": "verification",
+   "program": "code/review_links.py",
+   "program_sha256": "b0a16bc3ab14d9ae8505b1abd7daea41df7cf3415999ea9d46614862e9c0b11e",
+   "transcript": "checks/review_links.txt",
+   "transcript_sha256": "a8ac22fb56da31a4f9cddb97226c1039d227a109f6740abe82c7c1e9d1548cfa",
+   "kind": "symbolic",
+   "labels": [
+    "fig:sector",
+    "sec:litTI",
+    "sec:litmath"
+   ],
+   "computed": "Slopes in Figure 1, invariant relation, Hencky relations, selection of Mach root two, reciprocal-gradient derivative.",
+   "limit": "Local identities for the literature discussion."
+  },
+  {
+   "record": "comparisons",
+   "command": "python -B code/comparisons.py",
+   "cwd": "verification",
+   "program": "code/comparisons.py",
+   "program_sha256": "85c03c672569c145f257f821c8728ed1ae4e3231bf1e9c9004355ab9d465103c",
+   "transcript": "checks/comparisons.txt",
+   "transcript_sha256": "1132c5e39e13e5c54282115297bb498ccbe60f0054930cb8d09e9978f2d9f02f",
+   "kind": "symbolic+instances",
+   "labels": [
+    "sec:litTI",
+    "sec:litmath",
+    "sec:cauchycheck"
+   ],
+   "computed": "Layered block for all diagonal stretches, inverse tensor identity, rank of vertical-entry data, and both Euler descriptions of one helical bundle.",
+   "limit": "The docstring excludes exhaustion, joins and theorems about partial differential equations."
+  },
+  {
+   "record": "continuation",
+   "command": "python -B code/continuation.py",
+   "cwd": "verification",
+   "program": "code/continuation.py",
+   "program_sha256": "da3639f2dd792a09a92d3775e4ed8bb9c717dbe166720a7b4f8713f6f573e35c",
+   "transcript": "checks/continuation.txt",
+   "transcript_sha256": "52824f51981a03b70c0ac7f18bec3440249701bdab7dacff447f0e0074b614e6",
+   "kind": "symbolic+instances",
+   "labels": [
+    "app:K",
+    "sec:onelevel",
+    "sec:neighborone"
+   ],
+   "computed": "Closure of the Appendix K frame system, characteristic rows in all orientations, signed flux with weights, and finite expansions from items 146 to 148.",
+   "limit": "The docstring says that no symbolic test establishes an existence estimate. Expansion to third order for one datum, moments for three exponents."
+  },
+  {
+   "record": "paired",
+   "command": "python -B code/layouts.py --check",
+   "cwd": "verification",
+   "program": "code/layouts.py",
+   "program_sha256": "3a0bc6179e0988e5d43ebb91130995d5345612483a83f5e7da51f17671f0b05e",
+   "transcript": "checks/paired.txt",
+   "transcript_sha256": "2cd8ee8af472e929b44ed2710fe17e758f12bf4530803e2756efdadd28b1bec0",
+   "kind": "floating point",
+   "labels": [
+    "fig:case_atlas",
+    "tab:families",
+    "fig:sector_choices"
+   ],
+   "computed": "Six drawing specimens: inverse views, tangents and Jacobian ratios used in the paired figures.",
+   "limit": "One specimen per family, tolerances from 1e-13 to 1e-8. It checks drawings and tests no equilibrium equation."
+  }
+ ],
+ "claims": [
+  {
+   "label": "thm:16",
+   "printed": "Theorem 11.7",
+   "page": "44",
+   "source": "paper/sections/02a_tests.tex#L203",
+   "also": [
+    "thm:20",
+    "lem:iso",
+    "lem:pencil",
+    "lem:input",
+    "tab:16"
+   ],
+   "records": [
+    "identities",
+    "cartesian"
+   ],
+   "claim": "For any smooth incompressible placement and smooth line layout, universal equilibrium is equivalent to equilibrium for sixteen listed laws.",
+   "computed": "The list has 16 independent laws with degree counts 4, 6, 6. The centered combinations used in the proof lie in its span. It omits Ys, Ys^2, Yj, j^3 and (X^2+Y^2)s from the twenty and adds X^2 s, so neither list contains the other. The block determinant and squared-component algebra of Section 11.15 hold.",
+   "sampled_or_asserted": "cartesian evaluates all 34 monomial laws at single marks of selected layouts. Neither program tests the implication from sixteen laws to all laws on a layout.",
+   "open": "Lemmas 11.5, 11.6 and 11.8, the density argument and the pressure integration are written proofs. Lemma 11.8 imports the smooth isotropic classification of [Evans], Theorem 10.1 and Table 11, so the reduction to sixteen is conditional on it. The manuscript leaves minimality of sixteen open."
+  },
+  {
+   "label": "nonrigid",
+   "printed": "Theorem 13.1",
+   "page": "53",
+   "source": "paper/sections/02b_classification.tex#L60",
+   "also": [
+    "tab:fixed",
+    "tab:families",
+    "lem:rotating",
+    "lem:sheet",
+    "sec:pressure"
+   ],
+   "records": [
+    "atlas_checks",
+    "cartesian",
+    "sheet",
+    "branches",
+    "identities"
+   ],
+   "claim": "A smooth nonrigid pair is universal if and only if placement and layout occur together in Table 5 with its local conditions.",
+   "computed": "Volume factors and carried directions for the families. Family 5 has the rank certificate of Appendix A and the eliminations of Appendix B.",
+   "sampled_or_asserted": "Sufficiency is sampled by cartesian at one mark per example. The three rejected layouts are examples of failure, not a proof that every other layout fails.",
+   "open": "Necessity in every family, coverage of overlaps and degenerate constants, smooth joins and extension through coordinate singularities. All of it starts from the imported isotropic classification."
+  },
+  {
+   "label": "thm:disk",
+   "printed": "Theorem 14.2",
+   "page": "61",
+   "source": "paper/sections/02b_classification.tex#L222",
+   "also": [
+    "prop:one",
+    "sec:disk"
+   ],
+   "records": [
+    "atlas_checks",
+    "geometry"
+   ],
+   "claim": "A unit lift with N.nu > 1/sqrt(2) and a scalar on a disk determine a unique smooth local rigid layout, and every local rigid layout arises this way.",
+   "computed": "The disk symbol is symmetric with determinant det(J)^2 c(c^2-|t|^2) in an arbitrary tangent chart, which for a unit lift is c(2c^2-1) up to the chart factor. The general first jet satisfies the resolved equations.",
+   "sampled_or_asserted": "No solution is computed in this baseline. The grid solutions behind Figures 31 to 33 belong to `make numeric`, which was not run. Positive definiteness is read from the eigenvalues in the text.",
+   "open": "Smooth existence is taken from a cited symmetric hyperbolic theorem [Taylor, 5.1-5.2] after a cutoff and extension. Localization and uniqueness use an energy argument. For 0 < c < 1/sqrt(2) the disk is noncharacteristic and the theorem makes no statement."
+  },
+  {
+   "label": "thm:atlas",
+   "printed": "Theorem 14.3",
+   "page": "63",
+   "source": "paper/sections/02b_classification.tex#L258",
+   "also": [
+    "nonrigid",
+    "prop:one",
+    "thm:disk",
+    "tab:atlas"
+   ],
+   "records": [
+    "identities",
+    "atlas_checks",
+    "cartesian",
+    "sheet",
+    "branches"
+   ],
+   "claim": "The local pairs are exactly the rows of Table 6: the nonrigid rows and one rigid row given by disk data.",
+   "computed": "Nothing beyond the entries for Theorems 13.1 and 14.2.",
+   "sampled_or_asserted": "The combination is asserted from the isotropic classification, Theorem 13.1, Proposition 14.1 and Theorem 14.2.",
+   "open": "It inherits every open item of those results. An independent check that Tables 5 and 6 omit no smooth local case was not attempted."
+  },
+  {
+   "label": "sec:euler",
+   "printed": "Section 28",
+   "page": "91",
+   "source": "paper/sections/05_rigid.tex#L230",
+   "also": [
+    "prop:log"
+   ],
+   "records": [
+    "geometry",
+    "comparisons",
+    "links",
+    "review_links"
+   ],
+   "claim": "Rigid layouts correspond to steady logotropic Euler flow with U=e^p N, rho=e^(-2p), P=(1/2)log rho and Mach root two, and zero spreading gives unit-speed incompressible flow.",
+   "computed": "Dyad scaling, Mach square 2, the weighted divergence and curl for a general first jet, and longitudinal selection of Mach root two when spreading is nonzero.",
+   "sampled_or_asserted": "Both conservation laws are checked in full for a coaxial helical bundle of arbitrary constant rise.",
+   "open": "The correspondence is a local change of variables for smooth fields. Existence, stability and a physical reading are separate questions. A dedicated forward and reverse derivation is follow-up item 2 of the registration."
+  },
+  {
+   "label": "sec:nospread",
+   "printed": "Section 33",
+   "page": "107",
+   "source": "paper/sections/06b_spreading.tex#L1",
+   "also": [
+    "thm:nospread",
+    "sec:bands",
+    "sec:turns",
+    "app:D",
+    "app:E",
+    "lem:edgeODE"
+   ],
+   "records": [
+    "euler",
+    "saddle",
+    "geometry"
+   ],
+   "claim": "Unit-speed layouts with zero spreading are straight bundles with cylindrical bands or, near varying curvature, analytic screw-invariant families with five or two data (Theorem 33.1).",
+   "computed": "Derivative identities of Appendix D, all commutator entries of Appendix E, the pressure-flow invariants and the norm identity at the saddle, in free symbols.",
+   "sampled_or_asserted": "The saddle solution is substituted at five rational parameter pairs through degree six. Figures are illustrations.",
+   "open": "The rational-function exclusion, separation of active and inactive surfaces, band recovery with infinitely many bands, Lemma E.1 (one-sided analytic continuation) and smooth uniqueness are written proofs."
+  },
+  {
+   "label": "sec:neighborone",
+   "printed": "Section 48",
+   "page": "159",
+   "source": "paper/sections/08f_neighbors.tex#L1",
+   "also": [
+    "thm:inwardone",
+    "thm:outwardone",
+    "sec:onelevel"
+   ],
+   "records": [
+    "continuation",
+    "one"
+   ],
+   "claim": "Data for a fiber crossing the acoustic surface: an analytic fiber with smooth incidence at inward contact (48.1), and flat changes bounded by every exponential rate at outward contact (48.2), with an existence test and obstructions.",
+   "computed": "Characteristic rows and speeds in all orientations, degeneration of the matrix at the edge and the edge quadratic for a translation.",
+   "sampled_or_asserted": "The flat-contact threshold is checked for exponents 2, 3 and 4. Item 146 is checked through third order for one datum. The moment kernel is checked for exponents 5, 6 and 9.",
+   "open": "Theorems 48.1 and 48.2 rest on estimates in the supporting items 141 to 148, which are working papers in this release. For j >= 1 Theorem 48.2 assumes that one completion exists. The existence test and the obstruction examples have no complete computational check."
+  },
+  {
+   "label": "app:K",
+   "printed": "Appendix K",
+   "page": "197",
+   "source": "paper/appendices/K.tex#L1",
+   "also": [
+    "sec:rateproof",
+    "sec:graphproof",
+    "thm:obliqueconstant"
+   ],
+   "records": [
+    "one",
+    "continuation"
+   ],
+   "claim": "Reconstruction of a field from inclination and turn, exclusion of constant oblique inclination without a second motion, and the decay estimates used in Section 48.",
+   "computed": "Force and twist components, closure of the differentiated frame system, the factor P=(C+2z)P1 at G=0, leading limits, three resultants, and the signed flux identity with its weighted coefficients.",
+   "sampled_or_asserted": "Moment and expansion checks are finite. The identity for the energy flux holds for each order m as a formal chain rule.",
+   "open": "Choice of weights uniform in m, absorption of remainders, the converse iteration, smoothness of one-sided limits and the graph argument of K.5 are analytic estimates without computational support here."
+  }
+ ],
+ "excluded": [
+  "make numeric",
+  "make viewers",
+  "make paper",
+  "make supplement",
+  "make figures",
+  "live atlases",
+  "Lean of any kind"
+ ]
+}

@@ -1,0 +1,1798 @@
+{
+ "registration": "RLT-TRANSVERSE-001A",
+ "pin": "6e3f80b2442050d3077cdab017c21ac150a6e907",
+ "tree": "663ba4b83d6e77646d9b33b038303ada42529cd1",
+ "registration_commit": "ea1afca464e04f8e2f3b3da722c085c025bb0aca",
+ "upstream": "https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean",
+ "records": [
+  "identities",
+  "atlas_checks",
+  "cartesian",
+  "sheet",
+  "branches",
+  "geometry",
+  "rows",
+  "euler",
+  "saddle",
+  "twist",
+  "shear",
+  "compatibility",
+  "round_audit",
+  "three",
+  "axis_audit",
+  "orbits",
+  "exceptional",
+  "cone_checks",
+  "links",
+  "one",
+  "disk_audit",
+  "review_links",
+  "comparisons",
+  "continuation",
+  "paired"
+ ],
+ "limits": {
+  "address_space_bytes": 4294967296,
+  "file_size_bytes": 536870912,
+  "core_bytes": 0,
+  "cpu_seconds": "equal to timeout_s of each invocation"
+ },
+ "environment": {
+  "PATH": "/usr/local/bin:/usr/bin:/bin",
+  "LANG": "C.UTF-8",
+  "LC_ALL": "C.UTF-8",
+  "TZ": "UTC",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "PYTHONUTF8": "1",
+  "MPLBACKEND": "Agg",
+  "OPENBLAS_NUM_THREADS": "1",
+  "OMP_NUM_THREADS": "1",
+  "PYTHONNOUSERSITE": "1",
+  "PYTHON": "/nonexistent/inherited-python",
+  "GIT_TERMINAL_PROMPT": "0"
+ },
+ "normalization": {
+  "exact": "stdout bytes are equal after replacing each run's absolute $PY, $PKG, $FORK and $RUN paths by those names",
+  "status": "only the declared outcome (exit class and required text) is compared",
+  "report": "differences are listed for the reviewer and decide nothing",
+  "transcripts": "for the 25 records: outer whitespace is stripped as in upstream verify.py, and raw byte equality is reported separately. No numerical value is ever normalized"
+ },
+ "invocations": [
+  {
+   "id": "a01-clone",
+   "obligation": "T-A01",
+   "argv": [
+    "git",
+    "clone",
+    "--no-checkout",
+    "https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean",
+    "$RUN/checkout"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "network": true
+  },
+  {
+   "id": "a01-checkout",
+   "obligation": "T-A01",
+   "argv": [
+    "git",
+    "-c",
+    "advice.detachedHead=false",
+    "checkout",
+    "--detach",
+    "6e3f80b2442050d3077cdab017c21ac150a6e907"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a01-pin",
+   "obligation": "T-A01",
+   "argv": [
+    "git",
+    "rev-parse",
+    "HEAD",
+    "HEAD^{tree}"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "6e3f80b2442050d3077cdab017c21ac150a6e907",
+    "663ba4b83d6e77646d9b33b038303ada42529cd1"
+   ]
+  },
+  {
+   "id": "a01-fsck",
+   "obligation": "T-A01",
+   "argv": [
+    "git",
+    "fsck",
+    "--full",
+    "--no-dangling"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a01-sha256sum",
+   "obligation": "T-A01",
+   "argv": [
+    "sha256sum",
+    "--check",
+    "--strict",
+    "SHA256SUMS"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a01-inventory",
+   "obligation": "T-A01",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/checkout",
+    "--git",
+    "--out",
+    "$RUN/results/inventory.tsv"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "rows 273, distinct paths 273, digests recomputed 273, problems 0"
+   ]
+  },
+  {
+   "id": "a01-custody",
+   "obligation": "T-A01",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/custody.py",
+    "$FORK",
+    "6e3f80b2442050d3077cdab017c21ac150a6e907",
+    "ea1afca464e04f8e2f3b3da722c085c025bb0aca"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "contains": [
+    "Upstream paths modified, deleted or renamed: 0"
+   ]
+  },
+  {
+   "id": "a02-venv",
+   "obligation": "T-A02",
+   "argv": [
+    "$SYS",
+    "-m",
+    "venv",
+    "$RUN/venv"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a03-manifest",
+   "obligation": "T-A03",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "Checked 273 SHA-256 entries."
+   ]
+  },
+  {
+   "id": "a02-install",
+   "obligation": "T-A02",
+   "argv": [
+    "$PY",
+    "-m",
+    "pip",
+    "install",
+    "--no-input",
+    "--disable-pip-version-check",
+    "--no-cache-dir",
+    "--only-binary",
+    ":all:",
+    "--report",
+    "$RUN/tmp/pip-report.json",
+    "-r",
+    "requirements.txt"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 1800,
+   "compare": "status",
+   "network": true
+  },
+  {
+   "id": "a02-pip-check",
+   "obligation": "T-A02",
+   "argv": [
+    "$PY",
+    "-m",
+    "pip",
+    "check",
+    "--disable-pip-version-check"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a02-freeze",
+   "obligation": "T-A02",
+   "argv": [
+    "$PY",
+    "-m",
+    "pip",
+    "freeze",
+    "--disable-pip-version-check"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "report"
+  },
+  {
+   "id": "a02-environment",
+   "obligation": "T-A02",
+   "argv": [
+    "$PY",
+    "-B",
+    "$PKG/environment.py",
+    "requirements.txt",
+    "$RUN/tmp/pip-report.json",
+    "$RUN/results/environment.json"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "contains": [
+    "\"problems\": []"
+   ]
+  },
+  {
+   "id": "a02-make-dry-run",
+   "obligation": "T-A02",
+   "argv": [
+    "make",
+    "-n",
+    "PYTHON=$PY",
+    "manifest",
+    "review",
+    "replay"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "$PY -B scripts/manifest.py",
+    "$PY -B scripts/review.py",
+    "$PY -B scripts/index.py",
+    "$PY -B verification/verify.py"
+   ],
+   "absent": [
+    "/nonexistent"
+   ]
+  },
+  {
+   "id": "a02-make-interpreter",
+   "obligation": "T-A02",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "--eval",
+    "rlt-probe:; @$(PY) -c \"import sys; print(sys.executable, sys.version_info[:2], __debug__)\"",
+    "rlt-probe"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "$PY (3, 12) True"
+   ]
+  },
+  {
+   "id": "a03-review",
+   "obligation": "T-A03",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "review"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 1800,
+   "compare": "exact",
+   "contains": [
+    "Checked 273 SHA-256 entries.",
+    "Both PDFs and the citation targets passed.",
+    "24 items, 380 facsimile pages."
+   ]
+  },
+  {
+   "id": "a03-review-links",
+   "obligation": "T-A03",
+   "argv": [
+    "$PY",
+    "-B",
+    "scripts/review.py"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 1800,
+   "compare": "exact"
+  },
+  {
+   "id": "a03-review-index",
+   "obligation": "T-A03",
+   "argv": [
+    "$PY",
+    "-B",
+    "scripts/index.py"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 1800,
+   "compare": "exact"
+  },
+  {
+   "id": "a04-driver",
+   "obligation": "T-A04",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "replay"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 10800,
+   "compare": "exact",
+   "contains": [
+    "Reproduced twenty-four groups of algebraic checks and the six paired-view checks."
+   ]
+  },
+  {
+   "id": "a04-rec-identities",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/identities.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "identities"
+  },
+  {
+   "id": "a04-rec-atlas_checks",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/atlas_checks.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "atlas_checks"
+  },
+  {
+   "id": "a04-rec-cartesian",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/cartesian.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "cartesian"
+  },
+  {
+   "id": "a04-rec-sheet",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/sheet.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "sheet"
+  },
+  {
+   "id": "a04-rec-branches",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/branches.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "branches"
+  },
+  {
+   "id": "a04-rec-geometry",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/geometry.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "geometry"
+  },
+  {
+   "id": "a04-rec-rows",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/rows.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "rows"
+  },
+  {
+   "id": "a04-rec-euler",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/euler.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "euler"
+  },
+  {
+   "id": "a04-rec-saddle",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/saddle.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "saddle"
+  },
+  {
+   "id": "a04-rec-twist",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/twist.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "twist"
+  },
+  {
+   "id": "a04-rec-shear",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/shear.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "shear"
+  },
+  {
+   "id": "a04-rec-compatibility",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/compatibility.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "compatibility"
+  },
+  {
+   "id": "a04-rec-round_audit",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/round_audit.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "round_audit"
+  },
+  {
+   "id": "a04-rec-three",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/three.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "three"
+  },
+  {
+   "id": "a04-rec-axis_audit",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/axis_audit.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "axis_audit"
+  },
+  {
+   "id": "a04-rec-orbits",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/orbits.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "orbits"
+  },
+  {
+   "id": "a04-rec-exceptional",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/exceptional.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "exceptional"
+  },
+  {
+   "id": "a04-rec-cone_checks",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/cone_checks.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "cone_checks"
+  },
+  {
+   "id": "a04-rec-links",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/links.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "links"
+  },
+  {
+   "id": "a04-rec-one",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/one.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "one"
+  },
+  {
+   "id": "a04-rec-disk_audit",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/disk_audit.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "disk_audit"
+  },
+  {
+   "id": "a04-rec-review_links",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/review_links.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "review_links"
+  },
+  {
+   "id": "a04-rec-comparisons",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/comparisons.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "comparisons"
+  },
+  {
+   "id": "a04-rec-continuation",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/continuation.py"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "continuation"
+  },
+  {
+   "id": "a04-rec-paired",
+   "obligation": "T-A04",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/layouts.py",
+    "--check"
+   ],
+   "cwd": "$RUN/checkout/verification",
+   "expect": "zero",
+   "timeout_s": 3600,
+   "compare": "exact",
+   "transcript": "paired"
+  },
+  {
+   "id": "a05-scope-map",
+   "obligation": "T-A05",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/scope_check.py",
+    "$PKG/scope_map.json",
+    "$RUN/checkout"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "records 25,",
+    "problems 0"
+   ]
+  },
+  {
+   "id": "a06-pristine-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "pristine",
+    "$RUN/checkout",
+    "$RUN/controls/pristine"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-pristine-manifest",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/controls/pristine",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "positive control"
+  },
+  {
+   "id": "a06-pristine-harness",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/controls/pristine"
+   ],
+   "cwd": "$RUN/controls/pristine",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "positive control"
+  },
+  {
+   "id": "a06-mutate-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "mutate",
+    "$RUN/checkout",
+    "$RUN/controls/mutate"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-mutate-manifest",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/controls/mutate",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "upstream detects",
+   "contains": [
+    "Check failed for verification/code/euler.py"
+   ]
+  },
+  {
+   "id": "a06-mutate-harness",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/controls/mutate"
+   ],
+   "cwd": "$RUN/controls/mutate",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "PROBLEM DIGEST verification/code/euler.py",
+    "problems 1"
+   ]
+  },
+  {
+   "id": "a06-delete-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "delete",
+    "$RUN/checkout",
+    "$RUN/controls/delete"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-delete-manifest",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/controls/delete",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "upstream detects",
+   "contains": [
+    "Check failed for verification/checks/euler.txt"
+   ]
+  },
+  {
+   "id": "a06-delete-harness",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/controls/delete"
+   ],
+   "cwd": "$RUN/controls/delete",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "PROBLEM MISSING verification/checks/euler.txt",
+    "problems 1"
+   ]
+  },
+  {
+   "id": "a06-unlisted-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "unlisted",
+    "$RUN/checkout",
+    "$RUN/controls/unlisted"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-unlisted-manifest",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/controls/unlisted",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "UPSTREAM GAP: an unlisted file is accepted",
+   "contains": [
+    "Checked 273 SHA-256 entries."
+   ]
+  },
+  {
+   "id": "a06-unlisted-review",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "review"
+   ],
+   "cwd": "$RUN/controls/unlisted",
+   "expect": "zero",
+   "timeout_s": 1800,
+   "compare": "status",
+   "note": "UPSTREAM GAP: an unlisted file is accepted"
+  },
+  {
+   "id": "a06-unlisted-harness",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/controls/unlisted"
+   ],
+   "cwd": "$RUN/controls/unlisted",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "PROBLEM UNLISTED verification/code/unlisted_probe.py",
+    "problems 1"
+   ]
+  },
+  {
+   "id": "a06-shadow-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "shadow",
+    "$RUN/checkout",
+    "$RUN/controls/shadow"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-shadow-manifest",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/controls/shadow",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "UPSTREAM GAP: an unlisted sympy.py is accepted",
+   "contains": [
+    "Checked 273 SHA-256 entries."
+   ]
+  },
+  {
+   "id": "a06-shadow-replay",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "replay"
+   ],
+   "cwd": "$RUN/controls/shadow",
+   "expect": "zero",
+   "timeout_s": 10800,
+   "compare": "status",
+   "note": "UPSTREAM GAP: replay passes while the SymPy groups compute nothing",
+   "contains": [
+    "Reproduced twenty-four groups of algebraic checks and the six paired-view checks."
+   ]
+  },
+  {
+   "id": "a06-shadow-harness",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/controls/shadow"
+   ],
+   "cwd": "$RUN/controls/shadow",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "PROBLEM UNLISTED verification/code/sympy.py",
+    "problems 1"
+   ]
+  },
+  {
+   "id": "a06-transcript-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "transcript",
+    "$RUN/checkout",
+    "$RUN/controls/transcript"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-transcript-replay",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "replay"
+   ],
+   "cwd": "$RUN/controls/transcript",
+   "expect": "nonzero",
+   "timeout_s": 3600,
+   "compare": "status",
+   "note": "upstream detects",
+   "contains": [
+    "Expected results differ for identities"
+   ]
+  },
+  {
+   "id": "a06-transcript-harness",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/controls/transcript"
+   ],
+   "cwd": "$RUN/controls/transcript",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "PROBLEM DIGEST verification/checks/identities.txt"
+   ]
+  },
+  {
+   "id": "a06-tolerated-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "tolerated",
+    "$RUN/checkout",
+    "$RUN/controls/tolerated"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-tolerated-replay",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "replay"
+   ],
+   "cwd": "$RUN/controls/tolerated",
+   "expect": "zero",
+   "timeout_s": 10800,
+   "compare": "status",
+   "note": "UPSTREAM TOLERANCE: outer whitespace in a transcript and stderr output are not compared",
+   "contains": [
+    "Reproduced twenty-four groups of algebraic checks and the six paired-view checks.",
+    "RLT stderr probe"
+   ]
+  },
+  {
+   "id": "a06-tolerated-harness",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/controls/tolerated"
+   ],
+   "cwd": "$RUN/controls/tolerated",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "PROBLEM DIGEST verification/checks/axis_audit.txt",
+    "PROBLEM DIGEST verification/code/axis_audit.py"
+   ]
+  },
+  {
+   "id": "a06-cmdfail-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "cmdfail",
+    "$RUN/checkout",
+    "$RUN/controls/cmdfail"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-cmdfail-replay",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "replay"
+   ],
+   "cwd": "$RUN/controls/cmdfail",
+   "expect": "nonzero",
+   "timeout_s": 3600,
+   "compare": "status",
+   "note": "upstream detects, although the printed text is correct",
+   "contains": [
+    "returned non-zero exit status 3"
+   ],
+   "absent": [
+    "Expected results differ"
+   ]
+  },
+  {
+   "id": "a06-stub-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "stub",
+    "$RUN/checkout",
+    "$RUN/controls/stub"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-stub-replay",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "replay"
+   ],
+   "cwd": "$RUN/controls/stub",
+   "expect": "nonzero",
+   "timeout_s": 3600,
+   "compare": "status",
+   "note": "upstream detects a program that exits 0 without output",
+   "contains": [
+    "Expected results differ for identities"
+   ]
+  },
+  {
+   "id": "a06-optimize-driver-flag",
+   "obligation": "T-A06",
+   "argv": [
+    "$PY",
+    "-O",
+    "-B",
+    "verification/verify.py"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "upstream detects",
+   "contains": [
+    "Run the checks with Python assertions enabled."
+   ]
+  },
+  {
+   "id": "a06-optimize-replay-env",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "replay"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "upstream detects",
+   "env": {
+    "PYTHONOPTIMIZE": "1"
+   },
+   "contains": [
+    "Run the checks with Python assertions enabled."
+   ]
+  },
+  {
+   "id": "a06-optimize-review-env",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "review"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "upstream detects",
+   "env": {
+    "PYTHONOPTIMIZE": "1"
+   },
+   "contains": [
+    "Run the checks with Python assertions enabled."
+   ]
+  },
+  {
+   "id": "a06-optimize-manifest-env",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "expected: manifest.py raises and uses no assertion",
+   "env": {
+    "PYTHONOPTIMIZE": "1"
+   }
+  },
+  {
+   "id": "a06-brokenmath-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_control.py",
+    "brokenmath",
+    "$RUN/checkout",
+    "$RUN/controls/brokenmath"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact"
+  },
+  {
+   "id": "a06-brokenmath-normal",
+   "obligation": "T-A06",
+   "argv": [
+    "$PY",
+    "-B",
+    "code/axis_audit.py"
+   ],
+   "cwd": "$RUN/controls/brokenmath/verification",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "upstream detects a false identity",
+   "contains": [
+    "AssertionError"
+   ]
+  },
+  {
+   "id": "a06-brokenmath-optimized",
+   "obligation": "T-A06",
+   "argv": [
+    "$PY",
+    "-O",
+    "-B",
+    "code/axis_audit.py"
+   ],
+   "cwd": "$RUN/controls/brokenmath/verification",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "UPSTREAM GAP: a program run directly has no assertion guard, so a false identity prints the expected transcript",
+   "transcript": "axis_audit"
+  },
+  {
+   "id": "a06-inherited-python",
+   "obligation": "T-A06",
+   "argv": [
+    "make",
+    "manifest"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "upstream honours an inherited PYTHON, so the explicit override is needed",
+   "contains": [
+    "/nonexistent/inherited-python"
+   ]
+  },
+  {
+   "id": "a06-timeout",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "-c",
+    "import time; time.sleep(60)"
+   ],
+   "cwd": "$RUN",
+   "expect": "timeout",
+   "timeout_s": 2,
+   "compare": "status",
+   "note": "harness detects"
+  },
+  {
+   "id": "a06-evidence-pristine-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "pristine",
+    "$RUN/results",
+    "$RUN/controls/evidence-pristine",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-pristine",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-pristine",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "positive control",
+   "contains": [
+    "EVIDENCE OK"
+   ]
+  },
+  {
+   "id": "a06-evidence-missing-receipt-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "missing-receipt",
+    "$RUN/results",
+    "$RUN/controls/evidence-missing-receipt",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-missing-receipt",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-missing-receipt",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "MISSING_RECEIPT a04-rec-euler"
+   ]
+  },
+  {
+   "id": "a06-evidence-missing-log-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "missing-log",
+    "$RUN/results",
+    "$RUN/controls/evidence-missing-log",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-missing-log",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-missing-log",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "MISSING_LOG a04-rec-euler"
+   ]
+  },
+  {
+   "id": "a06-evidence-altered-log-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "altered-log",
+    "$RUN/results",
+    "$RUN/controls/evidence-altered-log",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-altered-log",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-altered-log",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "LOG_DIGEST a04-rec-euler",
+    "SEAL_DIGEST"
+   ]
+  },
+  {
+   "id": "a06-evidence-altered-log-resealed-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "altered-log-resealed",
+    "$RUN/results",
+    "$RUN/controls/evidence-altered-log-resealed",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-altered-log-resealed",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-altered-log-resealed",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "TRANSCRIPT a04-rec-euler",
+    "DRIVER_CONCATENATION"
+   ]
+  },
+  {
+   "id": "a06-evidence-false-exit-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "false-exit",
+    "$RUN/results",
+    "$RUN/controls/evidence-false-exit",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-false-exit",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-false-exit",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "OUTCOME a04-rec-euler"
+   ]
+  },
+  {
+   "id": "a06-evidence-false-success-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "false-success",
+    "$RUN/results",
+    "$RUN/controls/evidence-false-success",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-false-success",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-false-success",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "TRANSCRIPT a04-rec-euler"
+   ]
+  },
+  {
+   "id": "a06-evidence-wrong-command-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "wrong-command",
+    "$RUN/results",
+    "$RUN/controls/evidence-wrong-command",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-wrong-command",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-wrong-command",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "COMMAND a04-rec-euler"
+   ]
+  },
+  {
+   "id": "a06-evidence-unsealed-edit-prep",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/prep_evidence.py",
+    "unsealed-edit",
+    "$RUN/results",
+    "$RUN/controls/evidence-unsealed-edit",
+    "$PKG"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status"
+  },
+  {
+   "id": "a06-evidence-unsealed-edit",
+   "obligation": "T-A06",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/verify_evidence.py",
+    "--results",
+    "$RUN/controls/evidence-unsealed-edit",
+    "--source",
+    "$RUN/checkout",
+    "--stage",
+    "baseline"
+   ],
+   "cwd": "$RUN",
+   "expect": "nonzero",
+   "timeout_s": 600,
+   "compare": "status",
+   "note": "harness detects",
+   "contains": [
+    "SEAL_DIGEST environment.json"
+   ]
+  },
+  {
+   "id": "a07-inventory",
+   "obligation": "T-A07",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/inventory.py",
+    "$RUN/checkout",
+    "--git"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "problems 0"
+   ]
+  },
+  {
+   "id": "a07-git-status",
+   "obligation": "T-A07",
+   "argv": [
+    "git",
+    "status",
+    "--porcelain",
+    "--ignored",
+    "--untracked-files=all"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "stdout_empty": true
+  },
+  {
+   "id": "a07-manifest",
+   "obligation": "T-A07",
+   "argv": [
+    "make",
+    "PYTHON=$PY",
+    "manifest"
+   ],
+   "cwd": "$RUN/checkout",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "exact",
+   "contains": [
+    "Checked 273 SHA-256 entries."
+   ]
+  },
+  {
+   "id": "a07-custody",
+   "obligation": "T-A07",
+   "argv": [
+    "$SYS",
+    "-I",
+    "$PKG/custody.py",
+    "$FORK",
+    "6e3f80b2442050d3077cdab017c21ac150a6e907",
+    "ea1afca464e04f8e2f3b3da722c085c025bb0aca"
+   ],
+   "cwd": "$RUN",
+   "expect": "zero",
+   "timeout_s": 600,
+   "compare": "status",
+   "contains": [
+    "Upstream paths modified, deleted or renamed: 0"
+   ]
+  }
+ ]
+}
