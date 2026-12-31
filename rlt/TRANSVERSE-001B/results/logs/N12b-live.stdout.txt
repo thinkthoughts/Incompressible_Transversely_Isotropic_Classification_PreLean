@@ -1,0 +1,1 @@
+RECORD agrees with every installed SymPy file

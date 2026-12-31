@@ -1,0 +1,4 @@
+Normal map: arbitrary density, skew chart, symmetric derivatives and characteristic speeds.
+Independent, incompatible tangent fields: defect flux has the predicted signs.
+Stationary profiles: both mixed derivatives and both scalar forms through degree eight.
+Same angles, Cartesian force test: a constant extension fails vertically in the two-sine example.

@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "ENV_FILE"
+ ],
+ "bypassed": [],
+ "detail": [
+  "ENV_FILE lib/python3.12/site-packages/sympy/core/add.py"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

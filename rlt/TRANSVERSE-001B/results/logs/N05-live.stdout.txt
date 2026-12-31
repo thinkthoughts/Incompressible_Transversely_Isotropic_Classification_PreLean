@@ -1,0 +1,20 @@
+F1 normal : 0 of 34 nonzero curls at the mark
+F1 shell : 0 of 34 nonzero curls at the mark
+F2 normal : 0 of 34 nonzero curls at the mark
+F2 shell : 0 of 34 nonzero curls at the mark
+F3 negative A normal : 0 of 34 nonzero curls at the mark
+F3 negative A shell : 0 of 34 nonzero curls at the mark
+F3 stationary X normal : 0 of 34 nonzero curls at the mark
+F3 stationary X shell : 0 of 34 nonzero curls at the mark
+F3 twisted axis : 0 of 34 nonzero curls at the mark
+F4 sign -1 : 0 of 34 nonzero curls at the mark
+F4 sign 1 : 0 of 34 nonzero curls at the mark
+F5 meridian rays : 0 of 34 nonzero curls at the mark
+F5 shell : 0 of 34 nonzero curls at the mark
+F5 oblique horizontal : 0 of 34 nonzero curls at the mark
+F5 oblique forbidden tilt : 25 of 34 nonzero curls at the mark
+F0 circular projection : 0 of 34 nonzero curls at the mark
+F0 planar spiral : 0 of 34 nonzero curls at the mark
+F2 tangent but turning : 25 of 34 nonzero curls at the mark
+F1 zero tangent force with shear : 24 of 34 nonzero curls at the mark
+Half-stress curls, exact second derivatives at sample points only.

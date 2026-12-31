@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS cone_checks 1",
+  "STDOUT_BYTES cone_checks",
+  "STDERR_NONEMPTY cone_checks"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "cone_checks": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_bytes": 377,
+   "seconds": 0.32,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/cone_checks.py\", line 10, in <module>\n    zero(P.diff(d)-2*z**2/(1+d)**2)\n  File \"code/cone_checks.py\", line 5, in zero\n    assert s.cancel(x)==0,s.factor(x)\n           ^^^^^^^^^^^^^^\nAssertionError: z**2/(d + 1)**2\n"
+  }
+ }
+}

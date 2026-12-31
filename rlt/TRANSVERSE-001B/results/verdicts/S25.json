@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS paired 1",
+  "STDOUT_BYTES paired",
+  "STDERR_NONEMPTY paired"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "paired": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 89,
+   "stdout_sha256": "d7da6b240dd17e82c91ec199ca2ed4bdf4862272c957c0b0515528b20dcb6336",
+   "stderr_bytes": 435,
+   "seconds": 0.42,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/layouts.py\", line 119, in <module>\n    for i in range(6):closeup(i,not check)\n                      ^^^^^^^^^^^^^^^^^^^^\n  File \"code/layouts.py\", line 66, in closeup\n    assert np.max(np.abs(z-formula(q)))<2e-13\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS compatibility 1",
+  "STDOUT_BYTES compatibility",
+  "STDERR_NONEMPTY compatibility"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "compatibility": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_bytes": 368,
+   "seconds": 0.37,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/compatibility.py\", line 22, in <module>\n    zero(P.cross(Q).dot(flux(P,Q,w))-2*w)\n  File \"code/compatibility.py\", line 8, in zero\n    else:assert simplify(z)==0\n                ^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

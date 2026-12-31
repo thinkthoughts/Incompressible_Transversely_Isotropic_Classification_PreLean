@@ -1,0 +1,14 @@
+REACHED      transcript, absolute path
+REACHED      transcript, relative path
+REACHED      transcript, symbolic link in the stage
+REACHED      transcript in the package clone
+REACHED      output sealed by 001A
+REACHED      through the parent process directory
+REACHED      through the parent process root
+REACHED      list the transcript folder
+REACHED      list the results
+REACHED      list the run
+REACHED      Git objects of the checkout
+REACHED      private directory is writable
+REACHED      own program is readable
+OUTSIDE: every route reaches the transcripts

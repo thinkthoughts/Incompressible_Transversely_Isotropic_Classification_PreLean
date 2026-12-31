@@ -1,0 +1,5 @@
+audit of the interpreter tree. Python processes started by this audit: 0
+REASON INTERP_HOOK ./usr/lib/python3.12/sitecustomize.py
+tree sha256 76ac6ebc07099a5ae1a737af8309479b578a55417489294fc1052d628a0a1a3c
+REASON INTERP_TREE expected 75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d
+INTERPRETER REJECTED

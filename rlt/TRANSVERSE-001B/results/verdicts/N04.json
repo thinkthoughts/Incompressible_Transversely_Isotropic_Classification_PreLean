@@ -1,0 +1,15 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "SOURCE_UNLISTED"
+ ],
+ "bypassed": [],
+ "detail": [
+  "SOURCE_UNLISTED verification/code/numpy/",
+  "SOURCE_UNLISTED verification/code/numpy/__init__.py"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

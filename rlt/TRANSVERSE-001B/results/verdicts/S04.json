@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS sheet 1",
+  "STDOUT_BYTES sheet",
+  "STDERR_NONEMPTY sheet"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "sheet": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_bytes": 404,
+   "seconds": 0.03,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/sheet.py\", line 157, in <module>\n    if __name__=='__main__':run()\n                            ^^^^^\n  File \"code/sheet.py\", line 127, in run\n    assert all(not r for r in check[:l+1])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

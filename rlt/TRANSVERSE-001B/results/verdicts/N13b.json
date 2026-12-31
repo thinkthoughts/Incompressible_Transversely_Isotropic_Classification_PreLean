@@ -1,0 +1,27 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "ENV_EXTRA",
+  "ENV_FILE",
+  "ENV_MISSING"
+ ],
+ "bypassed": [],
+ "detail": [
+  "ENV_EXTRA lib/python3.12/site-packages/cycler-0.12.0.dist-info/LICENSE",
+  "ENV_EXTRA lib/python3.12/site-packages/cycler-0.12.0.dist-info/METADATA",
+  "ENV_EXTRA lib/python3.12/site-packages/cycler-0.12.0.dist-info/RECORD",
+  "ENV_EXTRA lib/python3.12/site-packages/cycler-0.12.0.dist-info/WHEEL",
+  "ENV_EXTRA lib/python3.12/site-packages/cycler-0.12.0.dist-info/top_level.txt",
+  "ENV_FILE lib/python3.12/site-packages/cycler/__init__.py",
+  "ENV_MISSING lib/python3.12/site-packages/cycler-0.12.1.dist-info/LICENSE",
+  "ENV_MISSING lib/python3.12/site-packages/cycler-0.12.1.dist-info/METADATA",
+  "ENV_MISSING lib/python3.12/site-packages/cycler-0.12.1.dist-info/RECORD",
+  "ENV_MISSING lib/python3.12/site-packages/cycler-0.12.1.dist-info/WHEEL",
+  "ENV_MISSING lib/python3.12/site-packages/cycler-0.12.1.dist-info/top_level.txt",
+  "ENV_MISSING lib/python3.12/site-packages/cycler/py.typed"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

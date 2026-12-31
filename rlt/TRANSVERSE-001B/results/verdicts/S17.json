@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS exceptional 1",
+  "STDOUT_BYTES exceptional",
+  "STDERR_NONEMPTY exceptional"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "exceptional": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_bytes": 440,
+   "seconds": 0.37,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/exceptional.py\", line 8, in <module>\n    check(f*f+g*g-v*v+s*s)\n  File \"code/exceptional.py\", line 4, in check\n    assert S.simplify(S.cancel(expr))==0,expr\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: s**2 - v**2 + (-k*s + v)**2/(k**2 + 1) + (k*v + s)**2/(k**2 + 1)\n"
+  }
+ }
+}

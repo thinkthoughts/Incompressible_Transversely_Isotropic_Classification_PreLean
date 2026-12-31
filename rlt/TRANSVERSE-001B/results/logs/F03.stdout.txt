@@ -1,0 +1,8 @@
+ok   isolated lane ignores PYTHONHASHSEED=0 (three different hashes)
+ok   isolated lane is random without a seed
+ok   seed lane, seed 0: three equal hashes
+ok   seed lane, seed 1: three equal hashes
+ok   seeds 0 and 1 differ
+ok   isolated lane reports isolated=1
+ok   seed lane keeps safe path, no user site, optimization 0
+ok   seed lane refuses any other PYTHON variable

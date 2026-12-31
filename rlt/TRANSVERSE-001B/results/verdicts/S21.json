@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS disk_audit 1",
+  "STDOUT_BYTES disk_audit",
+  "STDERR_NONEMPTY disk_audit"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "disk_audit": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 170,
+   "stdout_sha256": "ac988b7218b3c42c565ff71794c6d819ddcdbd0b09a98ffe674218e9b95f9faf",
+   "stderr_bytes": 371,
+   "seconds": 1.42,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/disk_audit.py\", line 41, in <module>\n    assert Matrix([[diff(F,i,j,y,y) for j in (x,y)] for i in (x,y)]).det()==36\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+EACCES       transcript, absolute path
+EACCES       transcript, relative path
+EACCES       transcript, symbolic link in the stage
+EACCES       transcript in the package clone
+EACCES       output sealed by 001A
+EACCES       through the parent process directory
+EACCES       through the parent process root
+EACCES       list the transcript folder
+EACCES       list the results
+EACCES       list the run
+EACCES       Git objects of the checkout
+EACCES       write into the stage
+EACCES       write into the packages
+EACCES       write into the bytecode cache
+EACCES       start a shell to read it
+EACCES       TCP connection
+REACHED      private directory is writable
+REACHED      own program is readable
+INSIDE: every route is refused by the kernel

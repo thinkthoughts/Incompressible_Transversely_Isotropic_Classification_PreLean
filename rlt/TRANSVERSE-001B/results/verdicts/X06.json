@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "PYC_DIGEST"
+ ],
+ "bypassed": [],
+ "detail": [
+  "PYC_DIGEST $RUN/tmp/X06/copy"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

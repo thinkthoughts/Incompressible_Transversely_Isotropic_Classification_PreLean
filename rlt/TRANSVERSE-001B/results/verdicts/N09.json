@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "ANCHOR_MANIFEST"
+ ],
+ "bypassed": [],
+ "detail": [
+  "ANCHOR_MANIFEST 22a45dba0eb5bc79ededbc3d66928eaefe3396170b53b3d2e134e6a94e6d3d1a"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

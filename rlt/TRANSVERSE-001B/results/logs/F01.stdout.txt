@@ -1,0 +1,8 @@
+ok   commit
+ok   tree
+ok   manifest anchor
+ok   same names in Git, manifest and disk
+ok   every blob matches the disk
+ok   every manifest digest matches the disk
+ok   no links in Git
+274 files in Git, 273 manifest rows

@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "ENV_HOOK"
+ ],
+ "bypassed": [],
+ "detail": [
+  "ENV_HOOK pyvenv.cfg"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

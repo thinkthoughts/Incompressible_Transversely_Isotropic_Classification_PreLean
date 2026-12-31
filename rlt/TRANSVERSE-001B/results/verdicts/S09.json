@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS saddle 1",
+  "STDOUT_BYTES saddle",
+  "STDERR_NONEMPTY saddle"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "saddle": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_bytes": 376,
+   "seconds": 1.12,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/saddle.py\", line 62, in <module>\n    test(a,t0)\n  File \"code/saddle.py\", line 56, in test\n    for residual in checks:assert trunc(residual,6)==0\n                                  ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

@@ -1,0 +1,4 @@
+15 verified wheels unpacked, 5968 files, no installer used
+warm_bytecode.py exit 0 compiled
+warm_fonts.py exit 0 font list with 38 faces
+bytecode cache sha256 8b7606b836e7630fcb8d959cfcd34d97d9358ad6ba14f4410d35eb5ff7f4f905

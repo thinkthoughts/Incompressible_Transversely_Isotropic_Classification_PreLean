@@ -1,0 +1,5 @@
+audit of the interpreter tree. Python processes started by this audit: 0
+REASON INTERP_FORMAT $T/copy/usr/bin/python3.12 is not a regular ELF file
+tree sha256 8b2f85455193df227d0918836e79aaed14c95c91420f0cb28791b6f1b3fdcc5e
+REASON INTERP_TREE expected 75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d
+INTERPRETER REJECTED

@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS geometry 1",
+  "STDOUT_BYTES geometry",
+  "STDERR_NONEMPTY geometry"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "geometry": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 58,
+   "stdout_sha256": "690f4cdc0b5ab6621471f9e8e4d2fa20b1b85f65df0f8e74b24dffd025fc0ad7",
+   "stderr_bytes": 428,
+   "seconds": 0.37,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/geometry.py\", line 38, in <module>\n    check((1/rho)/d(sp.log(rho)/2,rho)-3)\n  File \"code/geometry.py\", line 6, in check\n    if sp.simplify(sp.trigsimp(v))!=0:raise ArithmeticError(v)\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^\nArithmeticError: -1\n"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+F0 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F1 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F2 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F3 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F4 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.
+F5 : paired section, 14 grid lines and 5 fibers, inverse views and both tangents passed.

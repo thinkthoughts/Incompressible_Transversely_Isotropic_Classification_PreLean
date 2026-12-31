@@ -1,0 +1,10 @@
+PROBLEM OUTPUT_BYTES euler
+POSITIVE     12 of 12 as registered
+REJECTION    43 of 43 as registered
+LIVENESS     21 of 21 as registered
+ISOLATION    12 of 12 as registered
+REFUSAL      5 of 5 as registered
+SENSITIVITY  25 of 25 as registered
+LIMIT        3 of 3 as registered
+records: 24 of 25 byte-equal to the anchored transcripts
+EVIDENCE NOT OK: 1 problems

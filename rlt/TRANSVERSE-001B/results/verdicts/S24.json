@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS continuation 1",
+  "STDOUT_BYTES continuation",
+  "STDERR_NONEMPTY continuation"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "continuation": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 241,
+   "stdout_sha256": "5d706343ec0c734ca615e9c32a9ff50f711001239a6fa0854242f666ed8b2107",
+   "stderr_bytes": 409,
+   "seconds": 0.82,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/continuation.py\", line 64, in <module>\n    zero(mat.det().subs(h,0)+n**2/d**2)\n  File \"code/continuation.py\", line 8, in zero\n    assert z==0,S.factor(z)\n           ^^^^\nAssertionError: 2*(A*r - R*r**2 - R + 2*r**2*x + r*y)**2/(d**2*(r**2 + 1)**2)\n"
+  }
+ }
+}

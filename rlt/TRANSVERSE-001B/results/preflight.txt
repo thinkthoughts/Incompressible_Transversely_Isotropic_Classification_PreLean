@@ -1,0 +1,42 @@
+start 2026-12-31T04:12:46Z
+verified interpreter libpython3.12-minimal_3.12.3-1ubuntu0.19_amd64.deb
+verified interpreter libpython3.12-stdlib_3.12.3-1ubuntu0.19_amd64.deb
+verified interpreter python3.12-minimal_3.12.3-1ubuntu0.19_amd64.deb
+verified wheel contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+verified wheel cycler-0.12.1-py3-none-any.whl
+verified wheel fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+verified wheel kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+verified wheel matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+verified wheel mpmath-1.3.0-py3-none-any.whl
+verified wheel numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+verified wheel packaging-26.4-py3-none-any.whl
+verified wheel pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+verified wheel pymupdf-1.26.6-cp310-abi3-manylinux_2_28_x86_64.whl
+verified wheel pyparsing-3.3.4-py3-none-any.whl
+verified wheel python_dateutil-4.0.0-py3-none-any.whl
+verified wheel scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+verified wheel sympy-1.14.0-py3-none-any.whl
+verified wheel tzdata-2026.6-py2.py3-none-any.whl
+verified control cycler-0.12.0-py3-none-any.whl
+all 19 downloads match lock.tsv
+removed packaged hook usr/lib/python3.12/sitecustomize.py
+audit of the interpreter tree. Python processes started by this audit: 0
+tree sha256 75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d
+INTERPRETER CLEAN: no startup hook, tree as frozen
+host loader preload: /usr/local/lib/stops-python-without-memory.so 
+0891d2d73be25429b05f3c33627dd64d898c542d60d8d91f83f5ba7329e27336  /usr/local/lib/stops-python-without-memory.so
+LD_ variables in the caller: 0 (dropped)
+097407f53c91508039447fce0de01efeb60360abaa6508a47ec9023ff1d63514  /lib/x86_64-linux-gnu/libc.so.6
+6bdc76c89ac6c39e0592f6597bc47413449ebedf9b66d05398b1e0855ab6f0ee  /lib/x86_64-linux-gnu/libexpat.so.1
+9f251faba7797b5ff70da47a84169d1d1d3f31516660f55cf301bb5647222416  /lib/x86_64-linux-gnu/libm.so.6
+bc3a160bc03c5b3d03f8eefada00cc99cb9dee5b0c1057565551b667e087df64  /lib64/ld-linux-x86-64.so.2
+637db9444a0be5e2c3916b839855fc13e075178734dd3f549d37244203aebd14  /usr/local/lib/libz.so.1
+0891d2d73be25429b05f3c33627dd64d898c542d60d8d91f83f5ba7329e27336  /usr/local/lib/stops-python-without-memory.so
+Linux 6.18.44-fc-v5796 x86_64
+model name	: Intel(R) Xeon(R) Processor @ 2.30GHz
+MemTotal:        8216156 kB
+2
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+git version 2.43.0
+GNU Make 4.3
+first start of the audited interpreter 2026-12-31T04:12:47Z

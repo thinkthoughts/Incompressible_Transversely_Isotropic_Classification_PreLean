@@ -1,0 +1,21 @@
+{
+ "verdict": "ACCEPTED_WITH_BYPASS",
+ "reasons": [],
+ "bypassed": [
+  "environment"
+ ],
+ "detail": [],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "euler": {
+   "exit_code": 0,
+   "timed_out": false,
+   "stdout_bytes": 410,
+   "stdout_sha256": "2a4a1d744c2119822eb226f3bbb6ecdd89556ea309cf8c973e55686f221ea148",
+   "stderr_bytes": 0,
+   "seconds": 2.37
+  }
+ }
+}

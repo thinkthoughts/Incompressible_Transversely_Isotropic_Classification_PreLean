@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS links 1",
+  "STDOUT_BYTES links",
+  "STDERR_NONEMPTY links"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "links": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 354,
+   "stdout_sha256": "648f1b03af4d8e52ea06033510b528cf65f17114ba9dc32751739db7f287c7a5",
+   "stderr_bytes": 354,
+   "seconds": 0.47,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/links.py\", line 65, in <module>\n    equal(N.jacobian(P).trace(),1)\n  File \"code/links.py\", line 10, in equal\n    assert s.simplify(a-b)==0, a-b\n           ^^^^^^^^^^^^^^^^^^\nAssertionError: -1\n"
+  }
+ }
+}

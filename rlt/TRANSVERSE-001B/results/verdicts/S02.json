@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS atlas_checks 1",
+  "STDOUT_BYTES atlas_checks",
+  "STDERR_NONEMPTY atlas_checks"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "atlas_checks": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 57,
+   "stdout_sha256": "db745074fdf08b159e7962f95535ea21a54576b72004f480b0efbc23cebb23ae",
+   "stderr_bytes": 371,
+   "seconds": 0.32,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/atlas_checks.py\", line 36, in <module>\n    zero(Q.det()-J.det()**2*c*(c*c-u*u+v*v))\n  File \"code/atlas_checks.py\", line 8, in zero\n    raise ValueError(sy.factor(term))\nValueError: -2*c*v**2*(l0*l3 - l1*l2)**2\n"
+  }
+ }
+}

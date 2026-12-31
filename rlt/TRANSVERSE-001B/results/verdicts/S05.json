@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS branches 1",
+  "STDOUT_BYTES branches",
+  "STDERR_NONEMPTY branches"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "branches": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 40,
+   "stdout_sha256": "b15c87b0073f5068f21bc142d2f82ec02c5a408e55330602de0070646c18d045",
+   "stderr_bytes": 475,
+   "seconds": 0.37,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/branches.py\", line 24, in <module>\n    eq(K(DP)-g*m);eq(K(EP)-g*n+EP)\n                  ^^^^^^^^^^^^^^^^\n  File \"code/branches.py\", line 5, in eq\n    if cancel(x)!=0: raise ArithmeticError(factor(x))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nArithmeticError: -2*(2*d*t + m*t**2 - m - 2*n*t)/(t**2 + 1)\n"
+  }
+ }
+}

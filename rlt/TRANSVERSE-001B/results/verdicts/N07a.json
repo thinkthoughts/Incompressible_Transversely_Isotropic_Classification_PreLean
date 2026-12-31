@@ -1,0 +1,15 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "SOURCE_UNLISTED"
+ ],
+ "bypassed": [],
+ "detail": [
+  "SOURCE_UNLISTED verification/code/__pycache__/",
+  "SOURCE_UNLISTED verification/code/__pycache__/placement.cpython-312.pyc"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS comparisons 1",
+  "STDOUT_BYTES comparisons",
+  "STDERR_NONEMPTY comparisons"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "comparisons": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 379,
+   "stdout_sha256": "b99f88e3c41159598f593f6e5ab36a977b469dd70364774c8e800cc6b7c9b55c",
+   "stderr_bytes": 318,
+   "seconds": 0.52,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/comparisons.py\", line 92, in <module>\n    zero(div(N)-1)\n  File \"code/comparisons.py\", line 10, in zero\n    raise ArithmeticError(value)\nArithmeticError: -1\n"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS three 1",
+  "STDOUT_BYTES three",
+  "STDERR_NONEMPTY three"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "three": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 103,
+   "stdout_sha256": "de15354270009e3535dac23c688480c5a6bee9d7e6a70b4bd1e901f0728589d3",
+   "stderr_bytes": 861,
+   "seconds": 0.62,
+   "stderr_tail": "three.py\", line 33, in <module>\n    zero(F-((a*a+b*b)*er+2*a*b*et+a*d*ez)/r)\n  File \"code/three.py\", line 9, in zero\n    assert S.simplify(S.trigsimp(f))==0,f\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (a*x/sqrt(x**2 + y**2) - b*y/sqrt(x**2 + y**2))*(-2*a*x**2/(x**2 + y**2)**(3/2) + 2*a/sqrt(x**2 + y**2) + 2*b*x*y/(x**2 + y**2)**(3/2)) + (a*x/sqrt(x**2 + y**2) - b*y/sqrt(x**2 + y**2))*(-a*y**2/(x**2 + y**2)**(3/2) + a/sqrt(x**2 + y**2) - b*x*y/(x**2 + y**2)**(3/2)) + (a*y/sqrt(x**2 + y**2) + b*x/sqrt(x**2 + y**2))*(-a*x*y/(x**2 + y**2)**(3/2) + b*y**2/(x**2 + y**2)**(3/2) - b/sqrt(x**2 + y**2)) - (-2*a*b*y/sqrt(x**2 + y**2) + x*(a**2 + b**2)/sqrt(x**2 + y**2))/sqrt(x**2 + y**2)\n"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "ENV_WHEEL"
+ ],
+ "bypassed": [],
+ "detail": [
+  "ENV_WHEEL cycler-0.12.1-py3-none-any.whl"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS euler 1",
+  "STDOUT_BYTES euler",
+  "STDERR_NONEMPTY euler"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "euler": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 233,
+   "stdout_sha256": "a5b30cf900b2556113195f4aa9cdbccaf7f9c7c7a3b74c2c87e9247f43727bed",
+   "stderr_bytes": 435,
+   "seconds": 0.42,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/euler.py\", line 54, in <module>\n    zero(om.dot(om)-W**2-(t-2*e)*D);zero(om.dot(L)-e*W-D)\n                                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"code/euler.py\", line 8, in zero\n    assert val==0, S.factor(val)\n           ^^^^^^\nAssertionError: -k**2*(-eta + 2*m)\n"
+  }
+ }
+}

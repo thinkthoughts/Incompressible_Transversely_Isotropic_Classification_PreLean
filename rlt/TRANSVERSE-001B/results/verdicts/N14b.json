@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "INTERP_TREE"
+ ],
+ "bypassed": [],
+ "detail": [
+  "INTERP_TREE $RUN/tmp/N14b/copy"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

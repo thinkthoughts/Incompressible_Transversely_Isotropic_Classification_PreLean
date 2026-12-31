@@ -1,0 +1,28 @@
+{
+ "verdict": "ACCEPTED_WITH_BYPASS",
+ "reasons": [],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [],
+ "programs_started": 2,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "euler": {
+   "exit_code": 0,
+   "timed_out": false,
+   "stdout_bytes": 410,
+   "stdout_sha256": "2a4a1d744c2119822eb226f3bbb6ecdd89556ea309cf8c973e55686f221ea148",
+   "stderr_bytes": 0,
+   "seconds": 1.27,
+   "provenance": {
+    "files": 539,
+    "modules": 611,
+    "dynamic_code": 3,
+    "opens": 534,
+    "outside_attempts": []
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+Flat bend data: five at the constant jet, one on each disk (translation in y).
+Section pullback: all eight columns through order ten and characteristic recurrence agree.
+Exclusion tensor: trace zero, injection minor -36 even at the acoustic angle.
+Rim derivative: normalized flux Jacobian -Id, third harmonic, inclination Hessian determinant -25/4.
+Transport, divergence and curl rates cancel identically.

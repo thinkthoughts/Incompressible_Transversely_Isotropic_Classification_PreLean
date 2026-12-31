@@ -1,0 +1,2 @@
+Plane, cylinder, spiral and cone equations and profile determinant passed
+Axial and focus sequences agree, first polar exponent and normalization passed

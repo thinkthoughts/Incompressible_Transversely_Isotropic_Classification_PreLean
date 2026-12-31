@@ -1,0 +1,10 @@
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "ASSERT_DISABLED"
+ ],
+ "bypassed": [],
+ "detail": [],
+ "programs_started": 0,
+ "records": {}
+}

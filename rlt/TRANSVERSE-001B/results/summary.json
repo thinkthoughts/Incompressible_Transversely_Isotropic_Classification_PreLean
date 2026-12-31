@@ -1,0 +1,75 @@
+{
+ "registration": "RLT-TRANSVERSE-001B",
+ "amendment": "RLT-TRANSVERSE-001B-AMENDMENT-1",
+ "pin": "6e3f80b2442050d3077cdab017c21ac150a6e907",
+ "problems": 0,
+ "records_byte_equal": 25,
+ "classes": {
+  "POSITIVE": {
+   "registered": 13,
+   "as_registered": 13
+  },
+  "REJECTION": {
+   "registered": 46,
+   "as_registered": 46
+  },
+  "LIVENESS": {
+   "registered": 21,
+   "as_registered": 21
+  },
+  "ISOLATION": {
+   "registered": 12,
+   "as_registered": 12
+  },
+  "REFUSAL": {
+   "registered": 5,
+   "as_registered": 5
+  },
+  "SENSITIVITY": {
+   "registered": 25,
+   "as_registered": 25
+  },
+  "LIMIT": {
+   "registered": 3,
+   "as_registered": 3
+  }
+ },
+ "obligations": {
+  "T-B02": {
+   "registered": 3,
+   "as_registered": 3
+  },
+  "T-B03": {
+   "registered": 1,
+   "as_registered": 1
+  },
+  "T-B04": {
+   "registered": 4,
+   "as_registered": 4
+  },
+  "T-B05": {
+   "registered": 1,
+   "as_registered": 1
+  },
+  "T-B06": {
+   "registered": 6,
+   "as_registered": 6
+  },
+  "T-B07": {
+   "registered": 72,
+   "as_registered": 72
+  },
+  "T-B08": {
+   "registered": 25,
+   "as_registered": 25
+  },
+  "T-B09": {
+   "registered": 3,
+   "as_registered": 3
+  },
+  "T-B10": {
+   "registered": 10,
+   "as_registered": 10
+  }
+ }
+}

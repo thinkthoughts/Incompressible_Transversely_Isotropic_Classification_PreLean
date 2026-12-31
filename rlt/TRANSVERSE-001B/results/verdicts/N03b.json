@@ -1,0 +1,36 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "PROV_MISSING_MODULE",
+  "PROV_MODULE_ORIGIN"
+ ],
+ "bypassed": [
+  "imports",
+  "source",
+  "stage"
+ ],
+ "detail": [
+  "PROV_MODULE_ORIGIN euler $RUN/tmp/tmp4v5oat16/stage/code/sympy.py",
+  "PROV_MISSING_MODULE euler sympy"
+ ],
+ "programs_started": 2,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "euler": {
+   "exit_code": 0,
+   "timed_out": false,
+   "stdout_bytes": 410,
+   "stdout_sha256": "2a4a1d744c2119822eb226f3bbb6ecdd89556ea309cf8c973e55686f221ea148",
+   "stderr_bytes": 0,
+   "seconds": 0.02,
+   "provenance": {
+    "files": 1,
+    "modules": 48,
+    "dynamic_code": 0,
+    "opens": 2,
+    "outside_attempts": []
+   }
+  }
+ }
+}

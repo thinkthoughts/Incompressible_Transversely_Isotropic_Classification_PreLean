@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "$T/copy/verification/verify.py", line 14, in <module>
+    raise ValueError('Unexpected standard error for '+name+': '+result.stderr.decode('utf-8','replace'))
+ValueError: Unexpected standard error for identities: one line
+
+make: *** [Makefile:18: replay] Error 1

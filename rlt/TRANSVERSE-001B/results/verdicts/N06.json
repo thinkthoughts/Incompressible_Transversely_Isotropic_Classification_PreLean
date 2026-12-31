@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "SOURCE_DIGEST"
+ ],
+ "bypassed": [],
+ "detail": [
+  "SOURCE_DIGEST verification/code/placement.py"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

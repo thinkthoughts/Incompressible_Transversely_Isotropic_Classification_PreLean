@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS review_links 1",
+  "STDOUT_BYTES review_links",
+  "STDERR_NONEMPTY review_links"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "review_links": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 458,
+   "stdout_sha256": "7378ab484b12c9567b4f809bbe33a90baf4f448d41aa191fad0e06fe09b37c6d",
+   "stderr_bytes": 499,
+   "seconds": 0.97,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/review_links.py\", line 62, in <module>\n    zero(J.det() - 1/Q**3)\n  File \"code/review_links.py\", line 8, in zero\n    raise ArithmeticError(expr)\nArithmeticError: -1/(q0**6 + 3*q0**4*q1**2 + 3*q0**4*q2**2 + 3*q0**2*q1**4 + 6*q0**2*q1**2*q2**2 + 3*q0**2*q2**4 + q1**6 + 3*q1**4*q2**2 + 3*q1**2*q2**4 + q2**6) - 1/(q0**2 + q1**2 + q2**2)**3\n"
+  }
+ }
+}

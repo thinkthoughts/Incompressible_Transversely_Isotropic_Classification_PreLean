@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS cartesian 1",
+  "STDOUT_BYTES cartesian",
+  "STDERR_NONEMPTY cartesian"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "cartesian": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 1018,
+   "stdout_sha256": "30d2079aba719227c748f08251b40e88ab8d5d15fad8316f669a57500b2ff26d",
+   "stderr_bytes": 279,
+   "seconds": 0.22,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/cartesian.py\", line 132, in <module>\n    assert a[1,0,1,0]==(0,0,7*b)\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "$T/copy/verification/verify.py", line 16, in <module>
+    raise ValueError('Expected results differ for '+name)
+ValueError: Expected results differ for identities
+make: *** [Makefile:18: replay] Error 1

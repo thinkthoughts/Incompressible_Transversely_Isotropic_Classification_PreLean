@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS one 1",
+  "STDOUT_BYTES one",
+  "STDERR_NONEMPTY one"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "one": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 208,
+   "stdout_sha256": "b3dffbc0b803a8fd58d71b16d957e2582d5c50670ca9499f181d7aae3b607c0c",
+   "stderr_bytes": 298,
+   "seconds": 0.57,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/one.py\", line 46, in <module>\n    assert not expand(P.subs(G,0)-(C+3*z)*P1)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

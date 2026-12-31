@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "ENV_WHEEL"
+ ],
+ "bypassed": [],
+ "detail": [
+  "ENV_WHEEL mpmath-1.3.0-py3-none-any.whl"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

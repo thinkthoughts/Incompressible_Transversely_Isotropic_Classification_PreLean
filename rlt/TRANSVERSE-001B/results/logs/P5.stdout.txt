@@ -1,0 +1,1 @@
+25 outputs in order: True | other text: (b'', b'Reproduced twenty-four groups of algebraic checks and the six paired-view checks.\n')

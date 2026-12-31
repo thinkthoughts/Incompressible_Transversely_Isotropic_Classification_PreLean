@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS twist 1",
+  "STDOUT_BYTES twist",
+  "STDERR_NONEMPTY twist"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "twist": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 314,
+   "stdout_sha256": "074dc2a91cf6382bc953f3f37fface42e75ea8f990681dffdcb528b40f4b370d",
+   "stderr_bytes": 276,
+   "seconds": 0.77,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/twist.py\", line 81, in <module>\n    assert T.det()==Rational(3,2)\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

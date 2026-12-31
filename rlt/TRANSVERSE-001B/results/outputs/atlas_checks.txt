@@ -1,0 +1,7 @@
+Six signed volume factors
+Tangent and polar pushforwards
+Disk symbol with arbitrary tangent chart
+Both signs in the plane and meridian systems
+Cartesian polar force and potential
+Two tangential components and the carried length derivative
+Spherical pressure quadrature in Cartesian axes

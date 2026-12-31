@@ -1,0 +1,5 @@
+Rotated products, acoustic exceptions and pure-dilation quadratic turn passed.
+All three cylindrical force rows and the fiber integral passed for symbolic j.
+Both spherical undivided compatibility projections passed.
+Acoustic projection and fixed-cone action derivatives through the exceptional orders passed.
+Fifth-order obstruction in the original spherical products passed for symbolic initial cotangent.

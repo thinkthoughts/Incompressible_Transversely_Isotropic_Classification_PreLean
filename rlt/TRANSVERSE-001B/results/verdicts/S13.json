@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS round_audit 1",
+  "STDOUT_BYTES round_audit",
+  "STDERR_NONEMPTY round_audit"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "round_audit": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 85,
+   "stdout_sha256": "a15b561504bbb26720570146897a1860e07355f7765369f5b65511e87e6c5f20",
+   "stderr_bytes": 446,
+   "seconds": 1.02,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/round_audit.py\", line 57, in <module>\n    zero([A[2]+D[0]-12*(3*a+2*r)*(t+c)])\n  File \"code/round_audit.py\", line 13, in zero\n    assert all(expand(x)==0 for x in A),A\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: [-36*a*c + 36*a*t - 24*c*r + 24*r*t - (36*a + 24*r)*(c + t)]\n"
+  }
+ }
+}

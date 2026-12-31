@@ -1,0 +1,16 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "ENV_EXTRA",
+  "ENV_HOOK"
+ ],
+ "bypassed": [],
+ "detail": [
+  "ENV_HOOK lib/python3.12/site-packages/sitecustomize.py",
+  "ENV_EXTRA lib/python3.12/site-packages/sitecustomize.py"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

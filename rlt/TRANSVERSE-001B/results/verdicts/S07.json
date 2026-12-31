@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS rows 1",
+  "STDOUT_BYTES rows",
+  "STDERR_NONEMPTY rows"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "rows": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_bytes": 389,
+   "seconds": 0.37,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/rows.py\", line 14, in <module>\n    zero(u.jacobian((x,y))*u+grad(p))\n  File \"code/rows.py\", line 5, in zero\n    assert S.simplify(S.trigsimp(x))==0,x\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: -2*A**2*sin(x)*cos(y)\n"
+  }
+ }
+}

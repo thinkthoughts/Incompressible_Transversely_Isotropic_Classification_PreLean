@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS shear 1",
+  "STDOUT_BYTES shear",
+  "STDERR_NONEMPTY shear"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "shear": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 86,
+   "stdout_sha256": "bca01e94da2205547aedfb0c155f1f62a0582f33eaa5598728098392f4e991ec",
+   "stderr_bytes": 322,
+   "seconds": 0.77,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/shear.py\", line 53, in <module>\n    assert expand(R[0][2]+R[1][0]-12*(3*a+2*r)*(t+c))==0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}

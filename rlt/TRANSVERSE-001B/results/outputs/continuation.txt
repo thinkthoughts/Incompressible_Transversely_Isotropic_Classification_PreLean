@@ -1,0 +1,7 @@
+K. Pressure closure, frame compatibility, and the differentiated transverse reading.
+47. Cancellation in the oblique pressure trace, translation twist, and normal-arc quadratic.
+47. Cylinder products, unit-length branch, and g0 prime = 1/2.
+48. Both characteristic rows in all four orientations and determinant at the edge.
+K. Moving graph derivative, signed flux, and all three weighted coefficients.
+146. Flux reduction, m(0,u)=1+4u^2 and A(0,u)=4u+16u^3 through degree three.
+146-148. Primitive cancellation, integral kernel, radial Laplacian, and moment samples.

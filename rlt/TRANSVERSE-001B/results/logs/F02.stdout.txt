@@ -1,0 +1,3 @@
+audit of the interpreter tree. Python processes started by this audit: 0
+tree sha256 75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d
+INTERPRETER CLEAN: no startup hook, tree as frozen

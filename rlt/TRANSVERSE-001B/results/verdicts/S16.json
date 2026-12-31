@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS orbits 1",
+  "STDOUT_BYTES orbits",
+  "STDERR_NONEMPTY orbits"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "orbits": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 74,
+   "stdout_sha256": "5bdd55d7808edb069e2eef0284cdd6cb6205576da33e585d0e9c52fa194cf32c",
+   "stderr_bytes": 459,
+   "seconds": 0.37,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/orbits.py\", line 48, in <module>\n    check(Q*R**2-R-(u*G)**2)\n  File \"code/orbits.py\", line 9, in check\n    for a in items: assert s.cancel(a)==0,a\n                           ^^^^^^^^^^^^^^\nAssertionError: -G**2*u**2 + (sqrt(-4*G**2*Q*u**2 + 1) + 1)**2/(4*Q) - (sqrt(-4*G**2*Q*u**2 + 1) + 1)/(2*Q)\n"
+  }
+ }
+}

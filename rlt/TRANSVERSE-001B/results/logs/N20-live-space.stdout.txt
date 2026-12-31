@@ -1,0 +1,1 @@
+raw text equal: False | equal after upstream's strip(): True

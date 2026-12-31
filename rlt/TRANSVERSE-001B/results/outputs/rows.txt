@@ -1,0 +1,3 @@
+Horizontal cancellation, remaining vertical force and traction derivative.
+Area ratio, logarithmic derivative, row Jacobian, trace and nilpotence.
+Plane equations, coordinate determinant, rotation and tangency coefficients, endpoint generator counts.

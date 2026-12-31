@@ -1,0 +1,14 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "SOURCE_LINK"
+ ],
+ "bypassed": [],
+ "detail": [
+  "SOURCE_LINK verification/code/euler.py"
+ ],
+ "programs_started": 0,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {}
+}

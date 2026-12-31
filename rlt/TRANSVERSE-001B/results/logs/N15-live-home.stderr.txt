@@ -1,0 +1,29 @@
+Python path configuration:
+  PYTHONHOME = '/nonexistent'
+  PYTHONPATH = (not set)
+  program name = '$RUN/interp/usr/bin/python3.12'
+  isolated = 0
+  environment = 1
+  user site = 1
+  safe_path = 0
+  import site = 1
+  is in build tree = 0
+  stdlib dir = '/nonexistent/lib/python3.12'
+  sys._base_executable = '$RUN/interp/usr/bin/python3.12'
+  sys.base_prefix = '/nonexistent'
+  sys.base_exec_prefix = '/nonexistent'
+  sys.platlibdir = 'lib'
+  sys.executable = '$RUN/interp/usr/bin/python3.12'
+  sys.prefix = '/nonexistent'
+  sys.exec_prefix = '/nonexistent'
+  sys.path = [
+    '/nonexistent/lib/python312.zip',
+    '/nonexistent/lib/python3.12',
+    '/nonexistent/lib/python3.12/lib-dynload',
+  ]
+Fatal Python error: init_fs_encoding: failed to get the Python codec of the filesystem encoding
+Python runtime state: core initialized
+ModuleNotFoundError: No module named 'encodings'
+
+Current thread 0x00007f13d5ede640 (most recent call first):
+  <no Python frame>

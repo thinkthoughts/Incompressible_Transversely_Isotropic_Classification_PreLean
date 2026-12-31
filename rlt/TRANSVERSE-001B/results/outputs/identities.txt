@@ -1,0 +1,8 @@
+1. All four first variations agree with the elastic stress.
+2. Polynomial counts, linear independence, centered tests and the paired square pass.
+3. Cartesian differentiation verifies the two centered curl formulas.
+4. Cartesian divergence and curl of a general radial polar tensor pass.
+5. Exact Cartesian checks of widening under s and Xs, and of turning under arbitrary law coefficients.
+6. Rotating-block determinant, inverse, radial shear, component moments and elimination pass.
+7. Both radial shears vanish for the radial and cylinder-tangent drawings.
+These are identity checks. Smooth existence, density, localization and classification are mathematical arguments.

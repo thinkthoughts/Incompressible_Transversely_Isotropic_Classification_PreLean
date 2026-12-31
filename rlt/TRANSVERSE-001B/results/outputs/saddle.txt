@@ -1,0 +1,5 @@
+a = 1 t0 = 0 slope = -4 : unit, tangent, divergence, acceleration and twist through degree six.
+a = 2 t0 = 2 slope = 7 : unit, tangent, divergence, acceleration and twist through degree six.
+a = -2 t0 = 1 slope = 26 : unit, tangent, divergence, acceleration and twist through degree six.
+a = 3 t0 = 5/2 slope = 8 : unit, tangent, divergence, acceleration and twist through degree six.
+a = -1 t0 = 0 slope = 4 : unit, tangent, divergence, acceleration and twist through degree six.

@@ -1,0 +1,30 @@
+{
+ "verdict": "REJECTED",
+ "reasons": [
+  "EXIT_STATUS",
+  "STDERR_NONEMPTY",
+  "STDOUT_BYTES"
+ ],
+ "bypassed": [
+  "source"
+ ],
+ "detail": [
+  "EXIT_STATUS axis_audit 1",
+  "STDOUT_BYTES axis_audit",
+  "STDERR_NONEMPTY axis_audit"
+ ],
+ "programs_started": 1,
+ "landlock_abi": 7,
+ "hash_seed": "random",
+ "records": {
+  "axis_audit": {
+   "exit_code": 1,
+   "timed_out": false,
+   "stdout_bytes": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_bytes": 522,
+   "seconds": 0.32,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"$PKG/launcher.py\", line 68, in <module>\n    exec(code, main.__dict__)\n  File \"code/axis_audit.py\", line 13, in <module>\n    check(-A.inv()*(-A*C)+C)\n  File \"code/axis_audit.py\", line 9, in check\n    assert not any(s.cancel(x) for x in V),V\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([[-a*(-a*p + b*q)/(a**2 + b**2) - b*(-a*q - b*p)/(a**2 + b**2) + p], [-a*(-a*q - b*p)/(a**2 + b**2) + b*(-a*p + b*q)/(a**2 + b**2) + q]])\n"
+  }
+ }
+}
