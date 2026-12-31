@@ -1,0 +1,14 @@
+ok  44 laws, (count, rank) by degree {1: (7, 7), 2: (19, 15), 3: (18, 18)}: total rank 40
+ok  four linear relations among the squares of Z, H, K and their sums
+ok  the squares of H-K, Z-H, Z-K, Z+H+K are entries of the list
+ok  the other 40 laws span all 44
+ok  the 16 transverse laws are linearly independent
+ok  with N = N1, only the linear laws ['y1', 'y2', 'y4', 'y5'] of the 16 lie in the span of the 44
+ok  tr adj C = ((tr C)^2 - tr C^2)/2
+ok  N1.C^2 N2 is a function of the eight readings for 0 < q < 1
+ok  so are n.C n and n.C^2 n for the normal n
+ok  meridians: div(N N) = grad log(rho/R^2)
+ok  circles of latitude: div(N N) = grad(-log rho)
+ok  radii: div(N N) = grad(2 log R)
+ok  mixed dyad: |curl div| = 2/R^2, so this third test fails everywhere
+all checks passed
