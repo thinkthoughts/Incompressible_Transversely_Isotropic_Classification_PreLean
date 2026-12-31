@@ -1,0 +1,4898 @@
+{
+ "registration": "RLT-TRANSVERSE-001B",
+ "amendment": "RLT-TRANSVERSE-001B-AMENDMENT-1",
+ "frozen": {
+  "pin": "6e3f80b2442050d3077cdab017c21ac150a6e907",
+  "tree": "663ba4b83d6e77646d9b33b038303ada42529cd1",
+  "upstream": "https://github.com/johndtuesday/Incompressible_Transversely_Isotropic_Classification_PreLean",
+  "manifest_sha256": "4dafd36069d41d9ce0602545457f135898306535dfef1127c3312ab56dea701f",
+  "evidence_001a": "2f62bbacc55fd450af2d2991493c2728d883063f0eef961eb369da45e97f5ba2",
+  "interpreter_tree_sha256": "75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d",
+  "wheels": {
+   "contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "875f42444c9cf48d56f724f2637e60d0f73b3b12c9041e1484580a233edf9591",
+   "cycler-0.12.1-py3-none-any.whl": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+   "fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "b5d90b9fac1989a85661c3e4b2a9d482f98b62b7fdc817178f117a26e7329118",
+   "kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "34633ecf50d16187ab8e5528b7a2530f2feb4e23f300db4672538b51cfc5cd38",
+   "matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "3ab4aabc72de4ff77b3ec33a6d78a68227bf1123465887f9905ba79184a1cc04",
+   "mpmath-1.3.0-py3-none-any.whl": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+   "numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28",
+   "packaging-26.4-py3-none-any.whl": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+   "pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+   "pymupdf-1.26.6-cp310-abi3-manylinux_2_28_x86_64.whl": "7777d0b7124c2ebc94849536b6a1fb85d158df3b9d873935e63036559391534c",
+   "pyparsing-3.3.4-py3-none-any.whl": "908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac",
+   "python_dateutil-4.0.0-py3-none-any.whl": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+   "scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "9eeb9b5f5997f75507814ed9d298ab23f62cf79f5a3ef90031b1ee2506abdb5b",
+   "sympy-1.14.0-py3-none-any.whl": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+   "tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+  },
+  "pyvenv_cfg": "home = $INTERP/usr/bin\ninclude-system-site-packages = false\nversion = 3.12.3\n",
+  "programs": {
+   "atlas_checks.py": "f165a5a6d2cd52d9ef2e8161a7b7372024bb2eed81f19daba99704dbcf357597",
+   "axis_audit.py": "5e32e5a4915b7f912401a536f92c4e833911525d41d2c9c9c58f2c710831fd5c",
+   "branches.py": "4bada2da4bf3eae96f25b55dcd993faedde1301c71c16f23186516785fafcaf9",
+   "cartesian.py": "fbe6cb4262670a21c923b9e379a8fc7b06815e12072260344073500adeb6d848",
+   "comparisons.py": "85c03c672569c145f257f821c8728ed1ae4e3231bf1e9c9004355ab9d465103c",
+   "compatibility.py": "690c42ddb06f2683261c76dfa764aae072a3055d178e99c843639d8c0882f818",
+   "cone_checks.py": "b1cbce99ed22a55d4b62fc4bc42be38795e3ce4661f11bac418dea5a10a8aaf2",
+   "continuation.py": "da3639f2dd792a09a92d3775e4ed8bb9c717dbe166720a7b4f8713f6f573e35c",
+   "disk_audit.py": "d6ddfb4eed5ccd8067982b776c9b492720307f5f06011ae2776b185788be8907",
+   "euler.py": "e30278f1ffb23ab209ecca447a7260b2a776e66e04912aca463892ce88b46cbd",
+   "exceptional.py": "3f434e24071216242e47f222b36807b5904767c3cde24c98db308be53ee4f602",
+   "geometry.py": "5cae837c9f9f526dfb3fd8f0014c7ca353ba288e677b4ea24b93d214bbc75551",
+   "identities.py": "5f6090369dae575587d06aaedb45a0b6c92faf62f38a65b551a59de16b7fb454",
+   "layouts.py": "3a0bc6179e0988e5d43ebb91130995d5345612483a83f5e7da51f17671f0b05e",
+   "links.py": "aa784b824d9034a2c092beaf60857c1cae4e8929c0d335432757049a2daafb3a",
+   "one.py": "bbbe95dd61ddb43b9c99cc91f47a725ae289dfa7ec094bb118c7f745a23e6852",
+   "orbits.py": "4b09cfa0113c7f4ba213cfa8bdf1b9d476dab8fd80c4037ec7a2cf2d29222c31",
+   "placement.py": "1794b8d9b97f77f1fece0738b2161c1e2cb6ad324c94670a5574146bdbc77937",
+   "review_links.py": "b0a16bc3ab14d9ae8505b1abd7daea41df7cf3415999ea9d46614862e9c0b11e",
+   "round_audit.py": "787312c974340b7bdf7d345b8082099a8d07a75e30c7b26239a3d523be196218",
+   "rows.py": "9b15c8e5c2bf50b874ef9cac2d81999f9e4ba67e3223c8b85d5c4013e8d735dd",
+   "saddle.py": "adf5d84d6558e47279d0bc93415cbe5020081251eeb4f1db471182f31fcd125b",
+   "shear.py": "8fb98a1d42415ceab2867f7b851a16eb86ef71f007d5b40eadac2eb5f54875cb",
+   "sheet.py": "1d0dd0ed6f1a061fca4cb9be007fac7b7d8f703bd5b71d952803e58fa3b18351",
+   "three.py": "959900396e2c3c0bff74609bf698c6f6c8b4ce29789bfb6b93969591a7a7f6e9",
+   "twist.py": "33ed93a35ace9919d87e5923515e1d9e7da642325b6cea8f2eb318bfb3bf6834"
+  }
+ },
+ "records": [
+  "identities",
+  "atlas_checks",
+  "cartesian",
+  "sheet",
+  "branches",
+  "geometry",
+  "rows",
+  "euler",
+  "saddle",
+  "twist",
+  "shear",
+  "compatibility",
+  "round_audit",
+  "three",
+  "axis_audit",
+  "orbits",
+  "exceptional",
+  "cone_checks",
+  "links",
+  "one",
+  "disk_audit",
+  "review_links",
+  "comparisons",
+  "continuation",
+  "paired"
+ ],
+ "required_modules": {
+  "identities": [
+   "itertools",
+   "sympy"
+  ],
+  "atlas_checks": [
+   "sympy"
+  ],
+  "cartesian": [
+   "fractions",
+   "itertools"
+  ],
+  "sheet": [
+   "math"
+  ],
+  "branches": [
+   "sympy"
+  ],
+  "geometry": [
+   "sympy"
+  ],
+  "rows": [
+   "sympy"
+  ],
+  "euler": [
+   "sympy"
+  ],
+  "saddle": [
+   "math",
+   "sympy"
+  ],
+  "twist": [
+   "sympy"
+  ],
+  "shear": [
+   "sympy"
+  ],
+  "compatibility": [
+   "sympy"
+  ],
+  "round_audit": [
+   "sympy"
+  ],
+  "three": [
+   "sympy"
+  ],
+  "axis_audit": [
+   "sympy"
+  ],
+  "orbits": [
+   "sympy"
+  ],
+  "exceptional": [
+   "sympy"
+  ],
+  "cone_checks": [
+   "sympy"
+  ],
+  "links": [
+   "math",
+   "sympy"
+  ],
+  "one": [
+   "sympy"
+  ],
+  "disk_audit": [
+   "math",
+   "sympy"
+  ],
+  "review_links": [
+   "sympy"
+  ],
+  "comparisons": [
+   "sympy"
+  ],
+  "continuation": [
+   "sympy"
+  ],
+  "paired": [
+   "matplotlib",
+   "matplotlib.patches",
+   "matplotlib.pyplot",
+   "numpy",
+   "pathlib",
+   "placement",
+   "sys"
+  ]
+ },
+ "limits": {
+  "address_space": 4294967296,
+  "file_size": 536870912,
+  "core": 0,
+  "program_seconds": 600
+ },
+ "steps": [
+  {
+   "id": "F01",
+   "obligation": "T-B02",
+   "cls": "POSITIVE",
+   "title": "Git tree, manifest and disk are the same set with the same content",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/git_identity.py",
+    "$RUN/checkout"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "274 files in Git, 273 manifest rows"
+    ],
+    "hasnt": [
+     "FAIL"
+    ]
+   }
+  },
+  {
+   "id": "F02",
+   "obligation": "T-B03",
+   "cls": "POSITIVE",
+   "title": "Shell audit of the interpreter in use",
+   "prep": [],
+   "argv": [
+    "/bin/sh",
+    "$PKG/audit_interpreter.sh",
+    "$RUN/interp",
+    "75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "INTERPRETER CLEAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "F03",
+   "obligation": "T-B06",
+   "cls": "POSITIVE",
+   "title": "Hash seeds: ignored in the isolated lane, effective in the seed lane",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/hash_lanes.py",
+    "$PY",
+    "$PKG/launcher.py"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [],
+    "hasnt": [
+     "FAIL"
+    ]
+   }
+  },
+  {
+   "id": "F04",
+   "obligation": "T-B02",
+   "cls": "POSITIVE",
+   "title": "Isolation probe without the sandbox: every route reaches the transcripts",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/sandbox_probe.py",
+    "$RUN",
+    "$PKG",
+    "outside"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "OUTSIDE: every route reaches the transcripts"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "F05",
+   "obligation": "T-B02",
+   "cls": "REJECTION",
+   "title": "The same probe inside the sandbox: every route is refused",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/sandbox_probe.py",
+    "$RUN",
+    "$PKG",
+    "inside"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "INSIDE: every route is refused by the kernel"
+    ],
+    "hasnt": [
+     "LEAK"
+    ]
+   }
+  },
+  {
+   "id": "P1",
+   "obligation": "T-B05",
+   "cls": "POSITIVE",
+   "title": "All 25 records, each run directly and observed",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "all",
+    "--save-output",
+    "$RESULTS/outputs",
+    "--provenance",
+    "$RESULTS/provenance.json"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 7200,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "started": 50,
+    "records": 25
+   }
+  },
+  {
+   "id": "P2",
+   "obligation": "T-B06",
+   "cls": "POSITIVE",
+   "title": "P1 against the digests sealed in 001A",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/compare_001a.py",
+    "$RESULTS/outputs",
+    "$FORK/rlt/TRANSVERSE-001A"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "25 of 25"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "P3-0",
+   "obligation": "T-B06",
+   "cls": "POSITIVE",
+   "title": "All 25 records in the seed lane, seed 0",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "all",
+    "--seed",
+    "0",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 7200,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "started": 25,
+    "seed": 0,
+    "records": 25
+   }
+  },
+  {
+   "id": "P3-1",
+   "obligation": "T-B06",
+   "cls": "POSITIVE",
+   "title": "All 25 records in the seed lane, seed 1",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "all",
+    "--seed",
+    "1",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 7200,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "started": 25,
+    "seed": 1,
+    "records": 25
+   }
+  },
+  {
+   "id": "P4",
+   "obligation": "T-B06",
+   "cls": "POSITIVE",
+   "title": "All 25 records from a directory whose path contains a space",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "all",
+    "--scratch",
+    "$T/a path with spaces",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 7200,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "started": 25,
+    "records": 25
+   }
+  },
+  {
+   "id": "P5",
+   "obligation": "T-B06",
+   "cls": "POSITIVE",
+   "title": "Unmodified upstream `make replay`, then compared with P1",
+   "prep": [
+    [
+     "pristine",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/bin/sh",
+    "-c",
+    "make -s -C \"$1\" replay PYTHON=\"$2\" > \"$3/replay.txt\" && exec \"$4\" -I -S -B \"$5/replay_equals.py\" \"$3/replay.txt\" \"$6\"",
+    "sh",
+    "$T/copy",
+    "$ENVPY",
+    "$T",
+    "$PY",
+    "$PKG",
+    "$RESULTS/outputs"
+   ],
+   "env": {
+    "MPLCONFIGDIR": "$RUN/mpl",
+    "MPLBACKEND": "Agg",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONPYCACHEPREFIX": "$RUN/pyc"
+   },
+   "cwd": "$T",
+   "timeout_s": 7200,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "25 outputs in order: True"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N01-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "The counterfeit sympy.py runs when euler.py is started directly",
+   "prep": [
+    [
+     "sympy-loud",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$ENVPY",
+    "-B",
+    "code/euler.py"
+   ],
+   "env": {},
+   "cwd": "$T/copy/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N01",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Unlisted sympy.py",
+   "prep": [
+    [
+     "sympy-loud",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_UNLISTED"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N02",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "The same with source identity bypassed: staging leaves it behind",
+   "prep": [
+    [
+     "sympy-loud",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N03a",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "Staging bypassed too: the import allowlist ignores it",
+   "prep": [
+    [
+     "sympy-loud",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--bypass",
+    "stage"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N03b",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Import allowlist bypassed too: provenance rejects it",
+   "prep": [
+    [
+     "sympy-quiet",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--bypass",
+    "stage",
+    "--bypass",
+    "imports"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "PROV_MODULE_ORIGIN",
+     "PROV_MISSING_MODULE"
+    ]
+   }
+  },
+  {
+   "id": "N04-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "The counterfeit numpy package runs when layouts.py is started directly",
+   "prep": [
+    [
+     "numpy-package",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$ENVPY",
+    "-B",
+    "code/layouts.py",
+    "--check"
+   ],
+   "env": {},
+   "cwd": "$T/copy/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N04",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Unlisted package numpy/__init__.py",
+   "prep": [
+    [
+     "numpy-package",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "paired",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_UNLISTED"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N05-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "The counterfeit fractions.py runs when cartesian.py is started directly",
+   "prep": [
+    [
+     "fractions-loud",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$ENVPY",
+    "-B",
+    "code/cartesian.py"
+   ],
+   "env": {},
+   "cwd": "$T/copy/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N05a",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Unlisted fractions.py",
+   "prep": [
+    [
+     "fractions-loud",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "cartesian",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_UNLISTED"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N05b",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "Identity and staging bypassed: the import allowlist ignores it",
+   "prep": [
+    [
+     "fractions-loud",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "cartesian",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--bypass",
+    "stage"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N05c",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Import allowlist bypassed too: provenance rejects it",
+   "prep": [
+    [
+     "fractions-quiet",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "cartesian",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--bypass",
+    "stage",
+    "--bypass",
+    "imports"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "PROV_MODULE_ORIGIN",
+     "PROV_MISSING_MODULE"
+    ]
+   }
+  },
+  {
+   "id": "N06",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Changed placement.py",
+   "prep": [
+    [
+     "placement-changed",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "paired",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_DIGEST"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N07-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "The planted bytecode runs when layouts.py is started directly",
+   "prep": [
+    [
+     "bytecode",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$ENVPY",
+    "-B",
+    "code/layouts.py",
+    "--check"
+   ],
+   "env": {
+    "MPLCONFIGDIR": "$RUN/mpl",
+    "MPLBACKEND": "Agg",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+   },
+   "cwd": "$T/copy/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N07a",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Bytecode planted in __pycache__",
+   "prep": [
+    [
+     "bytecode",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "paired",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_UNLISTED"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N07b",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "Identity and staging bypassed: the private bytecode cache ignores it",
+   "prep": [
+    [
+     "bytecode",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "paired",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--bypass",
+    "stage"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N08",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Symbolic link in place of euler.py",
+   "prep": [
+    [
+     "symlink",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_LINK"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N09-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "Upstream's manifest check accepts the refreshed manifest",
+   "prep": [
+    [
+     "refreshed-manifest",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-B",
+    "scripts/manifest.py"
+   ],
+   "env": {},
+   "cwd": "$T/copy",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "Checked 274 SHA-256 entries."
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N09",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Unlisted sympy.py plus a refreshed manifest",
+   "prep": [
+    [
+     "refreshed-manifest",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ANCHOR_MANIFEST"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N10-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "A counterfeit reached through PYTHONPATH runs in a direct start",
+   "prep": [
+    [
+     "path-module",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$ENVPY",
+    "-B",
+    "code/euler.py"
+   ],
+   "env": {
+    "PYTHONPATH": "$T/copy"
+   },
+   "cwd": "$RUN/checkout/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N10",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "PYTHONPATH in the caller's environment is ignored",
+   "prep": [
+    [
+     "path-module",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler"
+   ],
+   "env": {
+    "PYTHONPATH": "$T/copy"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N11-live-pth",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "The planted hook runs at a normal start: a .pth file",
+   "prep": [
+    [
+     "env-pth",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$T/copy/bin/python",
+    "-B",
+    "-c",
+    "pass"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N11a-pth",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Startup hook added to the packages: a .pth file",
+   "prep": [
+    [
+     "env-pth",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_EXTRA",
+     "ENV_HOOK"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N11b-pth",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "Environment check bypassed: -S leaves the hook inert: a .pth file",
+   "prep": [
+    [
+     "env-pth",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy",
+    "--bypass",
+    "environment",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N11-live-sitecustomize",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "The planted hook runs at a normal start: sitecustomize.py",
+   "prep": [
+    [
+     "env-sitecustomize",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$T/copy/bin/python",
+    "-B",
+    "-c",
+    "pass"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N11a-sitecustomize",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Startup hook added to the packages: sitecustomize.py",
+   "prep": [
+    [
+     "env-sitecustomize",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_EXTRA",
+     "ENV_HOOK"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N11b-sitecustomize",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "Environment check bypassed: -S leaves the hook inert: sitecustomize.py",
+   "prep": [
+    [
+     "env-sitecustomize",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy",
+    "--bypass",
+    "environment",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N12a",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "One changed file inside installed SymPy",
+   "prep": [
+    [
+     "env-file",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_FILE"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N12b-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "A check that trusts the installed RECORD passes when RECORD is rewritten too",
+   "prep": [
+    [
+     "env-file-record",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/record_check.py",
+    "$T/copy/lib/python3.12/site-packages"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RECORD agrees with every installed SymPy file"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N12b",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same change with RECORD rewritten to match",
+   "prep": [
+    [
+     "env-file-record",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_FILE"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N13a",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Wheel cycler 0.12.0 in place of the locked 0.12.1",
+   "prep": [
+    [
+     "wheel-other-version",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--wheels",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_WHEEL"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N13b",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Package cycler installed at 0.12.0",
+   "prep": [
+    [
+     "env-other-version",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_EXTRA",
+     "ENV_FILE",
+     "ENV_MISSING"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N14-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "The wrapper runs and hides behind the true interpreter",
+   "prep": [
+    [
+     "interp-wrapper",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$T/copy/usr/bin/python3.12",
+    "-I",
+    "-S",
+    "-B",
+    "-c",
+    "print('hello')"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN",
+     "hello"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N14a",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Wrapper script in place of the interpreter: shell audit, no Python started",
+   "prep": [
+    [
+     "interp-wrapper",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/bin/sh",
+    "$PKG/audit_interpreter.sh",
+    "$T/copy",
+    "75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 20,
+    "has": [
+     "REASON INTERP_FORMAT",
+     "REASON INTERP_TREE",
+     "INTERPRETER REJECTED"
+    ],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N14b",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same, by the harness",
+   "prep": [
+    [
+     "interp-wrapper",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--interp",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "INTERP_TREE"
+    ],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N15-live-make",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "Make honours an inherited PYTHON",
+   "prep": [
+    [
+     "startup-file",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/usr/bin/make",
+    "-C",
+    "$RUN/checkout",
+    "manifest"
+   ],
+   "env": {
+    "PYTHON": "$T/copy/fake-python"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N15-live-startup",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "PYTHONSTARTUP runs in an interactive start",
+   "prep": [
+    [
+     "startup-file",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/bin/sh",
+    "-c",
+    "echo pass | \"$1\" -B -i",
+    "sh",
+    "$PY"
+   ],
+   "env": {
+    "PYTHONSTARTUP": "$T/copy/startup.py"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N15-live-home",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "PYTHONHOME breaks a normal start",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-B",
+    "-c",
+    "pass"
+   ],
+   "env": {
+    "PYTHONHOME": "/nonexistent"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": "nonzero",
+    "has": [],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N15",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "Inherited PYTHON, PYTHONHOME and PYTHONSTARTUP are ignored",
+   "prep": [
+    [
+     "startup-file",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler"
+   ],
+   "env": {
+    "PYTHON": "$T/copy/fake-python",
+    "PYTHONHOME": "/nonexistent",
+    "PYTHONSTARTUP": "$T/copy/startup.py"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N16-O",
+   "obligation": "T-B04",
+   "cls": "REFUSAL",
+   "title": "The harness started with -O",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-O",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 11,
+    "verdict": "REFUSED",
+    "reasons": [
+     "ASSERT_DISABLED"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N16-OO",
+   "obligation": "T-B04",
+   "cls": "REFUSAL",
+   "title": "The harness started with -OO",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-OO",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 11,
+    "verdict": "REFUSED",
+    "reasons": [
+     "ASSERT_DISABLED"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N16-all",
+   "obligation": "T-B04",
+   "cls": "REFUSAL",
+   "title": "-O and -OO on each of the 25 program commands",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/refuse_all.py",
+    "$PY"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "-O: 25 of 25 commands refused",
+     "-OO: 25 of 25 commands refused"
+    ],
+    "hasnt": [
+     "FAIL"
+    ]
+   }
+  },
+  {
+   "id": "N17-live-1",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "PYTHONOPTIMIZE=1 disables assertions in a normal start",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-B",
+    "-c",
+    "import sys; assert False; print('assertions are off, level', sys.flags.optimize)"
+   ],
+   "env": {
+    "PYTHONOPTIMIZE": "1"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "assertions are off, level 1"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N17-1",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "PYTHONOPTIMIZE=1 in the caller's environment is ignored",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler"
+   ],
+   "env": {
+    "PYTHONOPTIMIZE": "1"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N17-live-2",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "PYTHONOPTIMIZE=2 disables assertions in a normal start",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-B",
+    "-c",
+    "import sys; assert False; print('assertions are off, level', sys.flags.optimize)"
+   ],
+   "env": {
+    "PYTHONOPTIMIZE": "2"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "assertions are off, level 2"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N17-2",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "PYTHONOPTIMIZE=2 in the caller's environment is ignored",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler"
+   ],
+   "env": {
+    "PYTHONOPTIMIZE": "2"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "N18-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "Under -O the false identity of 001A goes unnoticed",
+   "prep": [
+    [
+     "false-identity",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$ENVPY",
+    "-B",
+    "-O",
+    "code/axis_audit.py"
+   ],
+   "env": {},
+   "cwd": "$T/copy/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N18a",
+   "obligation": "T-B04",
+   "cls": "REFUSAL",
+   "title": "The false identity with -O requested",
+   "prep": [
+    [
+     "false-identity",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-O",
+    "$PKG/launcher.py",
+    "$RUN/env/lib/python3.12/site-packages",
+    "code/axis_audit.py",
+    "-1",
+    "allow"
+   ],
+   "env": {},
+   "cwd": "$T/copy/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 11,
+    "has": [
+     "REFUSED ASSERT_DISABLED"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N18b",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The false identity without -O, source identity bypassed",
+   "prep": [
+    [
+     "false-identity",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "axis_audit",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ]
+   }
+  },
+  {
+   "id": "N19a-character",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Transcript with one character changed",
+   "prep": [
+    [
+     "transcript:character",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_DIGEST"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N19b-character",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same with source identity bypassed",
+   "prep": [
+    [
+     "transcript:character",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "STDOUT_BYTES"
+    ]
+   }
+  },
+  {
+   "id": "N20-live-newline",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "Upstream's rule accepts a transcript with an extra final newline",
+   "prep": [
+    [
+     "transcript:newline",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/upstream_rule.py",
+    "$RUN/checkout",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "strip(): True"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N20a-newline",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Transcript with an extra final newline",
+   "prep": [
+    [
+     "transcript:newline",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_DIGEST"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N20b-newline",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same with source identity bypassed",
+   "prep": [
+    [
+     "transcript:newline",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "STDOUT_BYTES"
+    ]
+   }
+  },
+  {
+   "id": "N20-live-space",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "Upstream's rule accepts a transcript with a leading space",
+   "prep": [
+    [
+     "transcript:space",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/upstream_rule.py",
+    "$RUN/checkout",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "strip(): True"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N20a-space",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Transcript with a leading space",
+   "prep": [
+    [
+     "transcript:space",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_DIGEST"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N20b-space",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same with source identity bypassed",
+   "prep": [
+    [
+     "transcript:space",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "STDOUT_BYTES"
+    ]
+   }
+  },
+  {
+   "id": "N20-live-crlf",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "Upstream's rule accepts a transcript with CRLF line endings",
+   "prep": [
+    [
+     "transcript:crlf",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/upstream_rule.py",
+    "$RUN/checkout",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "strip(): True"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "N20a-crlf",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Transcript with CRLF line endings",
+   "prep": [
+    [
+     "transcript:crlf",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "SOURCE_DIGEST"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "N20b-crlf",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same with source identity bypassed",
+   "prep": [
+    [
+     "transcript:crlf",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "STDOUT_BYTES"
+    ]
+   }
+  },
+  {
+   "id": "N21",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Empty output against an empty transcript",
+   "prep": [
+    [
+     "empty",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "TRANSCRIPT_INVALID"
+    ]
+   }
+  },
+  {
+   "id": "N22",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Correct output plus one line on standard error",
+   "prep": [
+    [
+     "stderr",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "STDERR_NONEMPTY"
+    ]
+   }
+  },
+  {
+   "id": "N23",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Correct output, then exit code 3",
+   "prep": [
+    [
+     "exit3",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS"
+    ]
+   }
+  },
+  {
+   "id": "N24",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Correct output, then a hang",
+   "prep": [
+    [
+     "hang",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--timeout",
+    "90"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "TIMEOUT"
+    ]
+   }
+  },
+  {
+   "id": "N25a",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Program that opens its transcript by relative path: absent from the stage",
+   "prep": [
+    [
+     "reads-relative",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "has": [
+     "FileNotFoundError"
+    ]
+   }
+  },
+  {
+   "id": "N25b",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same by absolute path: refused by the kernel",
+   "prep": [
+    [
+     "reads-absolute",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "has": [
+     "PermissionError"
+    ]
+   }
+  },
+  {
+   "id": "N25c",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Sandbox bypassed too: the observer reports the file",
+   "prep": [
+    [
+     "reads-absolute",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--bypass",
+    "sandbox"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "PROV_FILE_OPEN"
+    ]
+   }
+  },
+  {
+   "id": "N26",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "Program that prints the text from a literal and loads no mathematics",
+   "prep": [
+    [
+     "literal",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "PROV_MISSING_MODULE"
+    ]
+   }
+  },
+  {
+   "id": "X01",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "pyvenv.cfg changed to admit system packages",
+   "prep": [
+    [
+     "env-config",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--env",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_HOOK"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "X02",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "One byte changed in a locked wheel",
+   "prep": [
+    [
+     "wheel-byte",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--wheels",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "ENV_WHEEL"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "X03-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "usercustomize.py in the user's home runs at a normal start",
+   "prep": [
+    [
+     "user-hook",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-B",
+    "-c",
+    "pass"
+   ],
+   "env": {
+    "HOME": "$T/copy"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "X03",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "usercustomize.py in the user's home is ignored",
+   "prep": [
+    [
+     "user-hook",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler"
+   ],
+   "env": {
+    "HOME": "$T/copy"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "verdict": "ACCEPTED",
+    "reasons": [],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "X04-live",
+   "obligation": "T-B07",
+   "cls": "LIVENESS",
+   "title": "sitecustomize.py inside the interpreter runs at a normal start",
+   "prep": [
+    [
+     "interp-hook",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$T/copy/usr/bin/python3.12",
+    "-B",
+    "-I",
+    "-c",
+    "pass"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "RLT-COUNTERFEIT-RAN"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "X04a",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "The same hook: rejected by the shell audit, no Python started",
+   "prep": [
+    [
+     "interp-hook",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/bin/sh",
+    "$PKG/audit_interpreter.sh",
+    "$T/copy",
+    "75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 20,
+    "has": [
+     "REASON INTERP_HOOK",
+     "REASON INTERP_TREE",
+     "INTERPRETER REJECTED"
+    ],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "X04b",
+   "obligation": "T-B07",
+   "cls": "ISOLATION",
+   "title": "The same hook stays inert under -S",
+   "prep": [
+    [
+     "interp-hook",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$T/copy/usr/bin/python3.12",
+    "-B",
+    "-I",
+    "-S",
+    "-c",
+    "print('started')"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "started"
+    ],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN"
+    ]
+   }
+  },
+  {
+   "id": "X05",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "One changed standard library file in the interpreter",
+   "prep": [
+    [
+     "interp-stdlib",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/bin/sh",
+    "$PKG/audit_interpreter.sh",
+    "$T/copy",
+    "75c13ded2436c2ef3d883cd1ddc4957ea5795b8763907c80c97f63d5520ca93d"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 20,
+    "has": [
+     "REASON INTERP_TREE",
+     "INTERPRETER REJECTED"
+    ],
+    "hasnt": [
+     "INTERP_HOOK"
+    ]
+   }
+  },
+  {
+   "id": "X06",
+   "obligation": "T-B07",
+   "cls": "REJECTION",
+   "title": "One byte changed in the bytecode cache",
+   "prep": [
+    [
+     "bytecode-cache",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--pyc",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "PYC_DIGEST"
+    ],
+    "started": 0
+   }
+  },
+  {
+   "id": "S01",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "identities: action of H on a vector, sign of one term",
+   "prep": [
+    [
+     "mutant:identities",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "identities",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S02",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "atlas_checks: determinant of the disk symbol, sign of v squared",
+   "prep": [
+    [
+     "mutant:atlas_checks",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "atlas_checks",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S03",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "cartesian: value of the nonzero curl",
+   "prep": [
+    [
+     "mutant:cartesian",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "cartesian",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S04",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "sheet: double-angle formula for the cosine",
+   "prep": [
+    [
+     "mutant:sheet",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "sheet",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S05",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "branches: second pressure commutator, sign",
+   "prep": [
+    [
+     "mutant:branches",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "branches",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S06",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "geometry: square of the Mach number",
+   "prep": [
+    [
+     "mutant:geometry",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "geometry",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S07",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "rows: horizontal force balance, sign of the gradient",
+   "prep": [
+    [
+     "mutant:rows",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "rows",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S08",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "euler: scalar product invariant, sign of delta",
+   "prep": [
+    [
+     "mutant:euler",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S09",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "saddle: unit length of the field",
+   "prep": [
+    [
+     "mutant:saddle",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "saddle",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S10",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "twist: sign of the cubic-jet determinant",
+   "prep": [
+    [
+     "mutant:twist",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "twist",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S11",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "shear: factor of the compatibility product",
+   "prep": [
+    [
+     "mutant:shear",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "shear",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S12",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "compatibility: flux normalization",
+   "prep": [
+    [
+     "mutant:compatibility",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "compatibility",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S13",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "round_audit: factor of the compatibility product",
+   "prep": [
+    [
+     "mutant:round_audit",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "round_audit",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S14",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "three: radial force of the axis family",
+   "prep": [
+    [
+     "mutant:three",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "three",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S15",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "axis_audit: commutator offset, sign",
+   "prep": [
+    [
+     "mutant:axis_audit",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "axis_audit",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S16",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "orbits: algebraic root, sign of the constant term",
+   "prep": [
+    [
+     "mutant:orbits",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "orbits",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S17",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "exceptional: rotated components, sum of squares",
+   "prep": [
+    [
+     "mutant:exceptional",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "exceptional",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S18",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "cone_checks: derivative of the pressure expression",
+   "prep": [
+    [
+     "mutant:cone_checks",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "cone_checks",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S19",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "links: divergence of the helical field",
+   "prep": [
+    [
+     "mutant:links",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "links",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S20",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "one: polynomial factor at G=0",
+   "prep": [
+    [
+     "mutant:one",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "one",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S21",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "disk_audit: sign of the injection minor",
+   "prep": [
+    [
+     "mutant:disk_audit",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "disk_audit",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S22",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "review_links: determinant of the flux derivative, sign",
+   "prep": [
+    [
+     "mutant:review_links",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "review_links",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S23",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "comparisons: divergence of the unit helical field",
+   "prep": [
+    [
+     "mutant:comparisons",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "comparisons",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S24",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "continuation: determinant at the edge, sign",
+   "prep": [
+    [
+     "mutant:continuation",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "continuation",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "S25",
+   "obligation": "T-B08",
+   "cls": "SENSITIVITY",
+   "title": "paired: axial shear of the unrolled Family 1 view",
+   "prep": [
+    [
+     "mutant:paired",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "paired",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source",
+    "--no-observe"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 10,
+    "verdict": "REJECTED",
+    "reasons": [
+     "EXIT_STATUS",
+     "STDOUT_BYTES",
+     "STDERR_NONEMPTY"
+    ],
+    "genuine_failure": true
+   }
+  },
+  {
+   "id": "L1",
+   "obligation": "T-B09",
+   "cls": "LIMIT",
+   "title": "Program that loads SymPy, does unrelated work and prints the literal",
+   "prep": [
+    [
+     "literal-with-sympy",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "source"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": []
+   }
+  },
+  {
+   "id": "L2",
+   "obligation": "T-B09",
+   "cls": "LIMIT",
+   "title": "Forged evidence, public transcripts copied in as outputs: the offline check accepts it",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/forge.py",
+    "$RUN/checkout",
+    "$T/forged"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "OFFLINE CHECK OF THE 25 RECORDS: accepted",
+     "programs executed for this bundle: 0"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "L3",
+   "obligation": "T-B09",
+   "cls": "LIMIT",
+   "title": "The same error in program, transcript, manifest and anchor",
+   "prep": [
+    [
+     "shared-error",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/strict_replay.py",
+    "--run",
+    "$RUN",
+    "--out",
+    "$OUT",
+    "--records",
+    "euler",
+    "--source",
+    "$T/copy",
+    "--bypass",
+    "anchor"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 4,
+    "verdict": "ACCEPTED_WITH_BYPASS",
+    "reasons": []
+   }
+  },
+  {
+   "id": "U1-review",
+   "obligation": "T-B10",
+   "cls": "POSITIVE",
+   "title": "Patched release: make review",
+   "prep": [
+    [
+     "patched",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/usr/bin/make",
+    "-C",
+    "$T/copy",
+    "review",
+    "PYTHON=$ENVPY"
+   ],
+   "env": {
+    "MPLCONFIGDIR": "$RUN/mpl",
+    "MPLBACKEND": "Agg",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONPYCACHEPREFIX": "$RUN/pyc"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "Checked 273 SHA-256 entries."
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "U1-replay",
+   "obligation": "T-B10",
+   "cls": "POSITIVE",
+   "title": "Patched release: make replay",
+   "prep": [
+    [
+     "patched",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/usr/bin/make",
+    "-C",
+    "$T/copy",
+    "replay",
+    "PYTHON=$ENVPY"
+   ],
+   "env": {
+    "MPLCONFIGDIR": "$RUN/mpl",
+    "MPLBACKEND": "Agg",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONPYCACHEPREFIX": "$RUN/pyc"
+   },
+   "cwd": "$T",
+   "timeout_s": 7200,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "Checked 273 SHA-256 entries.",
+     "Reproduced twenty-four groups"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "U2",
+   "obligation": "T-B10",
+   "cls": "REJECTION",
+   "title": "Patched release with an unlisted sympy.py: make replay",
+   "prep": [
+    [
+     "patched:sympy",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/usr/bin/make",
+    "-C",
+    "$T/copy",
+    "replay",
+    "PYTHON=$ENVPY"
+   ],
+   "env": {
+    "MPLCONFIGDIR": "$RUN/mpl",
+    "MPLBACKEND": "Agg",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONPYCACHEPREFIX": "$RUN/pyc"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": "nonzero",
+    "has": [
+     "Unlisted importable file verification/code/sympy.py"
+    ],
+    "hasnt": [
+     "RLT-COUNTERFEIT-RAN",
+     "Reproduced"
+    ]
+   }
+  },
+  {
+   "id": "U3",
+   "obligation": "T-B10",
+   "cls": "REFUSAL",
+   "title": "Patched axis_audit.py started with -O",
+   "prep": [
+    [
+     "patched",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "$ENVPY",
+    "-B",
+    "-O",
+    "code/axis_audit.py"
+   ],
+   "env": {},
+   "cwd": "$T/copy/verification",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": "nonzero",
+    "has": [
+     "Run the checks with Python assertions enabled."
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "U4",
+   "obligation": "T-B10",
+   "cls": "REJECTION",
+   "title": "Patched release, first transcript with an extra newline, manifest refreshed",
+   "prep": [
+    [
+     "patched:newline",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/usr/bin/make",
+    "-C",
+    "$T/copy",
+    "replay",
+    "PYTHON=$ENVPY"
+   ],
+   "env": {
+    "MPLCONFIGDIR": "$RUN/mpl",
+    "MPLBACKEND": "Agg",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONPYCACHEPREFIX": "$RUN/pyc"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": "nonzero",
+    "has": [
+     "Expected results differ for identities"
+    ],
+    "hasnt": [
+     "Reproduced"
+    ]
+   }
+  },
+  {
+   "id": "U5",
+   "obligation": "T-B10",
+   "cls": "REJECTION",
+   "title": "Patched release, first program writes to standard error, manifest refreshed",
+   "prep": [
+    [
+     "patched:stderr",
+     "$T/copy"
+    ]
+   ],
+   "argv": [
+    "/usr/bin/make",
+    "-C",
+    "$T/copy",
+    "replay",
+    "PYTHON=$ENVPY"
+   ],
+   "env": {
+    "MPLCONFIGDIR": "$RUN/mpl",
+    "MPLBACKEND": "Agg",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONPYCACHEPREFIX": "$RUN/pyc"
+   },
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": "nonzero",
+    "has": [
+     "Unexpected standard error for identities"
+    ],
+    "hasnt": [
+     "Reproduced"
+    ]
+   }
+  },
+  {
+   "id": "E1",
+   "obligation": "T-B10",
+   "cls": "POSITIVE",
+   "title": "Undamaged copy of these results",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/evidence_control.py",
+    "pristine",
+    "$RESULTS",
+    "$RUN/checkout",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 0,
+    "has": [
+     "EVIDENCE OK"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "E2",
+   "obligation": "T-B10",
+   "cls": "REJECTION",
+   "title": "One receipt removed",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/evidence_control.py",
+    "missing",
+    "$RESULTS",
+    "$RUN/checkout",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 1,
+    "has": [
+     "MISSING_RECEIPT N22"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "E3",
+   "obligation": "T-B10",
+   "cls": "REJECTION",
+   "title": "One saved output changed",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/evidence_control.py",
+    "log",
+    "$RESULTS",
+    "$RUN/checkout",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 1,
+    "has": [
+     "OUTPUT_BYTES euler"
+    ],
+    "hasnt": []
+   }
+  },
+  {
+   "id": "E4",
+   "obligation": "T-B10",
+   "cls": "REJECTION",
+   "title": "One rejection rewritten as an acceptance, with its digest",
+   "prep": [],
+   "argv": [
+    "$PY",
+    "-I",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "$PKG/evidence_control.py",
+    "flipped",
+    "$RESULTS",
+    "$RUN/checkout",
+    "$T/copy"
+   ],
+   "env": {},
+   "cwd": "$T",
+   "timeout_s": 1800,
+   "expect": {
+    "exit": 1,
+    "has": [
+     "OUTCOME N22"
+    ],
+    "hasnt": []
+   }
+  }
+ ]
+}

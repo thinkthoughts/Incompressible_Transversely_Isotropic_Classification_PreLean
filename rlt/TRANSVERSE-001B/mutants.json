@@ -1,0 +1,202 @@
+[
+ {
+  "id": "S01",
+  "record": "identities",
+  "file": "identities.py",
+  "old": "eq(H*g-(a*(a.dot(B*g))+B*a*(a.dot(g))))",
+  "new": "eq(H*g-(a*(a.dot(B*g))-B*a*(a.dot(g))))",
+  "false_statement": "action of H on a vector, sign of one term"
+ },
+ {
+  "id": "S02",
+  "record": "atlas_checks",
+  "file": "atlas_checks.py",
+  "old": "zero(Q.det()-J.det()**2*c*(c*c-u*u-v*v))",
+  "new": "zero(Q.det()-J.det()**2*c*(c*c-u*u+v*v))",
+  "false_statement": "determinant of the disk symbol, sign of v squared"
+ },
+ {
+  "id": "S03",
+  "record": "cartesian",
+  "file": "cartesian.py",
+  "old": "assert a[1,0,1,0]==(0,0,8*b)",
+  "new": "assert a[1,0,1,0]==(0,0,7*b)",
+  "false_statement": "value of the nonzero curl"
+ },
+ {
+  "id": "S04",
+  "record": "sheet",
+  "file": "sheet.py",
+  "old": "C=plus((times(h,h),1),(times(g,g),-1))",
+  "new": "C=plus((times(h,h),1),(times(g,g),1))",
+  "false_statement": "double-angle formula for the cosine"
+ },
+ {
+  "id": "S05",
+  "record": "branches",
+  "file": "branches.py",
+  "old": "eq(K(DP)-g*m);eq(K(EP)-g*n-EP)",
+  "new": "eq(K(DP)-g*m);eq(K(EP)-g*n+EP)",
+  "false_statement": "second pressure commutator, sign"
+ },
+ {
+  "id": "S06",
+  "record": "geometry",
+  "file": "geometry.py",
+  "old": "check((1/rho)/d(sp.log(rho)/2,rho)-2)",
+  "new": "check((1/rho)/d(sp.log(rho)/2,rho)-3)",
+  "false_statement": "square of the Mach number"
+ },
+ {
+  "id": "S07",
+  "record": "rows",
+  "file": "rows.py",
+  "old": "zero(u.jacobian((x,y))*u-grad(p))",
+  "new": "zero(u.jacobian((x,y))*u+grad(p))",
+  "false_statement": "horizontal force balance, sign of the gradient"
+ },
+ {
+  "id": "S08",
+  "record": "euler",
+  "file": "euler.py",
+  "old": "zero(om.dot(L)-e*W+D)",
+  "new": "zero(om.dot(L)-e*W-D)",
+  "false_statement": "scalar product invariant, sign of delta"
+ },
+ {
+  "id": "S09",
+  "record": "saddle",
+  "file": "saddle.py",
+  "old": "checks=[X.dot(X)-1,",
+  "new": "checks=[X.dot(X)-2,",
+  "false_statement": "unit length of the field"
+ },
+ {
+  "id": "S10",
+  "record": "twist",
+  "file": "twist.py",
+  "old": "assert T.det()==-Rational(3,2)",
+  "new": "assert T.det()==Rational(3,2)",
+  "false_statement": "sign of the cubic-jet determinant"
+ },
+ {
+  "id": "S11",
+  "record": "shear",
+  "file": "shear.py",
+  "old": "assert expand(R[0][2]+R[1][0]-12*(3*a+2*r)*(t-c))==0",
+  "new": "assert expand(R[0][2]+R[1][0]-12*(3*a+2*r)*(t+c))==0",
+  "false_statement": "factor of the compatibility product"
+ },
+ {
+  "id": "S12",
+  "record": "compatibility",
+  "file": "compatibility.py",
+  "old": "zero(P.cross(Q).dot(flux(P,Q,w))-w)",
+  "new": "zero(P.cross(Q).dot(flux(P,Q,w))-2*w)",
+  "false_statement": "flux normalization"
+ },
+ {
+  "id": "S13",
+  "record": "round_audit",
+  "file": "round_audit.py",
+  "old": "zero([A[2]+D[0]-12*(3*a+2*r)*(t-c)])",
+  "new": "zero([A[2]+D[0]-12*(3*a+2*r)*(t+c)])",
+  "false_statement": "factor of the compatibility product"
+ },
+ {
+  "id": "S14",
+  "record": "three",
+  "file": "three.py",
+  "old": "zero(F-((a*a-b*b)*er+2*a*b*et+a*d*ez)/r)",
+  "new": "zero(F-((a*a+b*b)*er+2*a*b*et+a*d*ez)/r)",
+  "false_statement": "radial force of the axis family"
+ },
+ {
+  "id": "S15",
+  "record": "axis_audit",
+  "file": "axis_audit.py",
+  "old": "check(A*B*(X-E)-B*A*(X-C)-A*B*(C-E))",
+  "new": "check(A*B*(X-E)-B*A*(X-C)+A*B*(C-E))",
+  "false_statement": "commutator offset, sign"
+ },
+ {
+  "id": "S16",
+  "record": "orbits",
+  "file": "orbits.py",
+  "old": "check(Q*R**2-R+(u*G)**2)",
+  "new": "check(Q*R**2-R-(u*G)**2)",
+  "false_statement": "algebraic root, sign of the constant term"
+ },
+ {
+  "id": "S17",
+  "record": "exceptional",
+  "file": "exceptional.py",
+  "old": "check(f*f+g*g-v*v-s*s)",
+  "new": "check(f*f+g*g-v*v+s*s)",
+  "false_statement": "rotated components, sum of squares"
+ },
+ {
+  "id": "S18",
+  "record": "cone_checks",
+  "file": "cone_checks.py",
+  "old": "zero(P.diff(d)-3*z**2/(1+d)**2)",
+  "new": "zero(P.diff(d)-2*z**2/(1+d)**2)",
+  "false_statement": "derivative of the pressure expression"
+ },
+ {
+  "id": "S19",
+  "record": "links",
+  "file": "links.py",
+  "old": "equal(N.jacobian(P).trace(),0)",
+  "new": "equal(N.jacobian(P).trace(),1)",
+  "false_statement": "divergence of the helical field"
+ },
+ {
+  "id": "S20",
+  "record": "one",
+  "file": "one.py",
+  "old": "assert not expand(P.subs(G,0)-(C+2*z)*P1)",
+  "new": "assert not expand(P.subs(G,0)-(C+3*z)*P1)",
+  "false_statement": "polynomial factor at G=0"
+ },
+ {
+  "id": "S21",
+  "record": "disk_audit",
+  "file": "disk_audit.py",
+  "old": "for i in (x,y)]).det()==-36",
+  "new": "for i in (x,y)]).det()==36",
+  "false_statement": "sign of the injection minor"
+ },
+ {
+  "id": "S22",
+  "record": "review_links",
+  "file": "review_links.py",
+  "old": "zero(J.det() + 1/Q**3)",
+  "new": "zero(J.det() - 1/Q**3)",
+  "false_statement": "determinant of the flux derivative, sign"
+ },
+ {
+  "id": "S23",
+  "record": "comparisons",
+  "file": "comparisons.py",
+  "old": "zero(div(N))",
+  "new": "zero(div(N)-1)",
+  "false_statement": "divergence of the unit helical field"
+ },
+ {
+  "id": "S24",
+  "record": "continuation",
+  "file": "continuation.py",
+  "old": "zero(mat.det().subs(h,0)-n**2/d**2)",
+  "new": "zero(mat.det().subs(h,0)+n**2/d**2)",
+  "false_statement": "determinant at the edge, sign"
+ },
+ {
+  "id": "S25",
+  "record": "paired",
+  "file": "layouts.py",
+  "old": "V+.18*j*U]).T",
+  "new": "V+.19*j*U]).T",
+  "false_statement": "axial shear of the unrolled Family 1 view"
+ }
+]

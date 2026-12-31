@@ -1,0 +1,290 @@
+diff --git a/Makefile b/Makefile
+index 99305a3..47f5b45 100644
+--- a/Makefile
++++ b/Makefile
+@@ -14,7 +14,7 @@ review: manifest
+ manifest:
+ 	$(PY) scripts/manifest.py
+ 
+-replay:
++replay: manifest
+ 	$(PY) verification/verify.py
+ 
+ paper:
+diff --git a/scripts/manifest.py b/scripts/manifest.py
+index 7d7b177..20d03ce 100644
+--- a/scripts/manifest.py
++++ b/scripts/manifest.py
+@@ -21,6 +21,12 @@ def verify():
+         listed.add(name)
+     if 'README.md' not in listed or 'release/Transverse_Isotropy.pdf' not in listed:
+         raise SystemExit('Incomplete manifest')
++    # Python would import an unlisted module here in place of the intended one.
++    for folder in ('scripts','verification'):
++        for file in sorted((ROOT/folder).rglob('*')):
++            name=file.relative_to(ROOT).as_posix()
++            if file.suffix in ('.py','.pyc','.pyd','.so','.pth') and name not in listed:
++                raise SystemExit(f'Unlisted importable file {name}')
+     print(f'Checked {len(listed)} SHA-256 entries.')
+ 
+ def refresh():
+diff --git a/verification/code/axis_audit.py b/verification/code/axis_audit.py
+index 9709060..8c5fe3c 100644
+--- a/verification/code/axis_audit.py
++++ b/verification/code/axis_audit.py
+@@ -1,4 +1,5 @@
+ """Try to displace the common axis or conceal it by a change of generators."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as s
+ from sympy import Matrix as mat
+ J=mat([[0,-1],[1,0]])
+diff --git a/verification/code/branches.py b/verification/code/branches.py
+index 984bdc2..c310a74 100644
+--- a/verification/code/branches.py
++++ b/verification/code/branches.py
+@@ -1,4 +1,5 @@
+ """Independent algebra for the layer examples, moving frame, and eliminations."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ from sympy import symbols,Matrix as Mat,diff,expand,factor,cancel,Poly,det,eye,zeros
+ def eq(a):
+     for x in a if hasattr(a,'rows') else [a]:
+diff --git a/verification/code/cartesian.py b/verification/code/cartesian.py
+index 2f1ea5d..31f1fb7 100644
+--- a/verification/code/cartesian.py
++++ b/verification/code/cartesian.py
+@@ -2,6 +2,7 @@
+ All expressions are polynomials in three increments modulo terms of degree > 2.
+ The stress curl is evaluated without a cylindrical or spherical divergence formula.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ from fractions import Fraction as Q
+ from itertools import product
+ class Jet(dict):
+diff --git a/verification/code/compatibility.py b/verification/code/compatibility.py
+index 27d6c27..828a37e 100644
+--- a/verification/code/compatibility.py
++++ b/verification/code/compatibility.py
+@@ -1,6 +1,7 @@
+ """Local algebraic checks for normal coordinates and stationary planar profiles.
+ These calculations do not assume an integrated surface when testing the curl defect.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ from sympy import Matrix as M, symbols, expand, eye, simplify, diff
+ def zero(z):
+diff --git a/verification/code/cone_checks.py b/verification/code/cone_checks.py
+index 0f968b9..0c3f2da 100644
+--- a/verification/code/cone_checks.py
++++ b/verification/code/cone_checks.py
+@@ -1,4 +1,5 @@
+ """Exact sphere audit in flux coordinates. Run with Python assertions enabled."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as s
+ t,c,M,z,W,d,Q,T,L=s.symbols("t c M z W d Q T L")
+ def zero(x):
+diff --git a/verification/code/continuation.py b/verification/code/continuation.py
+index 7d27c1d..974e874 100644
+--- a/verification/code/continuation.py
++++ b/verification/code/continuation.py
+@@ -1,6 +1,7 @@
+ """Independent local identities for Sections 47-48 and items 136-148.
+ This checks equations and scalings. No symbolic test establishes an existence estimate.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ from sympy import Matrix as M
+ def zero(x):
+diff --git a/verification/code/disk_audit.py b/verification/code/disk_audit.py
+index 25be408..253949c 100644
+--- a/verification/code/disk_audit.py
++++ b/verification/code/disk_audit.py
+@@ -1,6 +1,7 @@
+ """Additional symbolic checks for Sections 43 through 45 and Appendices J and L.
+ No numerical tolerance or assumption on the sign of the comparison rate.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ from sympy import Matrix, eye, zeros, symbols, simplify, Rational as R, diag, sqrt, hessian, atan, diff, expand, cos, sin, trigsimp
+ x,y,z,lam = symbols('x y z lam', real=True)
+ # Section 43. At vertical entry take a horizontal translation and a
+diff --git a/verification/code/euler.py b/verification/code/euler.py
+index 92bba20..dc31257 100644
+--- a/verification/code/euler.py
++++ b/verification/code/euler.py
+@@ -1,6 +1,7 @@
+ """Exact identities for the stationary row and the two Euler reconstructions.
+ All reductions use formal derivatives. No inference of existence from a jet.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ def zero(f):
+     for term in (list(f) if isinstance(f,S.MatrixBase) else [f]):
+diff --git a/verification/code/exceptional.py b/verification/code/exceptional.py
+index 3078a14..4fb8039 100644
+--- a/verification/code/exceptional.py
++++ b/verification/code/exceptional.py
+@@ -1,4 +1,5 @@
+ """Exceptional directions and independent spherical obstruction in the original variables (Stage 117)."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ def check(expr):
+     assert S.simplify(S.cancel(expr))==0,expr
+diff --git a/verification/code/identities.py b/verification/code/identities.py
+index 841219c..b0f318c 100644
+--- a/verification/code/identities.py
++++ b/verification/code/identities.py
+@@ -1,4 +1,5 @@
+ """Exact checks for Part I. No sampled data or earlier project code are used."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as sy
+ from sympy import Matrix as M, symbols, sqrt, eye, diag, diff, trace, zeros, Rational as Q
+ from itertools import product
+diff --git a/verification/code/layouts.py b/verification/code/layouts.py
+index eab43fa..5757793 100644
+--- a/verification/code/layouts.py
++++ b/verification/code/layouts.py
+@@ -1,5 +1,6 @@
+ """Six one-director plates. Placement parametrizations and complex-step Jacobian
+ adapted from the supplied J. A. Evans Monoclinic draw_atlas.py."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ from pathlib import Path
+ import numpy as np
+ from numpy import cos,sin,pi
+diff --git a/verification/code/links.py b/verification/code/links.py
+index b76e0e1..458b9de 100644
+--- a/verification/code/links.py
++++ b/verification/code/links.py
+@@ -1,4 +1,5 @@
+ """Independent checks on the worked comparisons in the text. Run in the source root."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import math
+ import sympy as s
+ from sympy import Matrix as M
+diff --git a/verification/code/one.py b/verification/code/one.py
+index d5c6c37..4513f5e 100644
+--- a/verification/code/one.py
++++ b/verification/code/one.py
+@@ -1,4 +1,5 @@
+ """Exact local checks for Part VII. Assumptions and existence proofs remain in the text."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ from sympy import Matrix as M, symbols, sin, cos, sqrt, I, cancel, expand, factor
+ x,y,z,a=symbols('x y z a',real=True)
+diff --git a/verification/code/orbits.py b/verification/code/orbits.py
+index 7e4e67c..656477c 100644
+--- a/verification/code/orbits.py
++++ b/verification/code/orbits.py
+@@ -1,6 +1,7 @@
+ """Differentiate the unit field along orthonormal coordinate directions.
+ Compute div(N tensor N) by differentiating the dyad in the moving basis.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as s
+ f,g,w=s.symbols("f g w");p,q,z=s.symbols("f1 g1 w1")
+ r,m,l=s.symbols("r m l")
+diff --git a/verification/code/review_links.py b/verification/code/review_links.py
+index fe34a67..03bc715 100644
+--- a/verification/code/review_links.py
++++ b/verification/code/review_links.py
+@@ -1,6 +1,7 @@
+ """Reproduce local identities used to connect Sections 1 and 2.
+ All symbols are dimensionless except in the separate energy-density example.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as s
+ 
+ def zero(expr):
+diff --git a/verification/code/round_audit.py b/verification/code/round_audit.py
+index c27886c..42f9780 100644
+--- a/verification/code/round_audit.py
++++ b/verification/code/round_audit.py
+@@ -1,6 +1,7 @@
+ """Independent audit in the unscaled orthonormal frame, then Cartesian checks.
+ Here no brackets of the scaled frame or tables of solved rates are inputs.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as s
+ from sympy import Matrix as M, symbols, eye, expand, factor
+ k,a,c,r,b,t=symbols('k a c r s t')   # b is the scalar s in Appendix F
+diff --git a/verification/code/rows.py b/verification/code/rows.py
+index 2a17f92..c836e49 100644
+--- a/verification/code/rows.py
++++ b/verification/code/rows.py
+@@ -1,4 +1,5 @@
+ """Algebra accompanying Sections 24, 31–32, and 34–35. No existence or smooth-join proof is automated."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ def zero(X):
+     for x in X if isinstance(X,S.MatrixBase) else (X,):
+diff --git a/verification/code/saddle.py b/verification/code/saddle.py
+index 7f74fa0..2995fea 100644
+--- a/verification/code/saddle.py
++++ b/verification/code/saddle.py
+@@ -1,6 +1,7 @@
+ """Check the pressure saddle directly against Cartesian Euler through degree 6.
+ All polynomials have rational coefficients. The analytic argument is in Appendix E.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ from math import factorial
+ P,x,y=S.symbols('P x y')
+diff --git a/verification/code/shear.py b/verification/code/shear.py
+index fc205a9..d483d76 100644
+--- a/verification/code/shear.py
++++ b/verification/code/shear.py
+@@ -1,4 +1,5 @@
+ """Frame compatibility for the shear-free classification, with exact rational algebra."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ from sympy import Matrix as M, symbols, expand, factor, eye
+ a,c,r,s,t=symbols("a c r s t")
+diff --git a/verification/code/sheet.py b/verification/code/sheet.py
+index afcb49f..062b844 100644
+--- a/verification/code/sheet.py
++++ b/verification/code/sheet.py
+@@ -4,6 +4,7 @@ Exact arithmetic modulo a prime suffices for a nonzero rational minor.
+ Two-variable ordinary series with sparse polynomial coefficients in m,n,d,Q.
+ A monomial is packed in base 16. We use weights 1,1,1,2 and degree <= 9.
+ """
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ from math import factorial
+ p=1009
+ one={0:1}
+diff --git a/verification/code/three.py b/verification/code/three.py
+index c398ae5..da9223c 100644
+--- a/verification/code/three.py
++++ b/verification/code/three.py
+@@ -1,4 +1,5 @@
+ """Cartesian checks for the three-generator theorem and its drawings."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ import sympy as S
+ from sympy import Matrix as M, sin,cos,log,sqrt,eye,symbols
+ x,y,z=S.symbols('x y z',real=True)
+diff --git a/verification/code/twist.py b/verification/code/twist.py
+index b8363c3..f26e1e7 100644
+--- a/verification/code/twist.py
++++ b/verification/code/twist.py
+@@ -1,4 +1,5 @@
+ """Exact local consistency checks. No Cauchy existence conclusions are inferred."""
++if not __debug__: raise SystemExit("Run the checks with Python assertions enabled.")
+ from sympy import Matrix, symbols, hessian, Poly, eye, Rational, expand, zeros, sqrt, simplify
+ x,y,z=coords=symbols("x y z")
+ X=Matrix(coords)
+diff --git a/verification/verify.py b/verification/verify.py
+index aff82f8..4b4f893 100644
+--- a/verification/verify.py
++++ b/verification/verify.py
+@@ -7,8 +7,11 @@ if not __debug__:
+ for name in ['identities','atlas_checks','cartesian','sheet','branches','geometry','rows','euler','saddle','twist','shear','compatibility','round_audit','three','axis_audit','orbits','exceptional','cone_checks','links','one','disk_audit','review_links','comparisons','continuation','paired']:
+     call=['code/layouts.py','--check'] if name=='paired' else ['code/'+name+'.py']
+     result=subprocess.run([sys.executable,'-B',*call],cwd=base,check=True,
+-                          stdout=subprocess.PIPE,text=True)
+-    print(result.stdout,end='',flush=True)
+-    if result.stdout.strip()!=(base/('checks/'+name+'.txt')).read_text().strip():
++                          stdout=subprocess.PIPE,stderr=subprocess.PIPE)
++    sys.stdout.write(result.stdout.decode('utf-8'))
++    sys.stdout.flush()
++    if result.stderr:
++        raise ValueError('Unexpected standard error for '+name+': '+result.stderr.decode('utf-8','replace'))
++    if result.stdout.replace(b'\r\n',b'\n')!=(base/('checks/'+name+'.txt')).read_bytes():
+         raise ValueError('Expected results differ for '+name)
+ print('Reproduced twenty-four groups of algebraic checks and the six paired-view checks.')
