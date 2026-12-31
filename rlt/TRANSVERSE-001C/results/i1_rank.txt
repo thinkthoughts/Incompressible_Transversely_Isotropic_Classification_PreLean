@@ -1,0 +1,23 @@
+ok       the 44 laws rebuilt from the printed table equal research/laws44.tsv
+ok       K1 linear rank 40; (laws, rank) by degree {1: (7, 7), 2: (19, 15), 3: (18, 18)}
+value    K1 deletable sets of four squares: 156 of 3876
+ok          the set named in C1.3 is one of them
+value       squares in no deletable set: (Z1)^2, (Z1+H)^2, (Z1+K)^2, (Z2)^2, (Z2+H)^2, (Z2+K)^2, (L)^2, (L+H)^2, (Z3)^2
+ok          no five squares are deletable
+ok          the 40 remaining laws are linearly independent
+control  dropping one of the 40 lowers the rank
+ok       K2 the 165 monomials of degree <= 3 have rank 165 on attainable readings: no relation of degree <= 3
+control  in the undeformed body alone the same test does find relations
+ok       K3 the span of the 44 meets polynomials in y9 only in 0
+value       so the effective rank modulo relations and pressure (route A) is exactly 40
+value       the full space of 164 nonconstant monomials has effective rank 164 - 3 = 161 at most
+ok       K4 route B: the 44 balances have rank 40 on 20 explicit pairs, so no combination of the 40 balances for every pair
+ok          the parallelogram relation holds numerically at every sample
+ok          the law y9 has zero stress
+ok          the 40 chosen laws alone already have rank 40
+control  39 columns cannot reach rank 40
+value    K5 constant angle: rank 37, by degree of the law {1: 7, 2: 19, 3: 37} (cumulative)
+ok          undeformed body, constant angle: the 44 laws impose 3 independent balances
+value       laws of the 40 that are irreplaceable already in the undeformed body: none
+value       undeformed body, variable angle: rank 9 as functions of the angle
+15 checks, 0 unexpected

@@ -1,0 +1,21 @@
+ok       K6 Family 5 has det F = 1
+ok       K6 N1 = E_Theta, N2 = cos b E_Theta + sin b E_Z: laws that fail: ['y7']
+value       curl div T7 = A*K*sin(2*beta)/r**2 e_theta, other components (0, 0)
+control  with K = 0 the same drawing passes all 44 laws, so K is what matters
+value       with the labels exchanged the failing laws are ['y5', '(L)^2', '(L+H)^2', '(L)^3', '(L+H)^3']
+ok          second route, Cartesian coordinates at one exact point: again only y7 fails
+ok          and both routes give the same curl
+ok       K7 without y2 the stresses span all 6 symmetric entries for a generic mixed column
+ok          also when the column is perpendicular to a1 but not along a2
+ok          only 5 when it is perpendicular to a1 and along a2
+value       2x2 minors of the mixed columns: [-r1**2*z1*z2, (l*z1 + r2*z2)*(-l*z2 + r2*z1), r1**2*r2*z1*(l*z1 + r2*z2)]
+value       all vanish, with r1, r2 nonzero, only for z = 0, or l = 0 and z along a1 or a2
+ok          there (B^-1)_vn = -B_uu z_v and (B^-1)_uv = -B_uv B_nn
+ok          row P: L(S(v,n)) = f'^2 u - f'' v, zero only for f' = 0
+ok          row Q: L(S(v,n)) = cos(alpha)/r^2 e_theta, zero only for v = +-e_theta
+ok          row R: the two force components are those treated by T, Section 21 (radial simple axis)
+ok          unit length then leaves only v = +-e_theta in row R
+value       nonzero curvatures of the constant cylindrical metric: {(0, 1, 0, 1): c12**2*(c00*c11 - c01**2)/(4*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (0, 1, 0, 2): c12*(2*c00*c11*c22 - c00*c12**2 - 2*c01**2*c22 + 3*c01*c02*c12 - 2*c02**2*c11)/(4*r*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (0, 1, 1, 2): c12**2*(c01*c12 - c02*c11)/(4*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (0, 2, 0, 1): c12*(2*c00*c11*c22 - c00*c12**2 - 2*c01**2*c22 + 3*c01*c02*c12 - 2*c02**2*c11)/(4*r*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (0, 2, 0, 2): c12**2*(c00*c22 - c02**2)/(4*r**2*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (0, 2, 1, 2): c12**2*(c01*c22 - c02*c12)/(4*r*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (1, 2, 0, 1): c12**2*(c01*c12 - c02*c11)/(4*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (1, 2, 0, 2): c12**2*(c01*c22 - c02*c12)/(4*r*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11)), (1, 2, 1, 2): c12**2*(c11*c22 - c12**2)/(4*(c00*c11*c22 - c00*c12**2 - c01**2*c22 + 2*c01*c02*c12 - c02**2*c11))}
+ok          all curvature vanishes when c_theta,z = 0
+ok          and it is nonzero for a sample with c_theta,z = 1, as the general argument in the report requires
+15 checks, 0 unexpected

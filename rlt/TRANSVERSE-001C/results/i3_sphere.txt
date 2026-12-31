@@ -1,0 +1,23 @@
+ok       K8 the three dyads of the frame add up to the identity
+ok          div(eR eR) = grad(2 log R)
+ok          div(NN) = -eR/R + (1/R)[w(N) M + w(M) N], w the turning rate: no derivative in R enters
+ok          so dp = alpha reads p_N = w(M), p_M = w(N): (N+M)(p - psi) and (N-M)(p + psi) are given functions
+ok          integrability is exactly 2|grad p|^2 + Hess p(N,N) - Hess p(M,M) = -1 on the unit sphere
+control  the same identity with +1 on the right is false
+ok          meridians: potential log(sin(Phi)), and the identity holds
+ok          circles of latitude: potential -log(sin(Phi)), and the identity holds
+ok          in the plane the right side is 0, so p constant is allowed and the direction may then change from plane to plane
+ok       K9 X3.1 loxodromes: curl [-sin(2*alpha)/R**2, 0, 0], size |sin 2a|/R^2
+ok          X3.2 cones: E_Theta passes, the perpendicular tangent has curl sin b cos b / r^2, the normal the opposite
+ok          X3.4 L(G(R) NN) - G L(NN) = (G'/R) eR x alpha for every tangent field
+ok          alpha = 0 would need d(turning rate) = 0, but its curl is the curvature, of size 1
+ok          X3.3 coupling of meridians and circles: size 2/R^2
+ok          second route, Cartesian at (2,3,6), angle 30 degrees: size sin 60 / 49
+ok          on ellipsoids of revolution the circles still pass
+control  but their perpendicular tangent fails there: completion is special to the sphere
+value    K10 free derivatives of order 0..9: single line [2, 6, 9, 12, 15, 18, 21, 24, 27, 30], orthonormal frame [3, 9, 12, 14, 15, 15, 15, 15, 15, 15]
+value       cumulative: frame at most [3, 12, 24, 38, 53, 68, 83, 98, 113, 128]
+value       single line, exact number from Theorem T14.2: [2, 8, 17, 29, 44, 62, 83, 107, 134, 164]
+ok          consistency: the bound for the single line is not below its exact number
+ok          from order 7 on the frames have fewer parameters than the lines, so some passing line has no passing completion
+19 checks, 0 unexpected

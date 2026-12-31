@@ -1,0 +1,33 @@
+value    t = 1, order 2: 3 equations, 6 new derivatives, rank 3, 0 conditions on lower orders
+value    t = 1, order 3: 9 equations, 10 new derivatives, rank 7, 1 conditions on lower orders
+value       variables [p_x, p_y, p_yy, p_yz, p_z, p_zz]
+value       condition: -4*p_x**2*p_y + 4*p_x*p_y*p_z + p_x*p_yy + 2*p_x*p_zz + 3*p_y**3 + 4*p_y*p_yz + 2*p_y*p_z**2 - 7*p_yy*p_z + 2*p_z*p_zz
+value       target L(MM): [p_x*p_y - p_yy + p_zz, -2*p_x*p_z + p_yz, p_x*p_y + p_y*p_z - p_yy + p_zz]
+value       target component p_x*p_y - p_yy + p_zz forced to vanish on complex solutions: False
+value       target component -2*p_x*p_z + p_yz forced to vanish on complex solutions: False
+value       target component p_x*p_y + p_y*p_z - p_yy + p_zz forced to vanish on complex solutions: False
+value    t = 1, order 4: 18 equations, 15 new derivatives, rank 12, 4 conditions on lower orders
+value       variables [p_x, p_y, p_yy, p_yyz, p_yz, p_yzz, p_z, p_zz, p_zzz]
+value       condition: -4*p_x**2*p_y + 4*p_x*p_y*p_z + p_x*p_yy + 2*p_x*p_zz + 3*p_y**3 + 4*p_y*p_yz + 2*p_y*p_z**2 - 7*p_yy*p_z + 2*p_z*p_zz
+value       condition: 4*p_x**3*p_z + 26*p_x**2*p_y**2 - 8*p_x**2*p_yz + 24*p_x**2*p_z**2 - 57*p_x*p_y**2*p_z + 5*p_x*p_y*p_yy - 38*p_x*p_y*p_zz + 3*p_x*p_yyz - 6*p_x*p_yz*p_z - 18*p_x*p_z**3 - 2*p_x*p_zzz - 12*p_y**4 - 7*p_y**2*p_yz - 6*p_y**2*p_z**2 + 43*p_y*p_yy*p_z + 4*p_y*p_yzz - 18*p_y*p_z*p_zz - 7*p_yy**2 + 10*p_yy
+value       condition: -2*p_x**3*p_y - 8*p_x**2*p_y*p_z - p_x**2*p_yy - 4*p_x**2*p_zz - 15*p_x*p_y**3 - 8*p_x*p_y*p_yz + 70*p_x*p_y*p_z**2 - 7*p_x*p_yy*p_z + 4*p_x*p_yzz + 38*p_x*p_z*p_zz + 26*p_y**3*p_z + 6*p_y**2*p_yy + 6*p_y**2*p_zz + 4*p_y*p_yyz + 8*p_y*p_yz*p_z - 18*p_y*p_z**3 - 2*p_yy*p_yz - 34*p_yy*p_z**2 + 4*p_yz*
+value       condition: -2*(p_x**3*p_z - 3*p_x**2*p_y**2 - 2*p_x**2*p_yz + 5*p_x**2*p_z**2 - 16*p_x*p_y**2*p_z + 10*p_x*p_y*p_yy - 18*p_x*p_y*p_zz + p_x*p_yyz - 2*p_x*p_yz*p_z + 5*p_x*p_z**3 - 2*p_x*p_zzz + 3*p_y**4 + 4*p_y**2*p_yz + p_y**2*p_z**2 + p_y*p_yy*p_z - 4*p_y*p_z*p_zz - 4*p_yy**2 + 8*p_yy*p_zz + p_yyz*p_z + p_z*
+value       condition: 2*p_x**3*p_y + 8*p_x**2*p_y*p_z + p_x**2*p_yy + 4*p_x**2*p_zz + 15*p_x*p_y**3 + 8*p_x*p_y*p_yz - 70*p_x*p_y*p_z**2 + 7*p_x*p_yy*p_z - 4*p_x*p_yzz - 38*p_x*p_z*p_zz - 26*p_y**3*p_z - 6*p_y**2*p_yy - 6*p_y**2*p_zz - 4*p_y*p_yyz - 8*p_y*p_yz*p_z + 18*p_y*p_z**3 + 2*p_yy*p_yz + 34*p_yy*p_z**2 - 4*p_yz*p
+value       target L(MM): [p_x*p_y - p_yy + p_zz, -2*p_x*p_z + p_yz, p_x*p_y + p_y*p_z - p_yy + p_zz]
+value    t = 1/2, order 2: 3 equations, 6 new derivatives, rank 3, 0 conditions on lower orders
+value    t = 1/2, order 3: 9 equations, 10 new derivatives, rank 7, 1 conditions on lower orders
+value       variables [p_x, p_y, p_yy, p_yz, p_z, p_zz]
+value       condition: -(38*p_x**2*p_y - 61*p_x*p_y*p_z - 14*p_x*p_yy - 10*p_x*p_zz - 24*p_y**3 - 40*p_y*p_yz - 10*p_y*p_z**2 + 73*p_yy*p_z - 5*p_z*p_zz)/8
+value       target L(MM): [(p_x*p_y - p_yy + p_zz)/2, -2*p_x*p_z + p_yz, (p_x*p_y + 2*p_y*p_z - p_yy + p_zz)/4]
+value       target component p_x*p_y/2 - p_yy/2 + p_zz/2 forced to vanish on complex solutions: False
+value       target component -2*p_x*p_z + p_yz forced to vanish on complex solutions: False
+value       target component p_x*p_y/4 + p_y*p_z/2 - p_yy/4 + p_zz/4 forced to vanish on complex solutions: False
+value    t = 1/2, order 4: 18 equations, 15 new derivatives, rank 12, 4 conditions on lower orders
+value       variables [p_x, p_y, p_yy, p_yyz, p_yz, p_yzz, p_z, p_zz, p_zzz]
+value       condition: -(38*p_x**2*p_y - 61*p_x*p_y*p_z - 14*p_x*p_yy - 10*p_x*p_zz - 24*p_y**3 - 40*p_y*p_yz - 10*p_y*p_z**2 + 73*p_yy*p_z - 5*p_z*p_zz)/8
+value       condition: (364*p_x**3*p_z + 2122*p_x**2*p_y**2 - 548*p_x**2*p_yz + 1470*p_x**2*p_z**2 - 4791*p_x*p_y**2*p_z - 674*p_x*p_y*p_yy - 1438*p_x*p_y*p_zz + 132*p_x*p_yyz + 246*p_x*p_yz*p_z - 4692*p_x*p_z**3 - 20*p_x*p_zzz - 960*p_y**4 - 1024*p_y**2*p_yz + 498*p_y**2*p_z**2 + 3595*p_y*p_yy*p_z + 320*p_y*p_yzz - 399*p
+value       condition: (200*p_x**3*p_y - 1553*p_x**2*p_y*p_z - 80*p_x**2*p_yy - 200*p_x**2*p_zz - 282*p_x*p_y**3 - 299*p_x*p_y*p_yz + 3188*p_x*p_y*p_z**2 + 773*p_x*p_yy*p_z + 80*p_x*p_yzz + 1055*p_x*p_z*p_zz + 944*p_y**3*p_z + 66*p_y**2*p_yy + 30*p_y**2*p_zz + 40*p_y*p_yyz + 1018*p_y*p_yz*p_z - 864*p_y*p_z**3 - 5*p_yy*p_y
+value       condition: -(172*p_x**3*p_z + 567*p_x**2*p_y**2 - 236*p_x**2*p_yz + 538*p_x**2*p_z**2 - 1657*p_x*p_y**2*p_z - 124*p_x*p_y*p_yy - 693*p_x*p_y*p_zz + 52*p_x*p_yyz + 158*p_x*p_yz*p_z - 1780*p_x*p_z**3 - 20*p_x*p_zzz - 192*p_y**4 - 104*p_y**2*p_yz + 350*p_y**2*p_z**2 + 925*p_y*p_yy*p_z + 120*p_y*p_yzz - 139*p_y*p_
+value       condition: -(200*p_x**3*p_y - 1553*p_x**2*p_y*p_z - 80*p_x**2*p_yy - 200*p_x**2*p_zz - 282*p_x*p_y**3 - 299*p_x*p_y*p_yz + 3188*p_x*p_y*p_z**2 + 773*p_x*p_yy*p_z + 80*p_x*p_yzz + 1055*p_x*p_z*p_zz + 944*p_y**3*p_z + 66*p_y**2*p_yy + 30*p_y**2*p_zz + 40*p_y*p_yyz + 1018*p_y*p_yz*p_z - 864*p_y*p_z**3 - 5*p_yy*p_
+value       target L(MM): [(p_x*p_y - p_yy + p_zz)/2, -2*p_x*p_z + p_yz, (p_x*p_y + 2*p_y*p_z - p_yy + p_zz)/4]
+0 checks, 0 unexpected

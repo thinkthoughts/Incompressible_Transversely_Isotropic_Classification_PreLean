@@ -1,0 +1,28 @@
+ok       K11 q N1.C^2 N2 = Psi(y) for every symmetric C, with y2 = tr adj C (= tr C^-1 when det C = 1)
+ok          the normal's readings are nu(y) and nu^2 + kk(y) in the same sense
+ok          the only denominators are powers of y9 and 1 - y9, so the formulas are smooth on 0 < y9 < 1
+ok          s_L = A1 y4 + A2 y6 + 2 kappa y8 and j_L = A1 y5 + A2 y7 + 2 kappa Psi
+ok          A1, A2, kappa and the unit condition are unchanged when N2 is reversed (q, beta change sign)
+ok          and so are the eight readings
+control  the coefficient alpha beta without the factor 1/q is not invariant
+control  a changed sign in the reconstruction is detected
+control  a formula right only for special C is detected
+ok          F (d det C/dC) F^T = (det F)^2 I: a function vanishing on det C = 1 has only pressure as stress
+ok          the law (y4 - 1) y6 is zero at C = I
+control  but its stress there is not a pressure: equality along the placement alone proves nothing
+ok       C2.2 the three given dyads and I determine uu, vv, S(u,v): determinant q*r
+ok       K12 X2.1: curl = -2 sin 2x e_z
+ok          X2.2: curl = e_theta/(2 r^2)
+ok          X2.2: the pair E_Z, cos b E_Z + sin b E_Theta passes the three constant-angle tests
+ok          X2.4: sin b cos b = k r/2
+ok          X2.4: div N2N2 has axial part k and a radial part depending on r alone: N2 passes
+ok          X2.4: N1 = E_Z and the normal E_Theta pass
+value       X2.4 undeformed body: 21 of the 44 laws fail: ['(K)^2', '(H+K)^2', '(H-K)^2', '(Z0+K)^2', '(Z0-K)^2', '(Z0+H+K)^2', '(Z1+K)^2', '(Z2)^2', '(Z2+H)^2', '(Z2+K)^2', '(Z3)^2', '(K)^3', '(H+K)^3', '(H-K)^3', '(Z0+K)^3', '(Z0-K)^3', '(Z0+H+K)^3', '(Z1+K)^3', '(Z2)^3', '(Z2+H)^3', '(Z2+K)^3']
+ok          X2.4: law y8 y9 fails, curl at k = 3/5, r = 1 is [0, 1971/6400, 0]
+ok          X2.4: all seven linear laws pass, so only laws that see the changing angle detect it
+ok          X2.5: det B = 1 and both reference lines have unit length
+ok          X2.5: each carried line is an eigenvector of the constant B with constant readings, so its laws reduce to X, Y, s
+ok          X2.5: B and its inverse pass, and the three dyads pass as in X2.4: three universal transverse pairs
+value       X2.5 nonrigid Family 5: 21 of the 44 laws fail: ['(K)^2', '(H+K)^2', '(H-K)^2', '(Z0+K)^2', '(Z0-K)^2', '(Z0+H+K)^2', '(Z1+K)^2', '(Z2)^2', '(Z2+H)^2', '(Z2+K)^2', '(Z3)^2', '(K)^3', '(H+K)^3', '(H-K)^3', '(Z0+K)^3', '(Z0-K)^3', '(Z0+H+K)^3', '(Z1+K)^3', '(Z2)^3', '(Z2+H)^3', '(Z2+K)^3']
+ok          X2.5: the pair is not universal
+25 checks, 0 unexpected

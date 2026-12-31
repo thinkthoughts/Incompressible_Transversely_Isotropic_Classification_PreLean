@@ -1,0 +1,11 @@
+ok       X3.7 a stress depending on r alone that keeps the cylinders' normal always balances
+ok          and so does its analogue on parallel planes
+control  a shear with the normal breaks this
+ok          log(A + B - d^2) has nonzero mixed derivative: circles about two centers give no product form
+ok          parallels and circles do admit a pair with varying tilt, so the third line is needed in the argument
+ok       C3.5 alpha = (log sqrt G)_x dx - (log sqrt E)_y dy
+ok          d alpha = 0 exactly when sqrt(EG) = u(x) v(y), that is EG = 1 after rescaling x and y: an orthogonal equiareal pattern
+ok          curvature 1 is then z_yy + (1/z)_xx + 2 = 0, the constant astigmatism equation of the literature
+ok          meridians and circles of latitude are the solution z = 1/(1 - x^2), x = cos Phi
+control  a perturbed z fails
+10 checks, 0 unexpected
