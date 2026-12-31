@@ -1,0 +1,9 @@
+ok      Family 0, double stretch, two tilted helices and the radius: lines whose own stresses balance [True, True, True], varying readings True, 83 of 83 laws balance
+ok      Family 3, torsion, two shell lines and the radius: lines whose own stresses balance [True, True, True], varying readings True, 83 of 83 laws balance
+ok      Family 5, K = 3/2, two polar lines and the axis: lines whose own stresses balance [True, True, True], varying readings False, 83 of 83 laws balance
+ok      Family 5, K = 0, two shell lines and the radius: lines whose own stresses balance [True, True, True], varying readings True, 83 of 83 laws balance
+ok      Family 5, K = 0, equal radial and axial stretch, two meridian lines and the circle: lines whose own stresses balance [True, True, True], varying readings False, 83 of 83 laws balance
+ok      undeformed body, two shell lines and the radius: lines whose own stresses balance [True, True, True], varying readings False, 83 of 83 laws balance
+ok      CONTROL Family 5, K = 3/2, shell lines not allowed there: lines whose own stresses balance [False, False, True], varying readings True, 18 of 83 laws balance
+ok      CONTROL undeformed body, constant cones: lines whose own stresses balance [False, False, True], varying readings False, 17 of 83 laws balance
+8 frames, 0 unexpected
